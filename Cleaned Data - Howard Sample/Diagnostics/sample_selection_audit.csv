@@ -1,0 +1,216 @@
+unitid,instnm,stabbr,iclevel,instcat,ftft_observed_years,ftft_positive_years,ftft_max,tuition_observed_years,tuition_zero_years,tuition_free,exclusion_reason
+130882,Delaware Technical Community College-Central Office,DE,1,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+130907,Delaware Technical Community College-Terry,DE,1,3,7,7,2094.0,7,0,False,Retained
+130934,Delaware State University,DE,1,2,7,7,1062.0,7,0,False,Retained
+130943,University of Delaware,DE,1,2,7,7,4510.0,7,0,False,Retained
+131399,University of the District of Columbia,DC,1,2,7,7,470.0,7,0,False,Retained
+161688,Allegany College of Maryland,MD,2,4,7,7,714.0,7,0,False,Retained
+161767,Anne Arundel Community College,MD,2,4,7,7,2014.0,7,0,False,Retained
+161864,Baltimore City Community College,MD,2,4,7,7,850.0,7,0,False,Retained
+161873,University of Baltimore,MD,1,2,7,7,236.0,7,0,False,Retained
+162007,Bowie State University,MD,1,2,7,7,958.0,7,0,False,Retained
+162104,Cecil College,MD,2,4,7,7,306.0,7,0,False,Retained
+162122,College of Southern Maryland,MD,2,4,7,7,1268.0,7,0,False,Retained
+162168,Chesapeake College,MD,2,4,7,7,431.0,7,0,False,Retained
+162283,Coppin State University,MD,1,2,7,7,511.0,7,0,False,Retained
+162557,Frederick Community College,MD,2,4,7,7,908.0,7,0,False,Retained
+162584,Frostburg State University,MD,1,2,7,7,1028.0,7,0,False,Retained
+162609,Garrett College,MD,2,4,7,7,266.0,7,0,False,Retained
+162690,Hagerstown Community College,MD,2,4,7,7,514.0,7,0,False,Retained
+162706,Harford Community College,MD,2,4,7,7,1079.0,7,0,False,Retained
+162779,Howard Community College,MD,2,4,7,7,1176.0,7,0,False,Retained
+163204,University of Maryland-University College,MD,1,2,7,7,286.0,7,0,False,Retained
+163259,"University of Maryland, Baltimore",MD,1,2,0,0,,7,0,False,No observed pre-treatment FTFT
+163268,University of Maryland-Baltimore County,MD,1,2,7,7,1653.0,7,0,False,Retained
+163286,University of Maryland-College Park,MD,1,2,7,7,5703.0,7,0,False,Retained
+163338,University of Maryland Eastern Shore,MD,1,2,7,7,1011.0,7,0,False,Retained
+163426,Montgomery College,MD,2,4,7,7,2244.0,7,0,False,Retained
+163453,Morgan State University,MD,1,2,7,7,1208.0,7,0,False,Retained
+163657,Prince George's Community College,MD,2,4,7,7,1235.0,7,0,False,Retained
+163851,Salisbury University,MD,1,2,7,7,1328.0,7,0,False,Retained
+163912,St Mary's College of Maryland,MD,1,2,7,7,446.0,7,0,False,Retained
+164076,Towson University,MD,1,2,7,7,2750.0,7,0,False,Retained
+164146,University System of Maryland,MD,1,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+164313,Wor-Wic Community College,MD,2,4,7,7,465.0,7,0,False,Retained
+183655,Atlantic Cape Community College,NJ,2,4,7,7,1395.0,7,0,False,Retained
+183743,Bergen Community College,NJ,2,4,7,7,2857.0,7,0,False,Retained
+183859,Brookdale Community College,NJ,2,4,7,7,3056.0,7,0,False,Retained
+183877,Rowan College at Burlington County,NJ,2,4,7,7,1898.0,7,0,False,Retained
+183938,Camden County College,NJ,2,4,7,7,2028.0,7,0,False,Retained
+184180,County College of Morris,NJ,2,4,7,7,1639.0,7,0,False,Retained
+184205,Cumberland County College,NJ,2,4,7,7,823.0,7,0,False,Retained
+184481,Essex County College,NJ,2,4,7,7,2646.0,7,0,False,Retained
+184782,Rowan University,NJ,1,2,7,7,2396.0,7,0,False,Retained
+184791,Rowan College at Gloucester County,NJ,2,4,7,7,1951.0,7,0,False,Retained
+184995,Hudson County Community College,NJ,2,4,7,7,2636.0,7,0,False,Retained
+185129,New Jersey City University,NJ,1,2,7,7,955.0,7,0,False,Retained
+185262,Kean University,NJ,1,2,7,7,1794.0,7,0,False,Retained
+185509,Mercer County Community College,NJ,2,4,7,7,1423.0,7,0,False,Retained
+185536,Middlesex County College,NJ,2,4,7,7,2137.0,7,0,False,Retained
+185590,Montclair State University,NJ,1,2,7,7,3098.0,7,0,False,Retained
+185828,New Jersey Institute of Technology,NJ,1,2,7,7,1052.0,7,0,False,Retained
+185873,Ocean County College,NJ,2,4,7,7,2008.0,7,0,False,Retained
+186034,Passaic County Community College,NJ,2,4,7,7,867.0,7,0,False,Retained
+186201,Ramapo College of New Jersey,NJ,1,2,7,7,976.0,7,0,False,Retained
+186371,Rutgers University-Camden,NJ,1,2,7,7,654.0,7,0,False,Retained
+186380,Rutgers University-New Brunswick,NJ,1,2,7,7,6602.0,7,0,False,Retained
+186399,Rutgers University-Newark,NJ,1,2,7,7,1337.0,7,0,False,Retained
+186469,Salem Community College,NJ,2,4,7,7,244.0,7,0,False,Retained
+186645,Raritan Valley Community College,NJ,2,4,7,7,1300.0,7,0,False,Retained
+186876,Stockton University,NJ,1,2,7,7,1187.0,7,0,False,Retained
+187046,Thomas Edison State University,NJ,1,2,0,0,,7,0,False,Howard Appendix A / named exclusion
+187134,The College of New Jersey,NJ,1,2,7,7,1454.0,7,0,False,Retained
+187198,Union County College,NJ,2,4,7,7,2181.0,7,0,False,Retained
+187444,William Paterson University of New Jersey,NJ,1,2,7,7,1516.0,7,0,False,Retained
+188438,Adirondack Community College,NY,2,4,7,7,989.0,7,0,False,Retained
+189547,SUNY Broome Community College,NY,2,4,7,7,1737.0,7,0,False,Retained
+189839,Cayuga County Community College,NY,2,4,7,7,707.0,7,0,False,Retained
+190035,CUNY System Office,NY,1,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+190053,Clinton Community College,NY,2,4,7,7,481.0,7,0,False,Retained
+190169,Columbia-Greene Community College,NY,2,4,7,7,360.0,7,0,False,Retained
+190442,Corning Community College,NY,2,4,7,7,916.0,7,0,False,Retained
+190512,CUNY Bernard M Baruch College,NY,1,2,7,7,1468.0,7,0,False,Retained
+190521,CUNY Borough of Manhattan Community College,NY,2,4,7,7,5805.0,7,0,False,Retained
+190530,CUNY Bronx Community College,NY,2,4,7,7,1806.0,7,0,False,Retained
+190549,CUNY Brooklyn College,NY,1,2,7,7,1347.0,7,0,False,Retained
+190558,College of Staten Island CUNY,NY,1,2,7,7,2630.0,7,0,False,Retained
+190567,CUNY City College,NY,1,2,7,7,1805.0,7,0,False,Retained
+190576,CUNY Graduate School and University Center,NY,1,2,1,0,0.0,7,0,False,Howard Appendix A / named exclusion
+190585,CUNY Hostos Community College,NY,2,4,7,7,1135.0,7,0,False,Retained
+190594,CUNY Hunter College,NY,1,2,7,7,2193.0,7,0,False,Retained
+190600,CUNY John Jay College of Criminal Justice,NY,1,2,7,7,1994.0,7,0,False,Retained
+190619,CUNY Kingsborough Community College,NY,2,4,7,7,2684.0,7,0,False,Retained
+190628,CUNY LaGuardia Community College,NY,2,4,7,7,2811.0,7,0,False,Retained
+190637,CUNY Lehman College,NY,1,2,7,7,672.0,7,0,False,Retained
+190646,CUNY Medgar Evers College,NY,1,2,7,7,1127.0,7,0,False,Retained
+190655,CUNY New York City College of Technology,NY,1,2,7,7,3279.0,7,0,False,Retained
+190664,CUNY Queens College,NY,1,2,7,7,1536.0,7,0,False,Retained
+190673,CUNY Queensborough Community College,NY,2,4,7,7,3326.0,7,0,False,Retained
+190682,CUNY School of Law,NY,1,1,0,0,,0,0,False,No observed pre-treatment FTFT
+190691,CUNY York College,NY,1,2,7,7,1089.0,7,0,False,Retained
+190840,Dutchess Community College,NY,2,4,7,7,2043.0,7,0,False,Retained
+191083,Erie Community College,NY,2,4,7,7,2780.0,7,0,False,Retained
+191126,Fashion Institute of Technology,NY,1,3,7,7,1306.0,7,0,False,Retained
+191199,Finger Lakes Community College,NY,2,4,7,7,1509.0,7,0,False,Retained
+191302,Fulton-Montgomery Community College,NY,2,4,7,7,691.0,7,0,False,Retained
+191339,Genesee Community College,NY,2,4,7,7,1276.0,7,0,False,Retained
+191612,Herkimer County Community College,NY,2,4,7,7,1092.0,7,0,False,Retained
+191719,Hudson Valley Community College,NY,2,4,7,7,2660.0,7,0,False,Retained
+191986,Jamestown Community College,NY,2,4,7,7,1147.0,7,0,False,Retained
+192022,Jefferson Community College,NY,2,4,7,7,772.0,7,0,False,Retained
+193283,Mohawk Valley Community College,NY,2,4,7,7,1656.0,7,0,False,Retained
+193326,Monroe Community College,NY,2,4,7,7,4082.0,7,0,False,Retained
+193478,Nassau Community College,NY,2,4,7,7,4922.0,7,0,False,Retained
+193946,Niagara County Community College,NY,2,4,7,7,1629.0,7,0,False,Retained
+194028,North Country Community College,NY,2,4,7,7,398.0,7,0,False,Retained
+194222,Onondaga Community College,NY,2,4,7,7,2293.0,7,0,False,Retained
+194240,Orange County Community College,NY,2,4,7,7,1277.0,7,0,False,Retained
+195058,Rockland Community College,NY,2,4,7,7,1516.0,7,0,False,Retained
+195322,Schenectady County Community College,NY,2,4,7,7,927.0,7,0,False,Retained
+195827,SUNY-System Office,NY,1,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+195988,Sullivan County Community College,NY,2,4,7,7,471.0,7,0,False,Retained
+196006,SUNY College of Technology at Alfred,NY,1,3,7,7,1270.0,7,0,False,Retained
+196015,SUNY College of Technology at Canton,NY,1,3,7,7,989.0,7,0,False,Retained
+196024,SUNY College of Technology at Delhi,NY,1,3,7,7,954.0,7,0,False,Retained
+196033,SUNY College of Agriculture and Technology at Cobleskill,NY,1,2,7,7,780.0,7,0,False,Retained
+196042,Farmingdale State College,NY,1,2,7,7,1248.0,7,0,False,Retained
+196051,Morrisville State College,NY,1,3,7,7,1101.0,7,0,False,Retained
+196060,SUNY at Albany,NY,1,2,7,7,2721.0,7,0,False,Retained
+196079,SUNY at Binghamton,NY,1,2,7,7,2641.0,7,0,False,Retained
+196088,University at Buffalo,NY,1,2,7,7,4082.0,7,0,False,Retained
+196097,Stony Brook University,NY,1,2,7,7,2931.0,7,0,False,Retained
+196103,SUNY College of Environmental Science and Forestry,NY,1,2,7,7,331.0,7,0,False,Retained
+196112,SUNY Polytechnic Institute,NY,1,2,7,7,347.0,7,0,False,Retained
+196121,SUNY College at Brockport,NY,1,2,7,7,1202.0,7,0,False,Retained
+196130,SUNY Buffalo State,NY,1,2,7,7,1856.0,7,0,False,Retained
+196149,SUNY Cortland,NY,1,2,7,7,1238.0,7,0,False,Retained
+196158,SUNY at Fredonia,NY,1,2,7,7,1122.0,7,0,False,Retained
+196167,SUNY College at Geneseo,NY,1,2,7,7,1324.0,7,0,False,Retained
+196176,State University of New York at New Paltz,NY,1,2,7,7,1162.0,7,0,False,Retained
+196185,SUNY Oneonta,NY,1,2,7,7,1172.0,7,0,False,Retained
+196194,SUNY College at Oswego,NY,1,2,7,7,1504.0,7,0,False,Retained
+196200,SUNY College at Potsdam,NY,1,2,7,7,904.0,7,0,False,Retained
+196219,SUNY at Purchase College,NY,1,2,7,7,797.0,7,0,False,Retained
+196228,SUNY College of Optometry,NY,1,1,0,0,,0,0,False,No observed pre-treatment FTFT
+196237,SUNY College at Old Westbury,NY,1,2,7,7,502.0,7,0,False,Retained
+196246,SUNY College at Plattsburgh,NY,1,2,7,7,1034.0,7,0,False,Retained
+196255,SUNY Downstate Medical Center,NY,1,2,0,0,,7,0,False,No observed pre-treatment FTFT
+196264,SUNY Empire State College,NY,1,2,7,7,188.0,7,0,False,Retained
+196291,SUNY Maritime College,NY,1,2,7,7,367.0,7,0,False,Retained
+196307,Upstate Medical University,NY,1,2,0,0,,7,0,False,No observed pre-treatment FTFT
+196565,Tompkins Cortland Community College,NY,2,4,7,7,1075.0,7,0,False,Retained
+196699,Ulster County Community College,NY,2,4,7,7,604.0,7,0,False,Retained
+197294,SUNY Westchester Community College,NY,2,4,7,7,2231.0,7,0,False,Retained
+210605,Community College of Allegheny County,PA,2,4,7,7,2964.0,7,0,False,Retained
+211079,Community College of Beaver County,PA,2,4,7,7,325.0,7,0,False,Retained
+211158,Bloomsburg University of Pennsylvania,PA,1,2,7,7,2208.0,7,0,False,Retained
+211307,Bucks County Community College,PA,2,4,7,7,1566.0,7,0,False,Retained
+211343,Butler County Community College,PA,2,4,7,7,888.0,7,0,False,Retained
+211361,California University of Pennsylvania,PA,1,2,7,7,1351.0,7,0,False,Retained
+211608,Cheyney University of Pennsylvania,PA,1,2,7,7,472.0,7,0,False,Retained
+211644,Clarion University of Pennsylvania,PA,1,2,7,7,1313.0,7,0,False,Retained
+211927,Delaware County Community College,PA,2,4,7,7,1709.0,7,0,False,Retained
+212018,Pennsylvania State University-Dickinson Law,PA,1,1,0,0,,0,0,False,Penn State: harmonized separately
+212115,East Stroudsburg University of Pennsylvania,PA,1,2,7,7,1373.0,7,0,False,Retained
+212160,Edinboro University of Pennsylvania,PA,1,2,7,7,1551.0,7,0,False,Retained
+212878,Harrisburg Area Community College-Harrisburg,PA,2,4,7,7,2063.0,7,0,False,Retained
+213020,Indiana University of Pennsylvania-Main Campus,PA,1,2,7,7,3039.0,7,0,False,Retained
+213349,Kutztown University of Pennsylvania,PA,1,2,7,7,2030.0,7,0,False,Retained
+213525,Lehigh Carbon Community College,PA,2,4,7,7,1093.0,7,0,False,Retained
+213598,Lincoln University,PA,1,2,7,7,517.0,7,0,False,Retained
+213613,Lock Haven University,PA,1,2,7,7,1228.0,7,0,False,Retained
+213659,Luzerne County Community College,PA,2,4,7,7,1331.0,7,0,False,Retained
+213783,Mansfield University of Pennsylvania,PA,1,2,7,7,636.0,7,0,False,Retained
+214041,Millersville University of Pennsylvania,PA,1,2,7,7,1347.0,7,0,False,Retained
+214111,Montgomery County Community College,PA,2,4,7,7,1550.0,7,0,False,Retained
+214379,Northampton County Area Community College,PA,2,4,7,7,1765.0,7,0,False,Retained
+214591,Pennsylvania State University-Penn State Erie-Behrend College,PA,1,2,7,7,1178.0,7,0,False,Penn State: harmonized separately
+214607,Pennsylvania State University-Penn State Great Valley,PA,1,1,0,0,,0,0,False,Penn State: harmonized separately
+214616,Pennsylvania State University-College of Medicine,PA,1,1,0,0,,0,0,False,Penn State: harmonized separately
+214625,Pennsylvania State University-Penn State New Kensington,PA,1,2,7,7,222.0,7,0,False,Penn State: harmonized separately
+214634,Pennsylvania State University-Penn State Shenango,PA,1,2,7,7,101.0,7,0,False,Penn State: harmonized separately
+214643,Pennsylvania State University-Penn State Wilkes-Barre,PA,1,2,7,7,207.0,7,0,False,Penn State: harmonized separately
+214652,Pennsylvania State University-Penn State Worthington Scranton,PA,1,2,7,7,356.0,7,0,False,Penn State: harmonized separately
+214661,Pennsylvania State System of Higher Education-Central Office,PA,1,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+214670,Pennsylvania State University-Penn State Lehigh Valley,PA,1,2,7,7,271.0,7,0,False,Penn State: harmonized separately
+214689,Pennsylvania State University-Penn State Altoona,PA,1,2,7,7,1577.0,7,0,False,Penn State: harmonized separately
+214698,Pennsylvania State University-Penn State Beaver,PA,1,2,7,7,269.0,7,0,False,Penn State: harmonized separately
+214704,Pennsylvania State University-Penn State Berks,PA,1,2,7,7,881.0,7,0,False,Penn State: harmonized separately
+214713,Pennsylvania State University-Penn State Harrisburg,PA,1,2,7,7,1013.0,7,0,False,Penn State: harmonized separately
+214731,Pennsylvania State University-Penn State Brandywine,PA,1,2,7,7,394.0,7,0,False,Penn State: harmonized separately
+214740,Pennsylvania State University-Penn State DuBois,PA,1,3,7,7,200.0,7,0,False,Penn State: harmonized separately
+214759,Pennsylvania State University-Penn State Fayette- Eberly,PA,1,3,7,7,239.0,7,0,False,Penn State: harmonized separately
+214768,Pennsylvania State University-Penn State Hazleton,PA,1,2,7,7,542.0,7,0,False,Penn State: harmonized separately
+214777,Pennsylvania State University-Main Campus,PA,1,2,7,7,8445.0,7,0,False,Penn State: harmonized separately
+214786,Pennsylvania State University-Penn State Greater Allegheny,PA,1,2,7,7,276.0,7,0,False,Penn State: harmonized separately
+214795,Pennsylvania State University-Penn State Mont Alto,PA,1,3,7,7,398.0,7,0,False,Penn State: harmonized separately
+214801,Pennsylvania State University-Penn State Abington,PA,1,2,7,7,917.0,7,0,False,Penn State: harmonized separately
+214810,Pennsylvania State University-Penn State Schuylkill,PA,1,2,7,7,376.0,7,0,False,Penn State: harmonized separately
+214829,Pennsylvania State University-Penn State York,PA,1,2,7,7,316.0,7,0,False,Penn State: harmonized separately
+215239,Community College of Philadelphia,PA,2,4,7,7,1858.0,7,0,False,Retained
+215266,University of Pittsburgh-Bradford,PA,1,2,7,7,391.0,7,0,False,Retained
+215275,University of Pittsburgh-Greensburg,PA,1,2,7,7,466.0,7,0,False,Retained
+215284,University of Pittsburgh-Johnstown,PA,1,2,7,7,799.0,7,0,False,Retained
+215293,University of Pittsburgh-Pittsburgh Campus,PA,1,2,7,7,4010.0,7,0,False,Retained
+215309,University of Pittsburgh-Titusville,PA,2,4,7,7,176.0,7,0,False,Retained
+215585,Reading Area Community College,PA,2,4,7,7,423.0,7,0,False,Retained
+216010,Shippensburg University of Pennsylvania,PA,1,2,7,7,1746.0,7,0,False,Retained
+216038,Slippery Rock University of Pennsylvania,PA,1,2,7,7,1586.0,7,0,False,Retained
+216296,Thaddeus Stevens College of Technology,PA,2,4,7,7,459.0,7,0,False,Retained
+216339,Temple University,PA,1,2,7,7,5143.0,7,0,False,Retained
+216764,West Chester University of Pennsylvania,PA,1,2,7,7,2441.0,7,0,False,Retained
+216825,Westmoreland County Community College,PA,2,4,7,7,1385.0,7,0,False,Retained
+245625,Warren County Community College,NJ,2,4,7,7,328.0,7,0,False,Retained
+247603,Sussex County Community College,NJ,2,4,7,7,723.0,7,0,False,Retained
+363721,University of the District of Columbia-David A Clarke School of Law,DC,1,1,0,0,,0,0,False,No observed pre-treatment FTFT
+366252,Pennsylvania College of Technology,PA,1,3,7,7,1387.0,7,0,False,Retained
+366395,Suffolk County Community College,NY,2,4,7,7,4876.0,7,0,False,Retained
+404480,University System of Maryland-Research Centers,MD,1,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+405872,Carroll Community College,MD,2,4,7,7,684.0,7,0,False,Retained
+414911,Pennsylvania Highlands Community College,PA,2,4,7,7,282.0,7,0,False,Retained
+417868,Clinton Essex Warren Washington BOCES,NY,2,6,7,7,39.0,0,0,False,Retained
+418533,Lancaster County Career and Technology Center,PA,2,4,7,7,171.0,0,0,False,Howard Appendix A / named exclusion
+420468,Western Suffolk BOCES,NY,2,6,7,7,212.0,0,0,False,Retained
+434672,The Community College of Baltimore County,MD,2,4,7,7,2540.0,7,0,False,Retained
+475565,Stella and Charles Guttman Community College,NY,2,4,5,5,443.0,5,0,False,Retained
+479956,Pennsylvania State University-World Campus,PA,1,2,5,5,132.0,5,0,False,Penn State: harmonized separately

@@ -51,6 +51,7 @@ run_synth <- function(outcome    = "ftfirst_full_time_total",  # full-time, firs
                       pre_start  = 2010,              # first pre-treatment year
                       post_years = treat_year:2019,
                       index_base = treat_year - 1,    # 2016 = 100; NULL = raw levels
+                      index_rates = character(0),     # rate variables to index anyway
                       exclude_ratio = 5,              # drop placebos with pre-MSPE > 5x NY's
                       agg = "id",                     # "id" = each year; "mean" = average
                       windows = NULL,                 # list of c(start, end) periods to
@@ -75,8 +76,9 @@ run_synth <- function(outcome    = "ftfirst_full_time_total",  # full-time, firs
 
   # Index count variables to 100 in the base year, separately for each state:
   # attach each state's base-year values as extra columns, then divide.
-  # Rates (names ending in _rate or _pct) are left as they are.
-  index_vars <- vars[!grepl("_rate$|_pct$", vars)]
+  # Rates (names ending in _rate or _pct) are left as they are, unless listed
+  # in index_rates.
+  index_vars <- vars[!grepl("_rate$|_pct$", vars) | vars %in% index_rates]
   if (!is.null(index_base) && length(index_vars) > 0) {
     base <- df[df$year == index_base, c("stabbr", index_vars)]
     df   <- merge(df, base, by = "stabbr", suffixes = c("", ".base"))
@@ -279,6 +281,11 @@ outcomes <- c("Total FTFT"    = "ftfirst_full_time_total",
               "Hispanic FTFT" = "race_hispanic_total",
               "FTFT % of undergrads" = "ftft_share_of_undergraduate_pct")
 covariates <- c("bls_unemployment_rate", "sfa_ftft_pell_grant_pct")
+# Extra predictors tied to how Excelsior works, which NY can be matched on
+# (its values lie within the donor states' range). Not used for now; add
+# c(covariates, more_covariates) as a spec's extra to use them.
+more_covariates <- c("ug_full_time_pct", "sfa_ftft_grant_pct", "sfa_ftft_student_loan_pct",
+                     "race_black_or_african_american_pct", "race_hispanic_pct")
 data_dir   <- file.path(script_dir, "Cleaned Data - Howard Sample", "Analysis")
 with_psu    <- file.path(data_dir, "state_panel_with_psu.csv")
 without_psu <- file.path(data_dir, "state_panel_without_psu.csv")
@@ -299,6 +306,7 @@ lines_all   <- list()
 placebo_all <- list()
 weights_all <- list()
 fit_all     <- list()
+ratio_all   <- list()
 for (o in names(outcomes)) {
   for (m in names(specs)) {
     sp  <- specs[[m]]
@@ -326,15 +334,20 @@ for (o in names(outcomes)) {
     fit_all[[paste(o, m)]] <- data.frame(
       label = paste0('"Pre-fit: "*', paste(items, collapse = '*", "*')),
       outcome = o, matching = m)
+    # Post/pre RMSPE ratio of every state, largest first (rank 1 = largest)
+    ratio_all[[paste(o, m)]] <- data.frame(
+      state = names(fit$rmspe_ratios), ratio = as.numeric(fit$rmspe_ratios),
+      rank = seq_along(fit$rmspe_ratios), outcome = o, matching = m)
   }
 }
 lines_all   <- do.call(rbind, lines_all)
 placebo_all <- do.call(rbind, placebo_all)
 weights_all <- do.call(rbind, weights_all)
 fit_all     <- do.call(rbind, fit_all)
+ratio_all   <- do.call(rbind, ratio_all)
 
 # Keep the facets in the order listed above
-for (d in c("lines_all", "placebo_all", "weights_all", "fit_all")) {
+for (d in c("lines_all", "placebo_all", "weights_all", "fit_all", "ratio_all")) {
   x <- get(d)
   x$outcome  <- factor(x$outcome,  levels = names(outcomes))
   x$matching <- factor(x$matching, levels = names(specs))
@@ -397,3 +410,27 @@ print(ggplot(placebo_all, aes(year, gap, group = state)) +
                               "x NY's); lighter lines = poorer fit, cut off at the",
                               "y-range of the others."),
              x = "Year", y = "Gap: actual - synthetic (index points; bottom row: pct. points)"))
+
+# Facet grid 3: post/pre RMSPE ratio ranking. For each model, every state's
+# ratio of post-period to pre-period RMSPE, sorted from largest (rank 1) to
+# smallest. NY in black. NY's rank / number of states is the ranking p-value.
+ny_rank <- ratio_all[ratio_all$state == "NY", ]
+ny_rank$label <- paste0("NY rank ", ny_rank$rank, " of ",
+                        tapply(ratio_all$rank, paste(ratio_all$outcome, ratio_all$matching),
+                               max)[paste(ny_rank$outcome, ny_rank$matching)],
+                        ", p = ", round(ny_rank$rank /
+                        tapply(ratio_all$rank, paste(ratio_all$outcome, ratio_all$matching),
+                               max)[paste(ny_rank$outcome, ny_rank$matching)], 2))
+print(ggplot(ratio_all, aes(rank, ratio, fill = state == "NY")) +
+        geom_col(width = 0.7) +
+        geom_text(aes(label = state), vjust = -0.4, size = 2.8) +
+        geom_text(data = ny_rank, aes(x = Inf, y = Inf, label = label),
+                  inherit.aes = FALSE, hjust = 1.05, vjust = 1.5, size = 3) +
+        scale_fill_manual(values = c("TRUE" = "black", "FALSE" = "grey60"), guide = "none") +
+        scale_y_continuous(expand = expansion(mult = c(0, 0.3))) +  # room for labels
+        scale_x_continuous(breaks = 1:10) +
+        facet_grid(outcome ~ matching, scales = "free_y") +
+        labs(title = "Post/pre RMSPE ratio ranking: NY (black) vs. placebo states (grey)",
+             subtitle = paste("Ratio of post-period (2017-2019) to pre-period (2010-2016) RMSPE;",
+                              "all states included, ranked largest first."),
+             x = "Rank (1 = largest ratio)", y = "Post/pre RMSPE ratio"))

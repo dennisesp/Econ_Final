@@ -1,0 +1,3 @@
+stabbr,year,variable,previous,current,change,change_pct,specification
+IN,2012,ug_grand_total,215438.0,295297.0,79859.0,37.0682052377018,with_psu
+IN,2012,ug_grand_total,215438.0,295297.0,79859.0,37.0682052377018,without_psu

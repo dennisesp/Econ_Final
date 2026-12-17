@@ -1,0 +1,51 @@
+component,year,filename,rows,corrected_trailing_fields
+Directory,2010,hd2010.csv,7503,0
+Directory,2011,hd2011.csv,7643,0
+Directory,2012,hd2012.csv,7735,0
+Directory,2013,hd2013.csv,7764,0
+Directory,2014,hd2014.csv,7687,0
+Directory,2015,hd2015.csv,7647,0
+Directory,2016,hd2016.csv,7521,0
+Directory,2017,hd2017.csv,7153,0
+Directory,2018,hd2018.csv,6857,0
+Directory,2019,hd2019.csv,6559,0
+Fall Enrollment,2010,ef2010a_rv.csv,136945,0
+Fall Enrollment,2011,ef2011a_rv.csv,141380,0
+Fall Enrollment,2012,ef2012a_rv.csv,141849,0
+Fall Enrollment,2013,ef2013a_rv.csv,141334,0
+Fall Enrollment,2014,ef2014a_rv.csv,139715,0
+Fall Enrollment,2015,ef2015a_rv.csv,137017,0
+Fall Enrollment,2016,ef2016a_rv.csv,129919,0
+Fall Enrollment,2017,ef2017a_rv.csv,127770,0
+Fall Enrollment,2018,ef2018a_rv.csv,121842,0
+Fall Enrollment,2019,ef2019a_rv.csv,118917,0
+Financial Aid,2010,sfa1011_rv.csv,7081,0
+Financial Aid,2011,sfa1112_rv.csv,7137,0
+Financial Aid,2012,sfa1213_rv.csv,7156,0
+Financial Aid,2013,sfa1314_rv.csv,7075,0
+Financial Aid,2014,sfa1415_rv.csv,6959,0
+Financial Aid,2015,sfa1516_rv.csv,6544,0
+Financial Aid,2016,sfa1617_rv.csv,6394,0
+Financial Aid,2017,sfa1718_rv.csv,6114,0
+Financial Aid,2018,sfa1819_rv.csv,5909,0
+Financial Aid,2019,sfa1920_rv.csv,5859,0
+Tuition,2010,ic2010_ay_rv.csv,4678,4678
+Tuition,2011,ic2011_ay_rv.csv,4793,4793
+Tuition,2012,ic2012_ay.csv,4806,4806
+Tuition,2013,ic2013_ay.csv,4783,0
+Tuition,2014,ic2014_ay.csv,4660,0
+Tuition,2015,ic2015_ay.csv,4607,0
+Tuition,2016,ic2016_ay.csv,4397,0
+Tuition,2017,ic2017_ay.csv,4281,0
+Tuition,2018,ic2018_ay.csv,4125,0
+Tuition,2019,ic2019_ay.csv,3993,0
+Admissions,2010,ic2010_rv.csv,7367,0
+Admissions,2011,ic2011_rv.csv,7591,0
+Admissions,2012,ic2012_rv.csv,7651,0
+Admissions,2013,ic2013_rv.csv,7614,0
+Admissions,2014,adm2014_rv.csv,2236,0
+Admissions,2015,adm2015_rv.csv,2212,0
+Admissions,2016,adm2016_rv.csv,2069,0
+Admissions,2017,adm2017_rv.csv,2075,0
+Admissions,2018,adm2018_rv.csv,2039,0
+Admissions,2019,adm2019_rv.csv,2011,0

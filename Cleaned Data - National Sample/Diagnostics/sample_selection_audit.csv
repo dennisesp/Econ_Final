@@ -1,0 +1,1779 @@
+unitid,instnm,stabbr,iclevel,instcat,ftft_observed_years,ftft_positive_years,ftft_max,tuition_observed_years,tuition_zero_years,tuition_free,exclusion_reason
+100654,Alabama A & M University,AL,1,2,7,7,1410.0,7,0,False,Retained
+100663,University of Alabama at Birmingham,AL,1,2,7,7,1948.0,7,0,False,Retained
+100706,University of Alabama in Huntsville,AL,1,2,7,7,1203.0,7,0,False,Retained
+100724,Alabama State University,AL,1,2,7,7,1520.0,7,0,False,Retained
+100733,University of Alabama System Office,AL,1,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+100751,The University of Alabama,AL,1,2,7,7,7541.0,7,0,False,Retained
+100760,Central Alabama Community College,AL,2,4,7,7,886.0,7,0,False,Retained
+100812,Athens State University,AL,1,2,0,0,,7,0,False,No observed pre-treatment FTFT
+100830,Auburn University at Montgomery,AL,1,2,7,7,758.0,7,0,False,Retained
+100858,Auburn University,AL,1,2,7,7,4854.0,7,0,False,Retained
+101028,Chattahoochee Valley Community College,AL,2,4,7,7,364.0,7,0,False,Retained
+101143,Enterprise State Community College,AL,2,4,7,7,520.0,7,0,False,Retained
+101161,James H Faulkner State Community College,AL,2,4,7,7,1078.0,7,0,False,Retained
+101240,Gadsden State Community College,AL,2,4,7,7,1523.0,7,0,False,Retained
+101286,George C Wallace Community College-Dothan,AL,2,4,7,7,974.0,7,0,False,Retained
+101295,George C Wallace State Community College-Hanceville,AL,2,4,7,7,1091.0,7,0,False,Retained
+101301,George C Wallace State Community College-Selma,AL,2,4,7,7,415.0,7,0,False,Retained
+101462,J F Drake State Community and Technical College,AL,2,4,7,7,228.0,7,0,False,Retained
+101480,Jacksonville State University,AL,1,2,7,7,1384.0,7,0,False,Retained
+101499,Jefferson Davis Community College,AL,2,4,7,7,319.0,7,0,False,Retained
+101505,Jefferson State Community College,AL,2,4,7,7,1309.0,7,0,False,Retained
+101514,John C Calhoun State Community College,AL,2,4,7,7,1436.0,7,0,False,Retained
+101569,Lawson State Community College-Birmingham Campus,AL,2,4,7,7,1044.0,7,0,False,Retained
+101587,University of West Alabama,AL,1,2,7,7,417.0,7,0,False,Retained
+101602,Lurleen B Wallace Community College,AL,2,4,7,7,447.0,7,0,False,Retained
+101648,Marion Military Institute,AL,2,4,7,7,278.0,7,0,False,Retained
+101709,University of Montevallo,AL,1,2,7,7,539.0,7,0,False,Retained
+101736,Northwest-Shoals Community College,AL,2,4,7,7,834.0,7,0,False,Retained
+101879,University of North Alabama,AL,1,2,7,7,1177.0,7,0,False,Retained
+101897,Northeast Alabama Community College,AL,2,4,7,7,671.0,7,0,False,Retained
+101949,Alabama Southern Community College,AL,2,4,7,7,436.0,7,0,False,Retained
+101994,Reid State Technical College,AL,2,4,7,7,112.0,7,0,False,Retained
+102030,Bishop State Community College,AL,2,4,7,7,835.0,7,0,False,Retained
+102067,Shelton State Community College,AL,2,4,7,7,918.0,7,0,False,Retained
+102076,Snead State Community College,AL,2,4,7,7,707.0,7,0,False,Retained
+102094,University of South Alabama,AL,1,2,7,7,2084.0,7,0,False,Retained
+102313,H Councill Trenholm State Community College,AL,2,4,7,7,298.0,7,0,False,Retained
+102368,Troy University,AL,1,2,7,7,1830.0,7,0,False,Retained
+102429,Bevill State Community College,AL,2,4,7,7,1006.0,7,0,False,Retained
+102553,University of Alaska Anchorage,AK,1,2,7,7,1604.0,7,0,False,Retained
+102614,University of Alaska Fairbanks,AK,1,2,7,7,854.0,7,0,False,Retained
+102632,University of Alaska Southeast,AK,1,2,7,7,208.0,7,0,False,Retained
+103529,University of Alaska System of Higher Education,AK,1,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+103778,Thunderbird School of Global Management,AZ,1,1,5,0,0.0,0,0,False,No positive pre-treatment FTFT
+104151,Arizona State University-Tempe,AZ,1,2,7,7,9082.0,7,0,False,Retained
+104160,Arizona Western College,AZ,2,4,7,7,939.0,7,0,False,Retained
+104179,University of Arizona,AZ,1,2,7,7,6974.0,7,0,False,Retained
+104346,Central Arizona College,AZ,2,4,7,7,604.0,7,0,False,Retained
+104425,Cochise County Community College District,AZ,2,4,7,7,553.0,7,0,False,Retained
+104577,Eastern Arizona College,AZ,2,4,7,7,842.0,7,0,False,Retained
+104708,Glendale Community College,AZ,2,4,7,7,2424.0,7,0,False,Retained
+105136,Maricopa Community College System Office,AZ,2,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+105145,GateWay Community College,AZ,2,4,7,7,334.0,7,0,False,Retained
+105154,Mesa Community College,AZ,2,4,7,7,2417.0,7,0,False,Retained
+105206,Mohave Community College,AZ,2,4,7,7,261.0,7,0,False,Retained
+105297,Dine College,AZ,1,3,7,7,388.0,7,0,False,Retained
+105330,Northern Arizona University,AZ,1,2,7,7,5010.0,7,0,False,Retained
+105349,Northland Pioneer College,AZ,2,4,7,7,149.0,7,0,False,Retained
+105428,Phoenix College,AZ,2,4,7,7,790.0,7,0,False,Retained
+105525,Pima Community College,AZ,2,4,7,7,3542.0,7,0,False,Retained
+105668,Rio Salado College,AZ,2,4,7,7,430.0,7,0,False,Retained
+105747,Scottsdale Community College,AZ,2,4,7,7,1022.0,7,0,False,Retained
+105792,South Mountain Community College,AZ,2,4,7,7,456.0,7,0,False,Retained
+106148,Yavapai College,AZ,2,4,7,7,556.0,7,0,False,Retained
+106245,University of Arkansas at Little Rock,AR,1,2,7,7,871.0,7,0,False,Retained
+106263,University of Arkansas for Medical Sciences,AR,1,2,0,0,,7,0,False,No observed pre-treatment FTFT
+106397,University of Arkansas,AR,1,2,7,7,4938.0,7,0,False,Retained
+106412,University of Arkansas at Pine Bluff,AR,1,2,7,7,781.0,7,0,False,Retained
+106449,Arkansas State University-Beebe,AR,2,4,7,7,899.0,7,0,False,Retained
+106458,Arkansas State University-Main Campus,AR,1,2,7,7,1681.0,7,0,False,Retained
+106467,Arkansas Tech University,AR,1,2,7,7,1938.0,7,0,False,Retained
+106485,University of Arkansas at Monticello,AR,1,3,7,7,739.0,7,0,False,Retained
+106625,Black River Technical College,AR,2,4,7,7,473.0,7,0,False,Retained
+106704,University of Central Arkansas,AR,1,2,7,7,2177.0,7,0,False,Retained
+106795,Cossatot Community College of the University of Arkansas,AR,2,4,7,7,255.0,7,0,False,Retained
+106883,East Arkansas Community College,AR,2,4,7,7,292.0,7,0,False,Retained
+106980,National Park College,AR,2,4,7,7,508.0,7,0,False,Retained
+106999,University of Arkansas Community College-Batesville,AR,2,4,7,7,271.0,7,0,False,Retained
+107071,Henderson State University,AR,1,2,7,7,818.0,7,0,False,Retained
+107318,Arkansas State University Mid-South,AR,2,4,7,7,287.0,7,0,False,Retained
+107327,Arkansas Northeastern College,AR,2,4,7,7,334.0,7,0,False,Retained
+107460,North Arkansas College,AR,2,4,7,7,471.0,7,0,False,Retained
+107521,College of the Ouachitas,AR,2,4,7,7,173.0,7,0,False,Retained
+107549,Ozarka College,AR,2,4,7,7,306.0,7,0,False,Retained
+107585,University of Arkansas Community College-Morrilton,AR,2,4,7,7,536.0,7,0,False,Retained
+107619,Phillips Community College of the University of Arkansas,AR,2,4,7,7,204.0,7,0,False,Retained
+107637,Southeast Arkansas College,AR,2,4,7,7,290.0,7,0,False,Retained
+107664,Pulaski Technical College,AR,2,4,7,7,1177.0,7,0,False,Retained
+107725,University of Arkansas Community College-Hope,AR,2,4,7,7,312.0,7,0,False,Retained
+107743,University of Arkansas Community College Rich Mountain,AR,2,4,7,7,148.0,7,0,False,Retained
+107974,South Arkansas Community College,AR,2,4,7,7,194.0,7,0,False,Retained
+107983,Southern Arkansas University Main Campus,AR,1,2,7,7,846.0,7,0,False,Retained
+107992,Southern Arkansas University Tech,AR,2,4,7,7,211.0,7,0,False,Retained
+108056,University of Arkansas System Office,AR,1,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+108092,University of Arkansas-Fort Smith,AR,1,2,7,7,1337.0,7,0,False,Retained
+108667,College of Alameda,CA,2,4,7,7,269.0,7,0,False,Retained
+108807,Allan Hancock College,CA,2,4,7,7,960.0,7,0,False,Retained
+109208,American River College,CA,2,4,7,7,1434.0,7,7,True,Zero in-state tuition throughout pre-treatment
+109350,Antelope Valley College,CA,1,3,7,7,1085.0,7,0,False,Retained
+109819,Bakersfield College,CA,1,3,7,7,1979.0,7,0,False,Retained
+109907,Barstow Community College,CA,2,4,7,7,267.0,7,0,False,Retained
+110246,Butte College,CA,2,4,7,7,1355.0,7,0,False,Retained
+110334,Cabrillo College,CA,2,4,7,7,1081.0,7,0,False,Retained
+110398,University of California-Hastings College of Law,CA,1,1,0,0,,0,0,False,No observed pre-treatment FTFT
+110422,California Polytechnic State University-San Luis Obispo,CA,1,2,7,7,4928.0,7,1,False,Retained
+110486,California State University-Bakersfield,CA,1,2,7,7,1453.0,7,1,False,Retained
+110495,California State University-Stanislaus,CA,1,2,7,7,1330.0,7,1,False,Retained
+110501,California State University-Chancellors Office,CA,1,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+110510,California State University-San Bernardino,CA,1,2,7,7,2944.0,7,1,False,Retained
+110529,California State Polytechnic University-Pomona,CA,1,2,7,7,4079.0,7,1,False,Retained
+110538,California State University-Chico,CA,1,2,7,7,2907.0,7,1,False,Retained
+110547,California State University-Dominguez Hills,CA,1,2,7,7,1460.0,7,1,False,Retained
+110556,California State University-Fresno,CA,1,2,7,7,3537.0,7,1,False,Retained
+110565,California State University-Fullerton,CA,1,2,7,7,4512.0,7,1,False,Retained
+110574,California State University-East Bay,CA,1,2,7,7,1730.0,7,1,False,Retained
+110583,California State University-Long Beach,CA,1,2,7,7,4399.0,7,1,False,Retained
+110592,California State University-Los Angeles,CA,1,2,7,7,3688.0,7,1,False,Retained
+110608,California State University-Northridge,CA,1,2,7,7,5760.0,7,1,False,Retained
+110617,California State University-Sacramento,CA,1,2,7,7,3680.0,7,1,False,Retained
+110635,University of California-Berkeley,CA,1,2,7,7,6198.0,7,0,False,Retained
+110644,University of California-Davis,CA,1,2,7,7,5679.0,7,0,False,Retained
+110653,University of California-Irvine,CA,1,2,7,7,6540.0,7,0,False,Retained
+110662,University of California-Los Angeles,CA,1,2,7,7,6535.0,7,0,False,Retained
+110671,University of California-Riverside,CA,1,2,7,7,5345.0,7,0,False,Retained
+110680,University of California-San Diego,CA,1,2,7,7,5714.0,7,0,False,Retained
+110699,University of California-San Francisco,CA,1,1,0,0,,0,0,False,No observed pre-treatment FTFT
+110705,University of California-Santa Barbara,CA,1,2,7,7,4982.0,7,0,False,Retained
+110714,University of California-Santa Cruz,CA,1,2,7,7,4204.0,7,0,False,Retained
+111188,California State University Maritime Academy,CA,1,2,7,7,236.0,7,1,False,Retained
+111434,Canada College,CA,2,4,7,7,320.0,7,0,False,Retained
+111461,College of the Canyons,CA,2,4,7,7,1615.0,7,0,False,Retained
+111887,Cerritos College,CA,2,4,7,7,1692.0,7,0,False,Retained
+111896,Cerro Coso Community College,CA,2,4,7,7,251.0,7,0,False,Retained
+111920,Chabot College,CA,2,4,7,7,1056.0,7,7,True,Zero in-state tuition throughout pre-treatment
+111939,Chaffey College,CA,2,4,7,7,1681.0,7,0,False,Retained
+112172,Citrus College,CA,2,4,7,7,1354.0,7,0,False,Retained
+112190,City College of San Francisco,CA,2,4,7,7,1931.0,7,7,True,Zero in-state tuition throughout pre-treatment
+112376,Coast Community College District Office,CA,2,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+112385,Coastline Community College,CA,2,4,7,7,221.0,7,0,False,Retained
+112561,Columbia College,CA,2,4,7,7,298.0,7,0,False,Retained
+112686,El Camino College-Compton Center,CA,2,4,7,7,501.0,7,0,False,Retained
+112817,Contra Costa Community College District Office,CA,2,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+112826,Contra Costa College,CA,2,4,7,7,379.0,7,0,False,Retained
+113096,Cosumnes River College,CA,2,4,7,7,1055.0,7,7,True,Zero in-state tuition throughout pre-treatment
+113111,Crafton Hills College,CA,2,4,7,7,574.0,7,0,False,Retained
+113193,Cuesta College,CA,2,4,7,7,1200.0,7,0,False,Retained
+113218,Cuyamaca College,CA,2,4,7,7,669.0,7,0,False,Retained
+113236,Cypress College,CA,2,4,7,7,1266.0,7,0,False,Retained
+113333,De Anza College,CA,2,4,7,7,2778.0,7,0,False,Retained
+113573,College of the Desert,CA,2,4,7,7,1121.0,7,0,False,Retained
+113634,Diablo Valley College,CA,2,4,7,7,1478.0,7,0,False,Retained
+113856,East Los Angeles College,CA,2,4,7,7,1976.0,7,0,False,Retained
+113980,El Camino Community College District,CA,2,4,7,7,2614.0,7,0,False,Retained
+114266,Evergreen Valley College,CA,2,4,7,7,662.0,7,0,False,Retained
+114433,Feather River Community College District,CA,1,3,7,7,278.0,7,7,True,Zero in-state tuition throughout pre-treatment
+114716,Foothill College,CA,1,3,7,7,1312.0,7,0,False,Retained
+114789,Fresno City College,CA,2,4,7,7,2105.0,7,0,False,Retained
+114831,Foothill-De Anza Community College District,CA,1,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+114859,Fullerton College,CA,2,4,7,7,2157.0,7,0,False,Retained
+114938,Gavilan College,CA,2,4,7,7,490.0,7,0,False,Retained
+115001,Glendale Community College,CA,2,4,7,7,1593.0,7,0,False,Retained
+115126,Golden West College,CA,2,4,7,7,1303.0,7,0,False,Retained
+115287,Grossmont-Cuyamaca Community College District,CA,2,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+115296,Grossmont College,CA,2,4,7,7,1715.0,7,0,False,Retained
+115393,Hartnell College,CA,2,4,7,7,984.0,7,0,False,Retained
+115755,Humboldt State University,CA,1,2,7,7,1400.0,7,1,False,Retained
+115861,Imperial Valley College,CA,2,4,7,7,1152.0,7,0,False,Retained
+116439,Irvine Valley College,CA,2,4,7,7,1720.0,7,0,False,Retained
+117052,Reedley College,CA,2,4,7,7,1859.0,7,0,False,Retained
+117195,Lake Tahoe Community College,CA,2,4,7,7,227.0,7,0,False,Retained
+117247,Laney College,CA,2,4,7,7,416.0,7,0,False,Retained
+117274,Lassen Community College,CA,2,4,7,7,193.0,7,0,False,Retained
+117645,Long Beach City College,CA,2,4,7,7,2781.0,7,0,False,Retained
+117681,Los Angeles Community College District Office,CA,2,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+117690,Los Angeles Harbor College,CA,2,4,7,7,658.0,7,0,False,Retained
+117706,Los Angeles Pierce College,CA,2,4,7,7,1341.0,7,0,False,Retained
+117715,Los Angeles Southwest College,CA,2,4,7,7,261.0,7,0,False,Retained
+117724,Los Angeles Trade Technical College,CA,2,4,7,7,670.0,7,0,False,Retained
+117733,Los Angeles Valley College,CA,2,4,7,7,999.0,7,0,False,Retained
+117788,Los Angeles City College,CA,2,4,7,7,819.0,7,0,False,Retained
+117803,Los Angeles County College of Nursing and Allied Health,CA,2,4,0,0,,0,0,False,No observed pre-treatment FTFT
+117867,Los Angeles Mission College,CA,2,4,7,7,679.0,7,0,False,Retained
+117894,Los Medanos College,CA,2,4,7,7,784.0,7,0,False,Retained
+117900,Los Rios Community College District Office,CA,2,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+118347,College of Marin,CA,2,4,7,7,336.0,7,0,False,Retained
+118684,Mendocino College,CA,2,4,7,7,253.0,7,0,False,Retained
+118718,Merced College,CA,2,4,7,7,1262.0,7,0,False,Retained
+118772,Merritt College,CA,2,4,7,7,260.0,7,0,False,Retained
+118912,MiraCosta College,CA,2,4,7,7,1459.0,7,0,False,Retained
+118930,Mission College,CA,2,4,7,7,452.0,7,0,False,Retained
+118976,Modesto Junior College,CA,1,3,7,7,1629.0,7,0,False,Retained
+119067,Monterey Peninsula College,CA,2,4,7,7,632.0,7,0,False,Retained
+119137,Moorpark College,CA,2,4,7,7,1826.0,7,0,False,Retained
+119164,Mt San Antonio College,CA,2,4,7,7,2693.0,7,0,False,Retained
+119216,Mt San Jacinto Community College District,CA,2,4,7,7,1619.0,7,0,False,Retained
+119331,Napa Valley College,CA,2,4,7,7,589.0,7,0,False,Retained
+120023,North Orange County Community College District,CA,2,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+120290,Ohlone College,CA,2,4,7,7,838.0,7,0,False,Retained
+120342,Orange Coast College,CA,2,4,7,7,2587.0,7,0,False,Retained
+120421,Oxnard College,CA,2,4,7,7,585.0,7,0,False,Retained
+120953,Palo Verde College,CA,2,4,7,7,89.0,7,0,False,Retained
+120971,Palomar College,CA,2,4,7,7,2218.0,7,0,False,Retained
+121044,Pasadena City College,CA,2,4,7,7,3343.0,7,0,False,Retained
+121178,Peralta Community College System Office,CA,2,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+121363,Porterville College,CA,2,4,7,7,521.0,7,0,False,Retained
+121619,Santa Ana College,CA,1,3,7,7,1697.0,7,0,False,Retained
+121707,College of the Redwoods,CA,2,4,7,7,460.0,7,0,False,Retained
+121886,Rio Hondo College,CA,1,3,7,7,1484.0,7,0,False,Retained
+121901,Riverside City College,CA,2,4,7,7,1674.0,7,0,False,Retained
+122180,Sacramento City College,CA,2,4,7,7,1354.0,7,7,True,Zero in-state tuition throughout pre-treatment
+122205,Saddleback College,CA,2,4,7,7,1856.0,7,0,False,Retained
+122320,San Diego Community College District-District Office,CA,2,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+122339,San Diego City College,CA,2,4,7,7,1034.0,7,0,False,Retained
+122375,San Diego Mesa College,CA,1,3,7,7,1474.0,7,0,False,Retained
+122384,San Diego Miramar College,CA,2,4,7,7,804.0,7,0,False,Retained
+122409,San Diego State University,CA,1,2,7,7,4955.0,7,1,False,Retained
+122597,San Francisco State University,CA,1,2,7,7,4081.0,7,1,False,Retained
+122658,San Joaquin Delta College,CA,2,4,7,7,2109.0,7,0,False,Retained
+122737,San Jose-Evergreen Community College District,CA,2,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+122746,San Jose City College,CA,2,4,7,7,551.0,7,0,False,Retained
+122755,San Jose State University,CA,1,2,7,7,3857.0,7,1,False,Retained
+122782,San Mateo County Community College District Office,CA,1,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+122791,College of San Mateo,CA,2,4,7,7,856.0,7,0,False,Retained
+122889,Santa Barbara City College,CA,2,4,7,7,3057.0,7,0,False,Retained
+122977,Santa Monica College,CA,1,3,7,7,3628.0,7,0,False,Retained
+123013,Santa Rosa Junior College,CA,2,4,7,7,1579.0,7,0,False,Retained
+123217,College of the Sequoias,CA,2,4,7,7,1696.0,7,0,False,Retained
+123299,Shasta College,CA,1,3,7,7,867.0,7,0,False,Retained
+123341,Sierra College,CA,2,4,7,7,1898.0,7,0,False,Retained
+123484,College of the Siskiyous,CA,2,4,7,7,265.0,7,0,False,Retained
+123493,Charles A Jones Career and Education Center,CA,2,6,7,7,663.0,0,0,False,Retained
+123509,Skyline College,CA,1,3,7,7,598.0,7,0,False,Retained
+123527,San Bernardino Valley College,CA,2,4,7,7,983.0,7,7,True,Zero in-state tuition throughout pre-treatment
+123563,Solano Community College,CA,2,4,7,7,855.0,7,0,False,Retained
+123572,Sonoma State University,CA,1,2,7,7,1866.0,7,1,False,Retained
+123800,Southwestern College,CA,2,4,7,7,2009.0,7,0,False,Retained
+123925,State Center Community College District,CA,2,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+124113,Taft College,CA,2,4,7,7,417.0,7,0,False,Retained
+124557,University of California-System Administration Central Office,CA,1,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+125019,Ventura County Community College System Office,CA,2,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+125028,Ventura College,CA,2,4,7,7,1283.0,7,0,False,Retained
+125091,Victor Valley College,CA,2,4,7,7,1171.0,7,0,False,Retained
+125170,Berkeley City College,CA,2,4,7,7,476.0,7,0,False,Retained
+125222,West Valley Mission Community College District Office,CA,2,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+125462,West Hills College-Coalinga,CA,2,4,7,7,349.0,7,0,False,Retained
+125471,West Los Angeles College,CA,1,3,7,7,560.0,7,0,False,Retained
+125499,West Valley College,CA,2,4,7,7,841.0,7,0,False,Retained
+126100,Yosemite Community College District Office,CA,1,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+126119,Yuba College,CA,2,4,7,7,784.0,7,0,False,Retained
+126182,Adams State University,CO,1,2,7,7,569.0,7,0,False,Retained
+126207,Aims Community College,CO,2,4,7,7,434.0,7,0,False,Retained
+126289,Arapahoe Community College,CO,2,4,7,7,472.0,7,0,False,Retained
+126562,University of Colorado Denver/Anschutz Medical Campus,CO,1,2,7,7,1368.0,7,0,False,Retained
+126580,University of Colorado Colorado Springs,CO,1,2,7,7,1961.0,7,0,False,Retained
+126614,University of Colorado Boulder,CO,1,2,7,7,6378.0,7,0,False,Retained
+126711,Colorado Mountain College,CO,1,3,7,7,422.0,7,0,False,Retained
+126748,Colorado Northwestern Community College,CO,2,4,7,7,175.0,7,0,False,Retained
+126775,Colorado School of Mines,CO,1,2,7,7,1003.0,7,0,False,Retained
+126818,Colorado State University-Fort Collins,CO,1,2,7,7,4851.0,7,0,False,Retained
+126863,Community College of Aurora,CO,2,4,7,7,494.0,7,0,False,Retained
+126915,Delta Montrose Technical College,CO,2,6,7,7,103.0,0,0,False,Retained
+126942,Community College of Denver,CO,2,4,7,7,891.0,7,0,False,Retained
+127185,Fort Lewis College,CO,1,2,7,7,862.0,7,0,False,Retained
+127200,Front Range Community College,CO,2,4,7,7,1544.0,7,0,False,Retained
+127389,Lamar Community College,CO,2,4,7,7,192.0,7,0,False,Retained
+127556,Colorado Mesa University,CO,1,2,7,7,2081.0,7,0,False,Retained
+127565,Metropolitan State University of Denver,CO,1,2,7,7,2023.0,7,0,False,Retained
+127617,Morgan Community College,CO,2,4,7,7,95.0,7,0,False,Retained
+127732,Northeastern Junior College,CO,2,4,7,7,442.0,7,0,False,Retained
+127741,University of Northern Colorado,CO,1,2,7,7,2267.0,7,0,False,Retained
+127778,Otero Junior College,CO,2,4,7,7,283.0,7,0,False,Retained
+127820,Pikes Peak Community College,CO,2,4,7,7,1612.0,7,0,False,Retained
+127884,Pueblo Community College,CO,1,3,7,7,666.0,7,0,False,Retained
+127909,Red Rocks Community College,CO,1,3,7,7,836.0,7,0,False,Retained
+128106,Colorado State University-Pueblo,CO,1,2,7,7,1027.0,7,0,False,Retained
+128151,Pickens Technical College,CO,2,6,7,7,385.0,7,0,False,Retained
+128258,Trinidad State Junior College,CO,2,4,7,7,302.0,7,0,False,Retained
+128300,University of Colorado System Office,CO,1,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+128328,United States Air Force Academy,CO,1,2,7,7,1245.0,5,5,False,Federal service academy
+128391,Western State Colorado University,CO,1,2,7,7,479.0,7,0,False,Retained
+128577,Asnuntuck Community College,CT,2,4,7,7,228.0,7,0,False,Retained
+128771,Central Connecticut State University,CT,1,2,7,7,1374.0,7,0,False,Retained
+128780,Charter Oak State College,CT,1,2,1,1,1.0,7,0,False,Howard Appendix A / named exclusion
+129020,University of Connecticut,CT,1,2,7,7,3808.0,7,0,False,Retained
+129215,Eastern Connecticut State University,CT,1,2,7,7,995.0,7,0,False,Retained
+129367,Capital Community College,CT,2,4,7,7,425.0,7,0,False,Retained
+129543,Housatonic Community College,CT,2,4,7,7,858.0,7,0,False,Retained
+129695,Manchester Community College,CT,2,4,7,7,1103.0,7,0,False,Retained
+129729,Naugatuck Valley Community College,CT,2,4,7,7,1004.0,7,0,False,Retained
+129756,Middlesex Community College,CT,2,4,7,7,399.0,7,0,False,Retained
+129808,Three Rivers Community College,CT,2,4,7,7,670.0,7,0,False,Retained
+130004,Norwalk Community College,CT,2,4,7,7,693.0,7,0,False,Retained
+130040,Northwestern Connecticut Community College,CT,2,4,7,7,193.0,7,0,False,Retained
+130217,Quinebaug Valley Community College,CT,2,4,7,7,320.0,7,0,False,Retained
+130396,Gateway Community College,CT,2,4,7,7,894.0,7,0,False,Retained
+130493,Southern Connecticut State University,CT,1,2,7,7,1394.0,7,0,False,Retained
+130606,Tunxis Community College,CT,2,4,7,7,613.0,7,0,False,Retained
+130624,United States Coast Guard Academy,CT,1,2,7,7,298.0,7,7,True,Federal service academy
+130776,Western Connecticut State University,CT,1,2,7,7,975.0,7,0,False,Retained
+130882,Delaware Technical Community College-Central Office,DE,1,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+130907,Delaware Technical Community College-Terry,DE,1,3,7,7,2427.0,7,0,False,Retained
+130934,Delaware State University,DE,1,2,7,7,1062.0,7,0,False,Retained
+130943,University of Delaware,DE,1,2,7,7,4510.0,7,0,False,Retained
+132374,Atlantic Technical College,FL,2,6,7,7,1184.0,0,0,False,Retained
+132675,Bradford-Union Technical Center,FL,2,6,7,7,140.0,0,0,False,Retained
+132693,Eastern Florida State College,FL,1,3,7,7,2090.0,7,0,False,Retained
+132709,Broward College,FL,1,3,7,7,4198.0,7,0,False,Retained
+132851,College of Central Florida,FL,1,3,7,7,900.0,7,0,False,Retained
+132903,University of Central Florida,FL,1,2,7,7,6324.0,7,0,False,Retained
+133021,Chipola College,FL,1,3,7,7,407.0,7,0,False,Retained
+133155,Lorenzo Walker Technical College,FL,2,6,7,7,327.0,0,0,False,Retained
+133386,Daytona State College,FL,1,3,7,7,1887.0,7,0,False,Retained
+133508,Florida SouthWestern State College,FL,1,3,7,7,1851.0,7,0,False,Retained
+133650,Florida Agricultural and Mechanical University,FL,1,2,7,7,2702.0,7,0,False,Retained
+133669,Florida Atlantic University,FL,1,2,7,7,3298.0,7,0,False,Retained
+133702,Florida State College at Jacksonville,FL,1,3,7,7,2564.0,7,0,False,Retained
+133951,Florida International University,FL,1,2,7,7,4304.0,7,0,False,Retained
+133960,Florida Keys Community College,FL,2,4,7,7,204.0,7,0,False,Retained
+134097,Florida State University,FL,1,2,7,7,6123.0,7,0,False,Retained
+134130,University of Florida,FL,1,2,7,7,6848.0,7,0,False,Retained
+134291,George Stone Technical Center,FL,2,6,7,7,346.0,0,0,False,Retained
+134307,George T Baker Aviation Technical College,FL,2,6,7,7,132.0,2,0,False,Retained
+134343,Gulf Coast State College,FL,1,3,7,7,716.0,7,0,False,Retained
+134495,Hillsborough Community College,FL,2,4,7,7,3450.0,7,0,False,Retained
+134608,Indian River State College,FL,1,3,7,7,1761.0,7,0,False,Retained
+135160,Florida Gateway College,FL,1,3,7,7,362.0,7,0,False,Retained
+135188,Lake-Sumter State College,FL,1,3,7,7,602.0,7,0,False,Retained
+135267,Fort Myers Technical College,FL,2,6,7,7,499.0,0,0,False,Retained
+135294,Lindsey Hopkins Technical College,FL,2,6,7,7,223.0,0,0,False,Retained
+135391,State College of Florida-Manatee-Sarasota,FL,1,3,7,7,1378.0,7,0,False,Retained
+135407,Manatee Technical College,FL,2,6,7,7,903.0,0,0,False,Retained
+135647,Miami Lakes Educational Center and Technical College,FL,2,6,7,7,938.0,0,0,False,Retained
+135717,Miami Dade College,FL,1,3,7,7,9467.0,7,0,False,Retained
+135735,Orange Technical College-Mid Florida Campus,FL,2,6,7,7,508.0,0,0,False,Retained
+136145,North Florida Community College,FL,2,4,7,7,212.0,7,0,False,Retained
+136172,University of North Florida,FL,1,2,7,7,1930.0,7,0,False,Retained
+136233,Northwest Florida State College,FL,1,3,7,7,754.0,7,0,False,Retained
+136303,Orange Technical College-Orlando Campus,FL,2,6,7,7,339.0,0,0,False,Retained
+136358,Palm Beach State College,FL,1,3,7,7,3044.0,7,0,False,Retained
+136400,Pasco-Hernando State College,FL,1,3,7,7,1636.0,7,0,False,Retained
+136473,Pensacola State College,FL,1,3,7,7,1265.0,7,0,False,Retained
+136491,Pinellas Technical College-Clearwater,FL,2,6,7,7,608.0,0,0,False,Retained
+136516,Polk State College,FL,1,3,7,7,1201.0,7,0,False,Retained
+136659,Radford M Locklin Technical Center,FL,2,6,7,7,108.0,3,0,False,Retained
+136826,Robert Morgan Educational Center and Technical College,FL,2,6,7,7,216.0,0,0,False,Retained
+137078,St Petersburg College,FL,1,3,7,7,2420.0,7,0,False,Retained
+137087,Pinellas Technical College-St. Petersburg,FL,2,6,7,7,646.0,0,0,False,Retained
+137096,Santa Fe College,FL,1,3,7,7,1919.0,7,0,False,Retained
+137209,Seminole State College of Florida,FL,1,3,7,7,2574.0,7,0,False,Retained
+137245,Sheridan Technical College,FL,2,6,7,7,773.0,0,0,False,Retained
+137281,Saint Johns River State College,FL,1,3,7,7,759.0,7,0,False,Retained
+137315,South Florida State College,FL,1,3,7,7,395.0,7,0,False,Retained
+137351,University of South Florida-Main Campus,FL,1,2,7,7,4392.0,7,0,False,Retained
+137713,RIVEROAK Technical College,FL,2,6,7,7,102.0,0,0,False,Retained
+137759,Tallahassee Community College,FL,1,3,7,7,2559.0,7,0,False,Retained
+137865,Tom P Haney Technical Center,FL,2,6,7,7,160.0,0,0,False,Retained
+138187,Valencia College,FL,1,3,7,7,5730.0,7,0,False,Retained
+138284,Florida Panhandle Technical College,FL,2,6,7,7,295.0,0,0,False,Retained
+138354,The University of West Florida,FL,1,2,7,7,1625.0,7,0,False,Retained
+138372,Orange Technical College-Westside Campus,FL,2,6,7,7,295.0,0,0,False,Retained
+138479,William T McFatter Technical College,FL,2,6,7,7,629.0,0,0,False,Retained
+138497,Withlacoochee Technical College,FL,2,6,7,7,320.0,0,0,False,Retained
+138558,Abraham Baldwin Agricultural College,GA,1,3,7,7,1114.0,7,0,False,Retained
+138682,Albany Technical College,GA,2,4,7,7,553.0,7,0,False,Retained
+138691,Darton State College,GA,1,3,7,7,1068.0,7,0,False,Retained
+138716,Albany State University,GA,1,2,7,7,1028.0,7,0,False,Retained
+138789,Armstrong State University,GA,1,2,7,7,1161.0,7,0,False,Retained
+138840,Atlanta Technical College,GA,2,4,7,7,488.0,7,0,False,Retained
+138901,Atlanta Metropolitan State College,GA,1,3,7,7,473.0,7,0,False,Retained
+138956,Augusta Technical College,GA,2,4,7,7,626.0,7,0,False,Retained
+139010,Bainbridge State College,GA,1,3,7,7,567.0,7,0,False,Retained
+139250,College of Coastal Georgia,GA,1,3,7,7,733.0,7,0,False,Retained
+139278,West Georgia Technical College,GA,2,4,7,7,911.0,7,0,False,Retained
+139311,Clayton  State University,GA,1,2,7,7,535.0,7,0,False,Retained
+139357,Columbus Technical College,GA,2,4,7,7,467.0,7,0,False,Retained
+139366,Columbus State University,GA,1,2,7,7,1154.0,7,0,False,Retained
+139384,Georgia Northwestern Technical College,GA,2,4,7,7,849.0,7,0,False,Retained
+139463,Dalton State College,GA,1,3,7,7,1156.0,7,0,False,Retained
+139621,East Georgia State College,GA,1,3,7,7,1541.0,7,0,False,Retained
+139700,Georgia Highlands College,GA,1,3,7,7,1125.0,7,0,False,Retained
+139719,Fort Valley State University,GA,1,2,7,7,1049.0,7,0,False,Retained
+139746,Grady Health System Professional Schools,GA,2,6,0,0,,7,0,False,No observed pre-treatment FTFT
+139755,Georgia Institute of Technology-Main Campus,GA,1,2,7,7,3087.0,7,0,False,Retained
+139764,Georgia Southwestern State University,GA,1,2,7,7,475.0,7,0,False,Retained
+139861,Georgia College and State University,GA,1,2,7,7,1473.0,7,0,False,Retained
+139931,Georgia Southern University,GA,1,2,7,7,3597.0,7,0,False,Retained
+139940,Georgia State University,GA,1,2,7,7,3836.0,7,0,False,Retained
+139959,University of Georgia,GA,1,2,7,7,5470.0,7,0,False,Retained
+139968,Gordon State College,GA,1,3,7,7,1594.0,7,0,False,Retained
+139986,Southern Crescent Technical College,GA,2,4,7,7,719.0,7,0,False,Retained
+140012,Gwinnett Technical College,GA,2,4,7,7,554.0,7,0,False,Retained
+140243,Lanier Technical College,GA,2,4,7,7,424.0,7,0,False,Retained
+140331,Chattahoochee Technical College,GA,2,4,7,7,1520.0,7,0,False,Retained
+140678,North Georgia Technical College,GA,2,4,7,7,562.0,7,0,False,Retained
+140942,Savannah Technical College,GA,2,4,7,7,551.0,7,0,False,Retained
+140960,Savannah State University,GA,1,2,7,7,1264.0,7,0,False,Retained
+141006,South Georgia Technical College,GA,2,4,7,7,530.0,7,0,False,Retained
+141255,Wiregrass Georgia Technical College,GA,2,4,7,7,613.0,7,0,False,Retained
+141264,Valdosta State University,GA,1,2,7,7,2528.0,7,0,False,Retained
+141334,University of West Georgia,GA,1,2,7,7,2375.0,7,0,False,Retained
+141565,University of Hawaii at Hilo,HI,1,2,7,7,489.0,7,0,False,Retained
+141574,University of Hawaii at Manoa,HI,1,2,7,7,1957.0,7,0,False,Retained
+141680,Honolulu Community College,HI,2,4,7,7,491.0,7,0,False,Retained
+141796,Kapiolani Community College,HI,2,4,7,7,842.0,7,0,False,Retained
+141802,Kauai Community College,HI,2,4,7,7,212.0,7,0,False,Retained
+141811,Leeward Community College,HI,2,4,7,7,946.0,7,0,False,Retained
+141839,University of Hawaii Maui College,HI,1,3,7,7,548.0,7,0,False,Retained
+141963,University of Hawaii System Office,HI,1,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+141981,University of Hawaii-West Oahu,HI,1,2,7,7,266.0,7,0,False,Retained
+141990,Windward Community College,HI,2,4,7,7,304.0,7,0,False,Retained
+142115,Boise State University,ID,1,2,7,7,2526.0,7,0,False,Retained
+142179,Eastern Idaho Technical College,ID,2,4,7,7,72.0,7,0,False,Retained
+142276,Idaho State University,ID,1,2,7,7,1624.0,7,0,False,Retained
+142285,University of Idaho,ID,1,2,7,7,1719.0,7,1,False,Retained
+142328,Lewis-Clark State College,ID,1,2,7,7,596.0,7,0,False,Retained
+142443,North Idaho College,ID,2,4,7,7,928.0,7,0,False,Retained
+142559,College of Southern Idaho,ID,2,4,7,7,1148.0,7,0,False,Retained
+143215,Southwestern Illinois College,IL,2,4,7,7,1140.0,7,0,False,Retained
+143279,Black Hawk College,IL,2,4,7,7,652.0,7,0,False,Retained
+143613,Carl Sandburg College,IL,2,4,7,7,363.0,7,0,False,Retained
+144005,Chicago State University,IL,1,2,7,7,523.0,7,0,False,Retained
+144157,City Colleges of Chicago-Kennedy-King College,IL,2,4,7,7,818.0,7,0,False,Retained
+144166,City Colleges of Chicago-Malcolm X College,IL,2,4,7,7,620.0,7,0,False,Retained
+144175,City Colleges of Chicago-Olive-Harvey College,IL,2,4,7,7,474.0,7,0,False,Retained
+144184,City Colleges of Chicago-Harry S Truman College,IL,2,4,7,7,954.0,7,0,False,Retained
+144193,City Colleges of Chicago-Richard J Daley College,IL,2,4,7,7,533.0,7,0,False,Retained
+144209,City Colleges of Chicago-Harold Washington College,IL,2,4,7,7,1403.0,7,0,False,Retained
+144218,City Colleges of Chicago-Wilbur Wright College,IL,2,4,7,7,1224.0,7,0,False,Retained
+144500,City Colleges of Chicago-District Office,IL,2,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+144564,Danville Area Community College,IL,2,4,7,7,702.0,7,0,False,Retained
+144865,College of DuPage,IL,2,4,7,7,2820.0,7,0,False,Retained
+144892,Eastern Illinois University,IL,1,2,7,7,1461.0,7,0,False,Retained
+144944,Elgin Community College,IL,2,4,7,7,975.0,7,0,False,Retained
+145336,Governors State University,IL,1,2,3,3,218.0,7,0,False,Retained
+145521,Highland Community College,IL,2,4,7,7,401.0,7,0,False,Retained
+145600,University of Illinois at Chicago,IL,1,2,7,7,3462.0,7,0,False,Retained
+145637,University of Illinois at Urbana-Champaign,IL,1,2,7,7,7581.0,7,0,False,Retained
+145682,Illinois Central College,IL,2,4,7,7,1154.0,7,0,False,Retained
+145707,Olney Central College,IL,2,4,7,7,257.0,7,0,False,Retained
+145813,Illinois State University,IL,1,2,7,7,3682.0,7,0,False,Retained
+145831,Illinois Valley Community College,IL,2,4,7,7,257.0,7,0,False,Retained
+146205,John A Logan College,IL,2,4,7,7,581.0,7,0,False,Retained
+146278,John Wood Community College,IL,2,4,7,7,516.0,7,0,False,Retained
+146296,Joliet Junior College,IL,2,4,7,7,1095.0,7,0,False,Retained
+146348,Kankakee Community College,IL,2,4,7,7,282.0,7,0,False,Retained
+146366,Kaskaskia College,IL,2,4,7,7,984.0,7,0,False,Retained
+146418,Kishwaukee College,IL,2,4,7,7,611.0,7,0,False,Retained
+146472,College of Lake County,IL,2,4,7,7,1244.0,7,0,False,Retained
+146506,Lake Land College,IL,2,4,7,7,976.0,7,0,False,Retained
+146603,Lewis and Clark Community College,IL,2,4,7,7,621.0,7,0,False,Retained
+146685,Lincoln Land Community College,IL,2,4,7,7,1024.0,7,0,False,Retained
+147004,McHenry County College,IL,2,4,7,7,748.0,7,0,False,Retained
+147378,Moraine Valley Community College,IL,2,4,7,7,1775.0,7,0,False,Retained
+147411,Morton College,IL,2,4,7,7,433.0,7,0,False,Retained
+147703,Northern Illinois University,IL,1,2,7,7,2663.0,7,0,False,Retained
+147776,Northeastern Illinois University,IL,1,2,7,7,1000.0,7,0,False,Retained
+147800,Oakton Community College,IL,2,4,7,7,846.0,7,0,False,Retained
+147916,Parkland College,IL,2,4,7,7,948.0,7,0,False,Retained
+148007,Prairie State College,IL,2,4,7,7,665.0,7,0,False,Retained
+148256,Rend Lake College,IL,2,4,7,7,1112.0,7,0,False,Retained
+148292,Richland Community College,IL,2,4,7,7,299.0,7,0,False,Retained
+148380,Rock Valley College,IL,2,4,7,7,994.0,7,0,False,Retained
+148654,University of Illinois at Springfield,IL,1,2,7,7,312.0,7,0,False,Retained
+148672,Sauk Valley Community College,IL,2,4,7,7,374.0,7,0,False,Retained
+148821,Shawnee Community College,IL,2,4,7,7,114.0,7,0,False,Retained
+148937,Southeastern Illinois College,IL,2,4,7,7,253.0,7,0,False,Retained
+148991,Spoon River College,IL,2,4,7,7,349.0,7,0,False,Retained
+149222,Southern Illinois University-Carbondale,IL,1,2,7,7,2756.0,7,0,False,Retained
+149231,Southern Illinois University-Edwardsville,IL,1,2,7,7,2093.0,7,0,False,Retained
+149240,Southern Illinois University-System Office,IL,1,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+149365,South Suburban College,IL,2,4,7,7,727.0,7,0,False,Retained
+149532,Triton College,IL,2,4,7,7,1398.0,7,0,False,Retained
+149587,University of Illinois University Administration,IL,1,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+149727,Waubonsee Community College,IL,2,4,7,7,1081.0,7,0,False,Retained
+149772,Western Illinois University,IL,1,2,7,7,1920.0,7,0,False,Retained
+149842,William Rainey Harper College,IL,2,4,7,7,1584.0,7,0,False,Retained
+150136,Ball State University,IN,1,2,7,7,3866.0,7,0,False,Retained
+150987,Ivy Tech Community College,IN,2,4,7,7,9953.0,7,0,False,Retained
+151102,Indiana University-Purdue University-Fort Wayne,IN,1,2,7,7,2120.0,7,0,False,Retained
+151111,Indiana University-Purdue University-Indianapolis,IN,1,2,7,7,3836.0,7,0,False,Retained
+151306,University of Southern Indiana,IN,1,2,7,7,2049.0,7,0,False,Retained
+151324,Indiana State University,IN,1,2,7,7,2772.0,7,0,False,Retained
+151333,Indiana University-Kokomo,IN,1,2,7,7,553.0,7,0,False,Retained
+151342,Indiana University-South Bend,IN,1,2,7,7,897.0,7,0,False,Retained
+151351,Indiana University-Bloomington,IN,1,2,7,7,7846.0,7,0,False,Retained
+151360,Indiana University-Northwest,IN,1,2,7,7,786.0,7,0,False,Retained
+151379,Indiana University-Southeast,IN,1,2,7,7,946.0,7,0,False,Retained
+151388,Indiana University-East,IN,1,2,7,7,392.0,7,0,False,Retained
+152248,Purdue University-Calumet Campus,IN,1,2,7,7,986.0,7,0,False,Retained
+152266,Purdue University-North Central Campus,IN,1,2,7,7,768.0,7,0,False,Retained
+152637,Vincennes University,IN,1,3,7,7,2829.0,7,0,False,Retained
+153214,Des Moines Area Community College,IA,2,4,7,7,2763.0,7,0,False,Retained
+153296,Ellsworth Community College,IA,2,4,7,7,353.0,7,0,False,Retained
+153311,Eastern Iowa Community College District,IA,2,4,7,7,1281.0,7,0,False,Retained
+153445,Hawkeye Community College,IA,2,4,7,7,1328.0,7,0,False,Retained
+153472,Indian Hills Community College,IA,2,4,7,7,1116.0,7,0,False,Retained
+153524,Iowa Central Community College,IA,2,4,7,7,1239.0,7,0,False,Retained
+153533,Iowa Lakes Community College,IA,2,4,7,7,490.0,7,0,False,Retained
+153603,Iowa State University,IA,1,2,7,7,6202.0,7,0,False,Retained
+153630,Iowa Western Community College,IA,2,4,7,7,1321.0,7,0,False,Retained
+153658,University of Iowa,IA,1,2,7,7,5224.0,7,0,False,Retained
+153737,Kirkwood Community College,IA,2,4,7,7,3467.0,7,0,False,Retained
+153922,Marshalltown Community College,IA,2,4,7,7,438.0,7,0,False,Retained
+154059,North Iowa Area Community College,IA,2,4,7,7,738.0,7,0,False,Retained
+154095,University of Northern Iowa,IA,1,2,7,7,1962.0,7,0,False,Retained
+154110,Northeast Iowa Community College,IA,2,4,7,7,744.0,7,0,False,Retained
+154129,Northwest Iowa Community College,IA,2,4,7,7,272.0,7,0,False,Retained
+154378,Southeastern Community College,IA,2,4,7,7,410.0,7,0,False,Retained
+154396,Southwestern Community College,IA,2,4,7,7,326.0,7,0,False,Retained
+154572,Western Iowa Tech Community College,IA,2,4,7,7,692.0,7,0,False,Retained
+154642,Allen County Community College,KS,2,4,7,7,435.0,7,0,False,Retained
+154697,Barton County Community College,KS,2,4,7,7,544.0,7,0,False,Retained
+154800,Butler Community College,KS,2,4,7,7,1462.0,7,0,False,Retained
+154907,Cloud County Community College,KS,2,4,7,7,382.0,7,0,False,Retained
+154925,Coffeyville Community College,KS,2,4,7,7,508.0,7,0,False,Retained
+154934,Colby Community College,KS,2,4,7,7,347.0,7,0,False,Retained
+154952,Cowley County Community College,KS,2,4,7,7,863.0,7,0,False,Retained
+154998,Dodge City Community College,KS,2,4,7,7,429.0,7,0,False,Retained
+155025,Emporia State University,KS,1,2,7,7,732.0,7,0,False,Retained
+155052,Flint Hills Technical College,KS,2,4,7,7,155.0,7,0,False,Retained
+155061,Fort Hays State University,KS,1,2,7,7,981.0,7,0,False,Retained
+155098,Fort Scott Community College,KS,2,4,7,7,486.0,7,0,False,Retained
+155104,Garden City Community College,KS,2,4,7,7,523.0,7,0,False,Retained
+155140,Haskell Indian Nations University,KS,1,3,7,7,228.0,7,7,True,Zero in-state tuition throughout pre-treatment
+155186,Highland Community College,KS,2,4,7,7,508.0,7,0,False,Retained
+155195,Hutchinson Community College,KS,2,4,7,7,1028.0,7,0,False,Retained
+155201,Independence Community College,KS,2,4,7,7,291.0,7,0,False,Retained
+155210,Johnson County Community College,KS,2,4,7,7,1656.0,7,0,False,Retained
+155292,Kansas City Kansas Community College,KS,2,4,7,7,658.0,7,0,False,Retained
+155317,University of Kansas,KS,1,2,7,7,4130.0,7,0,False,Retained
+155399,Kansas State University,KS,1,2,7,7,3786.0,7,0,False,Retained
+155450,Labette Community College,KS,2,4,7,7,240.0,7,0,False,Retained
+155487,Manhattan Area Technical College,KS,2,4,7,7,128.0,7,0,False,Retained
+155566,Neosho County Community College,KS,2,4,7,7,339.0,7,0,False,Retained
+155593,North Central Kansas Technical College,KS,2,4,7,7,226.0,7,0,False,Retained
+155618,Northwest Kansas Technical College,KS,2,4,7,7,216.0,0,0,False,Retained
+155681,Pittsburg State University,KS,1,2,7,7,1154.0,7,0,False,Retained
+155715,Pratt Community College,KS,2,4,7,7,313.0,7,0,False,Retained
+155830,Salina Area Technical College,KS,2,4,7,7,204.0,7,0,False,Retained
+155858,Seward County Community College,KS,2,4,7,7,387.0,7,0,False,Retained
+156082,Washburn University,KS,1,2,7,7,850.0,7,0,False,Retained
+156107,Wichita Area Technical College,KS,2,4,7,7,316.0,7,0,False,Retained
+156125,Wichita State University,KS,1,2,7,7,1446.0,7,0,False,Retained
+156231,Ashland Community and Technical College,KY,2,4,7,7,562.0,7,0,False,Retained
+156338,Southcentral Kentucky Community and Technical College,KY,2,4,7,7,363.0,7,0,False,Retained
+156392,Bluegrass Community and Technical College,KY,2,4,7,7,1722.0,7,0,False,Retained
+156620,Eastern Kentucky University,KY,1,2,7,7,2729.0,7,0,False,Retained
+156648,Elizabethtown Community and Technical College,KY,2,4,7,7,1045.0,7,0,False,Retained
+156790,Hazard Community and Technical College,KY,2,4,7,7,553.0,7,0,False,Retained
+156851,Henderson Community College,KY,2,4,7,7,177.0,7,0,False,Retained
+156860,Hopkinsville Community College,KY,2,4,7,7,446.0,7,0,False,Retained
+156921,Jefferson Community and Technical College,KY,2,4,7,7,1122.0,7,0,False,Retained
+157058,Kentucky State University,KY,1,2,7,7,612.0,7,0,False,Retained
+157085,University of Kentucky,KY,1,2,7,7,5167.0,7,0,False,Retained
+157289,University of Louisville,KY,1,2,7,7,2832.0,7,0,False,Retained
+157304,Madisonville Community College,KY,2,4,7,7,364.0,7,0,False,Retained
+157331,Maysville Community and Technical College,KY,2,4,7,7,453.0,7,0,False,Retained
+157386,Morehead State University,KY,1,2,7,7,1691.0,7,0,False,Retained
+157401,Murray State University,KY,1,2,7,7,1603.0,7,0,False,Retained
+157438,Gateway Community and Technical College,KY,2,4,7,7,336.0,7,0,False,Retained
+157447,Northern Kentucky University,KY,1,2,7,7,2231.0,7,0,False,Retained
+157483,West Kentucky Community and Technical College,KY,2,4,7,7,743.0,7,0,False,Retained
+157553,Big Sandy Community and Technical College,KY,2,4,7,7,524.0,7,0,False,Retained
+157711,Somerset Community College,KY,2,4,7,7,1128.0,7,0,False,Retained
+157739,Southeast Kentucky Community and Technical College,KY,2,4,7,7,396.0,7,0,False,Retained
+157854,Kentucky Community and Technical College System,KY,2,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+157951,Western Kentucky University,KY,1,2,7,7,3296.0,7,0,False,Retained
+158088,Central Louisiana Technical Community College,LA,2,4,7,7,471.0,7,0,False,Retained
+158352,Capital Area Technical College,LA,2,4,7,7,392.0,7,0,False,Retained
+158431,Bossier Parish Community College,LA,2,4,7,7,1608.0,7,0,False,Retained
+158662,Delgado Community College,LA,2,4,7,7,2623.0,7,0,False,Retained
+158884,Nunez Community College,LA,2,4,7,7,193.0,7,0,False,Retained
+159009,Grambling State University,LA,1,2,7,7,846.0,7,0,False,Retained
+159373,Louisiana State University Health Sciences Center-New Orleans,LA,1,2,0,0,,7,0,False,No observed pre-treatment FTFT
+159382,Louisiana State University-Alexandria,LA,1,2,7,7,483.0,7,0,False,Retained
+159391,Louisiana State University and Agricultural & Mechanical College,LA,1,2,7,7,5717.0,7,0,False,Retained
+159407,Louisiana State University-Eunice,LA,2,4,7,7,684.0,7,0,False,Retained
+159416,Louisiana State University-Shreveport,LA,1,2,7,7,364.0,7,0,False,Retained
+159647,Louisiana Tech University,LA,1,2,7,7,2013.0,7,0,False,Retained
+159717,McNeese State University,LA,1,2,7,7,1420.0,7,0,False,Retained
+159939,University of New Orleans,LA,1,2,7,7,1044.0,7,0,False,Retained
+159966,Nicholls State University,LA,1,2,7,7,1199.0,7,0,False,Retained
+159993,University of Louisiana at Monroe,LA,1,2,7,7,1376.0,7,0,False,Retained
+160010,Northwest Louisiana Technical College,LA,2,4,7,7,406.0,7,0,False,Retained
+160038,Northwestern State University of Louisiana,LA,1,2,7,7,1306.0,7,0,False,Retained
+160481,Fletcher Technical Community College,LA,2,4,7,7,495.0,7,0,False,Retained
+160533,Southern University-Board and System,LA,1,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+160579,SOWELA Technical Community College,LA,2,4,7,7,580.0,7,0,False,Retained
+160612,Southeastern Louisiana University,LA,1,2,7,7,2420.0,7,0,False,Retained
+160621,Southern University and A & M College,LA,1,2,7,7,1177.0,7,0,False,Retained
+160630,Southern University at New Orleans,LA,1,2,7,7,319.0,7,0,False,Retained
+160649,Southern University at Shreveport,LA,2,4,7,7,670.0,7,0,False,Retained
+160658,University of Louisiana at Lafayette,LA,1,2,7,7,3150.0,7,0,False,Retained
+160667,Northshore Technical Community College,LA,2,4,7,7,392.0,7,0,False,Retained
+160913,South Central Louisiana Technical College,LA,2,4,7,7,217.0,7,0,False,Retained
+161077,Central Maine Community College,ME,2,4,7,7,546.0,7,0,False,Retained
+161138,Eastern Maine Community College,ME,2,4,7,7,426.0,7,0,False,Retained
+161192,Kennebec Valley Community College,ME,2,4,7,7,217.0,7,0,False,Retained
+161217,University of Maine at Augusta,ME,1,2,7,7,359.0,7,0,False,Retained
+161226,University of Maine at Farmington,ME,1,2,7,7,555.0,7,0,False,Retained
+161235,University of Maine at Fort Kent,ME,1,2,7,7,175.0,7,0,False,Retained
+161244,University of Maine at Machias,ME,1,2,7,7,130.0,7,0,False,Retained
+161253,University of Maine,ME,1,2,7,7,2199.0,7,0,False,Retained
+161280,University of Maine-System Central Office,ME,1,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+161299,Maine Maritime Academy,ME,1,2,7,7,555.0,7,0,False,Retained
+161341,University of Maine at Presque Isle,ME,1,2,7,7,200.0,7,0,False,Retained
+161484,Northern Maine Community College,ME,2,4,7,7,162.0,7,0,False,Retained
+161545,Southern Maine Community College,ME,2,4,7,7,1109.0,7,0,False,Retained
+161554,University of Southern Maine,ME,1,2,7,7,824.0,7,0,False,Retained
+161581,Washington County Community College,ME,2,4,7,7,148.0,7,0,False,Retained
+161688,Allegany College of Maryland,MD,2,4,7,7,714.0,7,0,False,Retained
+161767,Anne Arundel Community College,MD,2,4,7,7,2014.0,7,0,False,Retained
+161864,Baltimore City Community College,MD,2,4,7,7,850.0,7,0,False,Retained
+161873,University of Baltimore,MD,1,2,7,7,236.0,7,0,False,Retained
+162007,Bowie State University,MD,1,2,7,7,958.0,7,0,False,Retained
+162104,Cecil College,MD,2,4,7,7,306.0,7,0,False,Retained
+162122,College of Southern Maryland,MD,2,4,7,7,1268.0,7,0,False,Retained
+162168,Chesapeake College,MD,2,4,7,7,431.0,7,0,False,Retained
+162283,Coppin State University,MD,1,2,7,7,511.0,7,0,False,Retained
+162557,Frederick Community College,MD,2,4,7,7,908.0,7,0,False,Retained
+162584,Frostburg State University,MD,1,2,7,7,1028.0,7,0,False,Retained
+162609,Garrett College,MD,2,4,7,7,266.0,7,0,False,Retained
+162690,Hagerstown Community College,MD,2,4,7,7,514.0,7,0,False,Retained
+162706,Harford Community College,MD,2,4,7,7,1079.0,7,0,False,Retained
+162779,Howard Community College,MD,2,4,7,7,1176.0,7,0,False,Retained
+163204,University of Maryland-University College,MD,1,2,7,7,286.0,7,0,False,Retained
+163259,"University of Maryland, Baltimore",MD,1,2,0,0,,7,0,False,No observed pre-treatment FTFT
+163268,University of Maryland-Baltimore County,MD,1,2,7,7,1653.0,7,0,False,Retained
+163286,University of Maryland-College Park,MD,1,2,7,7,5703.0,7,0,False,Retained
+163338,University of Maryland Eastern Shore,MD,1,2,7,7,1011.0,7,0,False,Retained
+163426,Montgomery College,MD,2,4,7,7,2244.0,7,0,False,Retained
+163453,Morgan State University,MD,1,2,7,7,1208.0,7,0,False,Retained
+163657,Prince George's Community College,MD,2,4,7,7,1235.0,7,0,False,Retained
+163851,Salisbury University,MD,1,2,7,7,1328.0,7,0,False,Retained
+163912,St Mary's College of Maryland,MD,1,2,7,7,446.0,7,0,False,Retained
+164076,Towson University,MD,1,2,7,7,2750.0,7,0,False,Retained
+164146,University System of Maryland,MD,1,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+164155,United States Naval Academy,MD,1,2,7,7,1220.0,5,5,False,Federal service academy
+164313,Wor-Wic Community College,MD,2,4,7,7,465.0,7,0,False,Retained
+164775,Berkshire Community College,MA,2,4,7,7,348.0,7,0,False,Retained
+165024,Bridgewater State University,MA,1,2,7,7,1506.0,7,0,False,Retained
+165033,Bristol Community College,MA,2,4,7,7,1555.0,7,0,False,Retained
+165112,Bunker Hill Community College,MA,2,4,7,7,1273.0,7,0,False,Retained
+165194,Cape Cod Community College,MA,2,4,7,7,508.0,7,0,False,Retained
+165820,Fitchburg State University,MA,1,2,7,7,790.0,7,0,False,Retained
+165866,Framingham State University,MA,1,2,7,7,920.0,7,0,False,Retained
+165884,Benjamin Franklin Institute of Technology,MA,1,3,7,7,235.0,7,0,False,Retained
+165981,Greenfield Community College,MA,2,4,7,7,314.0,7,0,False,Retained
+166133,Holyoke Community College,MA,2,4,7,7,1250.0,7,0,False,Retained
+166513,University of Massachusetts-Lowell,MA,1,2,7,7,1678.0,7,0,False,Retained
+166629,University of Massachusetts-Amherst,MA,1,2,7,7,4767.0,7,0,False,Retained
+166638,University of Massachusetts-Boston,MA,1,2,7,7,1543.0,7,0,False,Retained
+166647,Massachusetts Bay Community College,MA,2,4,7,7,772.0,7,0,False,Retained
+166665,University of Massachusetts-Central Office,MA,1,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+166674,Massachusetts College of Art and Design,MA,1,2,7,7,374.0,7,0,False,Retained
+166692,Massachusetts Maritime Academy,MA,1,2,7,7,402.0,7,0,False,Retained
+166708,University of Massachusetts Medical School Worcester,MA,1,1,0,0,,0,0,False,No observed pre-treatment FTFT
+166823,Massasoit Community College,MA,2,4,7,7,1281.0,7,0,False,Retained
+166887,Middlesex Community College,MA,2,4,7,7,1396.0,7,0,False,Retained
+166957,Mount Wachusett Community College,MA,2,4,7,7,688.0,7,0,False,Retained
+167288,Massachusetts College of Liberal Arts,MA,1,2,7,7,351.0,7,0,False,Retained
+167312,North Shore Community College,MA,2,4,7,7,1109.0,7,0,False,Retained
+167376,Northern Essex Community College,MA,2,4,7,7,863.0,7,0,False,Retained
+167525,Quincy College,MA,2,4,7,7,529.0,7,0,False,Retained
+167534,Quinsigamond Community College,MA,2,4,7,7,1305.0,7,0,False,Retained
+167631,Roxbury Community College,MA,2,4,7,7,322.0,7,0,False,Retained
+167729,Salem State University,MA,1,2,7,7,1130.0,7,0,False,Retained
+167905,Springfield Technical Community College,MA,2,4,7,7,947.0,7,0,False,Retained
+167987,University of Massachusetts-Dartmouth,MA,1,2,7,7,1692.0,7,0,False,Retained
+168263,Westfield State University,MA,1,2,7,7,1292.0,7,0,False,Retained
+168430,Worcester State University,MA,1,2,7,7,809.0,7,0,False,Retained
+168607,Alpena Community College,MI,1,3,7,7,409.0,7,0,False,Retained
+168883,Bay de Noc Community College,MI,2,4,7,7,454.0,7,0,False,Retained
+169248,Central Michigan University,MI,1,2,7,7,4168.0,7,0,False,Retained
+169275,Mott Community College,MI,2,4,7,7,657.0,7,0,False,Retained
+169521,Delta College,MI,2,4,7,7,990.0,7,0,False,Retained
+169798,Eastern Michigan University,MI,1,2,7,7,2848.0,7,0,False,Retained
+169910,Ferris State University,MI,1,2,7,7,2094.0,7,0,False,Retained
+169974,Glen Oaks Community College,MI,2,4,7,7,172.0,7,0,False,Retained
+169992,Gogebic Community College,MI,2,4,7,7,271.0,7,0,False,Retained
+170055,Grand Rapids Community College,MI,2,4,7,7,2324.0,7,0,False,Retained
+170082,Grand Valley State University,MI,1,2,7,7,4285.0,7,0,False,Retained
+170240,Henry Ford College,MI,1,3,7,7,2464.0,7,0,False,Retained
+170444,Jackson College,MI,1,3,7,7,1127.0,7,0,False,Retained
+170541,Kalamazoo Valley Community College,MI,2,4,7,7,1332.0,7,0,False,Retained
+170550,Kellogg Community College,MI,2,4,7,7,456.0,7,0,False,Retained
+170587,Kirtland Community College,MI,2,4,7,7,152.0,7,0,False,Retained
+170620,Lake Michigan College,MI,1,3,7,7,523.0,7,0,False,Retained
+170639,Lake Superior State University,MI,1,2,7,7,501.0,7,0,False,Retained
+170657,Lansing Community College,MI,2,4,7,7,2307.0,7,0,False,Retained
+170790,Macomb Community College,MI,2,4,7,7,1506.0,7,0,False,Retained
+170976,University of Michigan-Ann Arbor,MI,1,2,7,7,6675.0,7,0,False,Retained
+171100,Michigan State University,MI,1,2,7,7,8218.0,7,0,False,Retained
+171128,Michigan Technological University,MI,1,2,7,7,1379.0,7,0,False,Retained
+171137,University of Michigan-Dearborn,MI,1,2,7,7,1041.0,7,0,False,Retained
+171146,University of Michigan-Flint,MI,1,2,7,7,727.0,7,0,False,Retained
+171155,Mid Michigan Community College,MI,2,4,7,7,766.0,7,0,False,Retained
+171225,Monroe County Community College,MI,2,4,7,7,411.0,7,0,False,Retained
+171234,Montcalm Community College,MI,2,4,7,7,175.0,7,0,False,Retained
+171304,Muskegon Community College,MI,2,4,7,7,560.0,7,0,False,Retained
+171395,North Central Michigan College,MI,2,4,7,7,299.0,7,0,False,Retained
+171456,Northern Michigan University,MI,1,2,7,7,1729.0,7,0,False,Retained
+171483,Northwestern Michigan College,MI,1,3,7,7,742.0,7,0,False,Retained
+171535,Oakland Community College,MI,2,4,7,7,1920.0,7,0,False,Retained
+171571,Oakland University,MI,1,2,7,7,2588.0,7,0,False,Retained
+172051,Saginaw Valley State University,MI,1,2,7,7,1761.0,7,0,False,Retained
+172200,Schoolcraft College,MI,1,3,7,7,1233.0,7,0,False,Retained
+172291,St Clair County Community College,MI,2,4,7,7,620.0,7,0,False,Retained
+172307,Southwestern Michigan College,MI,2,4,7,7,615.0,7,0,False,Retained
+172617,Washtenaw Community College,MI,2,4,7,7,1051.0,7,0,False,Retained
+172635,Wayne County Community College District,MI,2,4,7,7,1443.0,7,0,False,Retained
+172644,Wayne State University,MI,1,2,7,7,2465.0,7,0,False,Retained
+172671,West Shore Community College,MI,2,4,7,7,173.0,7,0,False,Retained
+172699,Western Michigan University,MI,1,2,7,7,3354.0,7,0,False,Retained
+172918,Alexandria Technical & Community College,MN,2,4,7,7,570.0,7,0,False,Retained
+172954,Anoka Technical College,MN,2,4,7,7,214.0,7,0,False,Retained
+172963,Anoka-Ramsey Community College,MN,2,4,7,7,1201.0,7,0,False,Retained
+173063,Riverland Community College,MN,2,4,7,7,501.0,7,0,False,Retained
+173115,Northwest Technical College,MN,2,4,7,7,141.0,7,0,False,Retained
+173124,Bemidji State University,MN,1,2,7,7,855.0,7,0,False,Retained
+173203,Central Lakes College-Brainerd,MN,2,4,7,7,695.0,7,0,False,Retained
+173416,Dakota County Technical College,MN,2,4,7,7,368.0,7,0,False,Retained
+173461,Lake Superior College,MN,2,4,7,7,460.0,7,0,False,Retained
+173559,Minnesota State Community and Technical College,MN,2,4,7,7,941.0,7,0,False,Retained
+173638,Minnesota West Community and Technical College,MN,2,4,7,7,443.0,7,0,False,Retained
+173708,Hennepin Technical College,MN,2,4,7,7,448.0,7,0,False,Retained
+173735,Hibbing Community College,MN,2,4,7,7,292.0,7,0,False,Retained
+173799,Inver Hills Community College,MN,2,4,7,7,614.0,7,0,False,Retained
+173805,Itasca Community College,MN,2,4,7,7,315.0,7,0,False,Retained
+173911,South Central College,MN,2,4,7,7,533.0,7,0,False,Retained
+173920,Minnesota State University-Mankato,MN,1,2,7,7,2525.0,7,0,False,Retained
+173993,Mesabi Range College,MN,2,4,7,7,244.0,7,0,False,Retained
+174020,Metropolitan State University,MN,1,2,7,7,80.0,7,0,False,Retained
+174066,University of Minnesota-Twin Cities,MN,1,2,7,7,5860.0,7,0,False,Retained
+174075,University of Minnesota-Crookston,MN,1,2,7,7,264.0,7,0,False,Retained
+174136,Minneapolis Community and Technical College,MN,2,4,7,7,839.0,7,0,False,Retained
+174233,University of Minnesota-Duluth,MN,1,2,7,7,2339.0,7,0,False,Retained
+174251,University of Minnesota-Morris,MN,1,2,7,7,468.0,7,0,False,Retained
+174358,Minnesota State University Moorhead,MN,1,2,7,7,1205.0,7,0,False,Retained
+174376,North Hennepin Community College,MN,2,4,7,7,608.0,7,0,False,Retained
+174428,Normandale Community College,MN,2,4,7,7,1137.0,7,0,False,Retained
+174473,Northland Community and Technical College,MN,2,4,7,7,467.0,7,0,False,Retained
+174570,Pine Technical & Community College,MN,2,4,7,7,76.0,7,0,False,Retained
+174604,Rainy River Community College,MN,2,4,7,7,89.0,7,0,False,Retained
+174738,Rochester Community and Technical College,MN,2,4,7,7,984.0,7,0,False,Retained
+174756,St Cloud Technical and Community College,MN,2,4,7,7,651.0,7,0,False,Retained
+174783,Saint Cloud State University,MN,1,2,7,7,2210.0,7,0,False,Retained
+175041,Saint Paul College,MN,2,4,7,7,699.0,7,0,False,Retained
+175078,Southwest Minnesota State University,MN,1,2,7,7,506.0,7,0,False,Retained
+175157,Vermilion Community College,MN,2,4,7,7,211.0,7,0,False,Retained
+175236,Ridgewater College,MN,2,4,7,7,755.0,7,0,False,Retained
+175263,Minnesota State College Southeast,MN,2,4,7,7,329.0,7,0,False,Retained
+175272,Winona State University,MN,1,2,7,7,1860.0,7,0,False,Retained
+175315,Century College,MN,2,4,7,7,1122.0,7,0,False,Retained
+175342,Alcorn State University,MS,1,2,7,7,659.0,7,0,False,Retained
+175519,Coahoma Community College,MS,2,4,7,7,687.0,7,0,False,Retained
+175573,Copiah-Lincoln Community College,MS,2,4,7,7,873.0,7,0,False,Retained
+175616,Delta State University,MS,1,2,7,7,405.0,7,0,False,Retained
+175643,East Central Community College,MS,2,4,7,7,781.0,7,0,False,Retained
+175652,East Mississippi Community College,MS,2,4,7,7,1061.0,7,0,False,Retained
+175786,Hinds Community College,MS,2,4,7,7,2745.0,7,0,False,Retained
+175810,Holmes Community College,MS,2,4,7,7,1332.0,7,0,False,Retained
+175829,Itawamba Community College,MS,2,4,7,7,1946.0,7,0,False,Retained
+175856,Jackson State University,MS,1,2,7,7,1281.0,7,0,False,Retained
+175883,Jones County Junior College,MS,2,4,7,7,1355.0,7,0,False,Retained
+175935,Meridian Community College,MS,2,4,7,7,1350.0,7,0,False,Retained
+175999,Board of Trustees-Mississippi State Institutions of Higher Learning,MS,1,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+176008,Mississippi Delta Community College,MS,2,4,7,7,824.0,7,0,False,Retained
+176017,University of Mississippi,MS,1,2,7,7,3904.0,7,0,False,Retained
+176035,Mississippi University for Women,MS,1,2,7,7,289.0,7,0,False,Retained
+176044,Mississippi Valley State University,MS,1,2,7,7,459.0,7,0,False,Retained
+176071,Mississippi Gulf Coast Community College,MS,2,4,7,7,2085.0,7,0,False,Retained
+176080,Mississippi State University,MS,1,2,7,7,3619.0,7,0,False,Retained
+176169,Northeast Mississippi Community College,MS,2,4,7,7,1241.0,7,0,False,Retained
+176178,Northwest Mississippi Community College,MS,2,4,7,7,1977.0,7,0,False,Retained
+176239,Pearl River Community College,MS,2,4,7,7,2015.0,7,0,False,Retained
+176354,Southwest Mississippi Community College,MS,2,4,7,7,671.0,7,0,False,Retained
+176372,University of Southern Mississippi,MS,1,2,7,7,1916.0,7,0,False,Retained
+176798,Cape Girardeau Career and Technology Center,MO,2,6,7,7,90.0,0,0,False,Retained
+176965,University of Central Missouri,MO,1,2,7,7,1762.0,7,0,False,Retained
+177135,Crowder College,MO,2,4,7,7,1041.0,7,0,False,Retained
+177250,East Central College,MO,2,4,7,7,743.0,7,0,False,Retained
+177472,Ozarks Technical Community College,MO,2,4,7,7,2638.0,7,0,False,Retained
+177551,Harris-Stowe State University,MO,1,2,7,7,340.0,7,0,False,Retained
+177676,Jefferson College,MO,2,4,7,7,1217.0,7,0,False,Retained
+177940,Lincoln University,MO,1,2,7,7,606.0,7,0,False,Retained
+177977,State Technical College of Missouri,MO,2,4,7,7,503.0,7,0,False,Retained
+177995,Metropolitan Community College-Kansas City,MO,2,4,7,7,2548.0,7,0,False,Retained
+178217,Mineral Area College,MO,2,4,7,7,854.0,7,0,False,Retained
+178341,Missouri Southern State University,MO,1,2,7,7,998.0,7,0,False,Retained
+178387,Missouri Western State University,MO,1,2,7,7,1086.0,7,0,False,Retained
+178396,University of Missouri-Columbia,MO,1,2,7,7,6408.0,7,0,False,Retained
+178402,University of Missouri-Kansas City,MO,1,2,7,7,1195.0,7,0,False,Retained
+178411,Missouri University of Science and Technology,MO,1,2,7,7,1474.0,7,0,False,Retained
+178420,University of Missouri-St Louis,MO,1,2,7,7,533.0,7,0,False,Retained
+178439,University of Missouri-System Office,MO,1,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+178448,Moberly Area Community College,MO,2,4,7,7,1029.0,7,0,False,Retained
+178615,Truman State University,MO,1,2,7,7,1417.0,7,0,False,Retained
+178624,Northwest Missouri State University,MO,1,2,7,7,1586.0,7,0,False,Retained
+179052,Rolla Technical Institute/Center,MO,2,6,7,7,133.0,1,0,False,Retained
+179308,Saint Louis Community College,MO,2,4,7,7,3165.0,7,0,False,Retained
+179344,Missouri State University-West Plains,MO,2,4,7,7,596.0,7,0,False,Retained
+179539,State Fair Community College,MO,2,4,7,7,971.0,7,0,False,Retained
+179557,Southeast Missouri State University,MO,1,2,7,7,1818.0,7,0,False,Retained
+179566,Missouri State University-Springfield,MO,1,2,7,7,3203.0,7,0,False,Retained
+179645,Three Rivers College,MO,2,4,7,7,836.0,7,0,False,Retained
+179715,North Central Missouri College,MO,2,4,7,7,374.0,7,0,False,Retained
+180081,Highlands College of Montana Tech,MT,2,4,7,7,164.0,7,0,False,Retained
+180151,Dawson Community College,MT,2,4,7,7,145.0,7,0,False,Retained
+180160,Chief Dull Knife College,MT,2,4,7,7,48.0,7,0,False,Retained
+180179,Montana State University-Billings,MT,1,2,7,7,774.0,7,0,False,Retained
+180197,Flathead Valley Community College,MT,2,4,7,7,345.0,7,0,False,Retained
+180203,Aaniiih Nakoda College,MT,2,4,7,7,59.0,7,0,False,Retained
+180212,Fort Peck Community College,MT,2,4,7,7,81.0,7,0,False,Retained
+180249,Great Falls College Montana State University,MT,2,4,7,7,225.0,7,0,False,Retained
+180276,Helena College University of Montana,MT,2,4,7,7,245.0,7,0,False,Retained
+180328,Little Big Horn College,MT,2,4,7,7,73.0,7,0,False,Retained
+180373,Miles Community College,MT,2,4,7,7,137.0,7,0,False,Retained
+180416,Montana Tech of the University of Montana,MT,1,2,7,7,314.0,7,0,False,Retained
+180461,Montana State University,MT,1,2,7,7,2929.0,7,0,False,Retained
+180489,The University of Montana,MT,1,2,7,7,2318.0,7,0,False,Retained
+180522,Montana State University-Northern,MT,1,2,7,7,333.0,7,0,False,Retained
+180692,The University of Montana-Western,MT,1,2,7,7,327.0,7,0,False,Retained
+180902,Central Community College,NE,2,4,7,7,853.0,7,0,False,Retained
+180948,Chadron State College,NE,1,2,7,7,460.0,7,0,False,Retained
+181215,University of Nebraska at Kearney,NE,1,2,7,7,1124.0,7,0,False,Retained
+181303,Metropolitan Community College Area,NE,2,4,7,7,1237.0,7,0,False,Retained
+181312,Mid-Plains Community College,NE,2,4,7,7,442.0,7,0,False,Retained
+181394,University of Nebraska at Omaha,NE,1,2,7,7,1997.0,7,0,False,Retained
+181419,Nebraska Indian Community College,NE,2,4,7,7,38.0,7,0,False,Retained
+181428,University of Nebraska Medical Center,NE,1,2,0,0,,7,0,False,No observed pre-treatment FTFT
+181464,University of Nebraska-Lincoln,NE,1,2,7,7,4833.0,7,0,False,Retained
+181491,Northeast Community College,NE,2,4,7,7,866.0,7,0,False,Retained
+181534,Peru State College,NE,1,2,7,7,272.0,7,0,False,Retained
+181640,Southeast Community College Area,NE,2,4,7,7,1368.0,7,0,False,Retained
+181747,University of Nebraska-Central Administration System Office,NE,1,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+181765,Nebraska College of Technical Agriculture,NE,2,4,7,7,128.0,7,0,False,Retained
+181783,Wayne State College,NE,1,2,7,7,693.0,7,0,False,Retained
+181817,Western Nebraska Community College,NE,2,4,7,7,402.0,7,0,False,Retained
+182005,College of Southern Nevada,NV,1,3,7,7,2058.0,7,0,False,Retained
+182281,University of Nevada-Las Vegas,NV,1,2,7,7,3756.0,7,0,False,Retained
+182290,University of Nevada-Reno,NV,1,2,7,7,3818.0,7,0,False,Retained
+182306,Great Basin College,NV,1,3,7,7,290.0,7,0,False,Retained
+182500,Truckee Meadows Community College,NV,2,4,7,7,755.0,7,0,False,Retained
+182519,Nevada System of Higher Education-System Office,NV,1,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+182564,Western Nevada College,NV,1,3,7,7,453.0,7,0,False,Retained
+182829,University of New Hampshire-School of Law,NH,1,1,0,0,,0,0,False,No observed pre-treatment FTFT
+183044,University of New Hampshire-Main Campus,NH,1,2,7,7,3227.0,7,0,False,Retained
+183062,Keene State College,NH,1,2,7,7,1266.0,7,0,False,Retained
+183071,University of New Hampshire at Manchester,NH,1,2,7,7,106.0,7,0,False,Retained
+183080,Plymouth State University,NH,1,2,7,7,1343.0,7,0,False,Retained
+183099,NHTI-Concord's Community College,NH,2,4,7,7,1008.0,7,0,False,Retained
+183105,White Mountains Community College,NH,2,4,7,7,141.0,7,0,False,Retained
+183114,River Valley Community College,NH,2,4,7,7,89.0,7,0,False,Retained
+183123,Lakes Region Community College,NH,2,4,7,7,258.0,7,0,False,Retained
+183132,Manchester Community College,NH,2,4,7,7,325.0,7,0,False,Retained
+183141,Nashua Community College,NH,2,4,7,7,367.0,7,0,False,Retained
+183150,Great Bay Community College,NH,2,4,7,7,231.0,7,0,False,Retained
+183257,Granite State College,NH,1,2,7,7,87.0,7,0,False,Retained
+183327,University System of New Hampshire System Office,NH,1,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+183655,Atlantic Cape Community College,NJ,2,4,7,7,1395.0,7,0,False,Retained
+183743,Bergen Community College,NJ,2,4,7,7,2857.0,7,0,False,Retained
+183859,Brookdale Community College,NJ,2,4,7,7,3056.0,7,0,False,Retained
+183877,Rowan College at Burlington County,NJ,2,4,7,7,1898.0,7,0,False,Retained
+183938,Camden County College,NJ,2,4,7,7,2028.0,7,0,False,Retained
+184180,County College of Morris,NJ,2,4,7,7,1639.0,7,0,False,Retained
+184205,Cumberland County College,NJ,2,4,7,7,823.0,7,0,False,Retained
+184481,Essex County College,NJ,2,4,7,7,2646.0,7,0,False,Retained
+184782,Rowan University,NJ,1,2,7,7,2396.0,7,0,False,Retained
+184791,Rowan College at Gloucester County,NJ,2,4,7,7,1951.0,7,0,False,Retained
+184995,Hudson County Community College,NJ,2,4,7,7,2636.0,7,0,False,Retained
+185129,New Jersey City University,NJ,1,2,7,7,955.0,7,0,False,Retained
+185262,Kean University,NJ,1,2,7,7,1794.0,7,0,False,Retained
+185509,Mercer County Community College,NJ,2,4,7,7,1423.0,7,0,False,Retained
+185536,Middlesex County College,NJ,2,4,7,7,2137.0,7,0,False,Retained
+185590,Montclair State University,NJ,1,2,7,7,3098.0,7,0,False,Retained
+185828,New Jersey Institute of Technology,NJ,1,2,7,7,1052.0,7,0,False,Retained
+185873,Ocean County College,NJ,2,4,7,7,2008.0,7,0,False,Retained
+186034,Passaic County Community College,NJ,2,4,7,7,867.0,7,0,False,Retained
+186201,Ramapo College of New Jersey,NJ,1,2,7,7,976.0,7,0,False,Retained
+186371,Rutgers University-Camden,NJ,1,2,7,7,654.0,7,0,False,Retained
+186380,Rutgers University-New Brunswick,NJ,1,2,7,7,6602.0,7,0,False,Retained
+186399,Rutgers University-Newark,NJ,1,2,7,7,1337.0,7,0,False,Retained
+186469,Salem Community College,NJ,2,4,7,7,244.0,7,0,False,Retained
+186645,Raritan Valley Community College,NJ,2,4,7,7,1300.0,7,0,False,Retained
+186876,Stockton University,NJ,1,2,7,7,1187.0,7,0,False,Retained
+187046,Thomas Edison State University,NJ,1,2,0,0,,7,0,False,Howard Appendix A / named exclusion
+187134,The College of New Jersey,NJ,1,2,7,7,1454.0,7,0,False,Retained
+187198,Union County College,NJ,2,4,7,7,2181.0,7,0,False,Retained
+187444,William Paterson University of New Jersey,NJ,1,2,7,7,1516.0,7,0,False,Retained
+187532,Central New Mexico Community College,NM,2,4,7,7,2410.0,7,0,False,Retained
+187596,Navajo Technical University,NM,1,3,7,7,293.0,7,0,False,Retained
+187620,New Mexico State University-Dona Ana,NM,2,4,7,7,1231.0,7,0,False,Retained
+187639,Clovis Community College,NM,2,4,7,7,327.0,7,0,False,Retained
+187648,Eastern New Mexico University-Main Campus,NM,1,2,7,7,702.0,7,0,False,Retained
+187666,Eastern New Mexico University-Roswell Campus,NM,2,4,7,7,527.0,7,0,False,Retained
+187745,Institute of American Indian and Alaska Native Culture and Arts Development,NM,1,2,7,7,47.0,7,0,False,Retained
+187897,New Mexico Highlands University,NM,1,2,7,7,424.0,7,0,False,Retained
+187903,New Mexico Junior College,NM,2,4,7,7,315.0,7,0,False,Retained
+187912,New Mexico Military Institute,NM,2,4,7,7,326.0,7,0,False,Retained
+187958,University of New Mexico-Gallup Campus,NM,2,4,7,7,408.0,7,0,False,Retained
+187967,New Mexico Institute of Mining and Technology,NM,1,2,7,7,346.0,7,0,False,Retained
+187976,University of New Mexico-Los Alamos Campus,NM,2,4,7,7,84.0,7,0,False,Retained
+187985,University of New Mexico-Main Campus,NM,1,2,7,7,3477.0,7,0,False,Retained
+187994,New Mexico State University-Alamogordo,NM,2,4,7,7,264.0,7,0,False,Retained
+188003,New Mexico State University-Carlsbad,NM,2,4,7,7,199.0,7,0,False,Retained
+188021,New Mexico State University-Grants,NM,2,4,7,7,128.0,7,0,False,Retained
+188030,New Mexico State University-Main Campus,NM,1,2,7,7,2383.0,7,0,False,Retained
+188049,University of New Mexico-Valencia County Campus,NM,2,4,7,7,370.0,7,0,False,Retained
+188058,Northern New Mexico College,NM,1,3,7,7,219.0,7,0,False,Retained
+188100,San Juan College,NM,2,4,7,7,779.0,7,0,False,Retained
+188137,Santa Fe Community College,NM,2,4,7,7,482.0,7,0,False,Retained
+188216,Southwestern Indian Polytechnic Institute,NM,2,4,7,7,153.0,7,7,True,Zero in-state tuition throughout pre-treatment
+188225,University of New Mexico-Taos Campus,NM,2,4,7,7,137.0,7,0,False,Retained
+188261,Mesalands Community College,NM,2,4,7,7,146.0,7,0,False,Retained
+188304,Western New Mexico University,NM,1,2,7,7,354.0,7,0,False,Retained
+188438,Adirondack Community College,NY,2,4,7,7,989.0,7,0,False,Retained
+189547,SUNY Broome Community College,NY,2,4,7,7,1737.0,7,0,False,Retained
+189839,Cayuga County Community College,NY,2,4,7,7,707.0,7,0,False,Retained
+190035,CUNY System Office,NY,1,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+190053,Clinton Community College,NY,2,4,7,7,481.0,7,0,False,Retained
+190169,Columbia-Greene Community College,NY,2,4,7,7,360.0,7,0,False,Retained
+190442,Corning Community College,NY,2,4,7,7,916.0,7,0,False,Retained
+190512,CUNY Bernard M Baruch College,NY,1,2,7,7,1468.0,7,0,False,Retained
+190521,CUNY Borough of Manhattan Community College,NY,2,4,7,7,5805.0,7,0,False,Retained
+190530,CUNY Bronx Community College,NY,2,4,7,7,1806.0,7,0,False,Retained
+190549,CUNY Brooklyn College,NY,1,2,7,7,1347.0,7,0,False,Retained
+190558,College of Staten Island CUNY,NY,1,2,7,7,2630.0,7,0,False,Retained
+190567,CUNY City College,NY,1,2,7,7,1805.0,7,0,False,Retained
+190576,CUNY Graduate School and University Center,NY,1,2,1,0,0.0,7,0,False,Howard Appendix A / named exclusion
+190585,CUNY Hostos Community College,NY,2,4,7,7,1135.0,7,0,False,Retained
+190594,CUNY Hunter College,NY,1,2,7,7,2193.0,7,0,False,Retained
+190600,CUNY John Jay College of Criminal Justice,NY,1,2,7,7,1994.0,7,0,False,Retained
+190619,CUNY Kingsborough Community College,NY,2,4,7,7,2684.0,7,0,False,Retained
+190628,CUNY LaGuardia Community College,NY,2,4,7,7,2811.0,7,0,False,Retained
+190637,CUNY Lehman College,NY,1,2,7,7,672.0,7,0,False,Retained
+190646,CUNY Medgar Evers College,NY,1,2,7,7,1127.0,7,0,False,Retained
+190655,CUNY New York City College of Technology,NY,1,2,7,7,3279.0,7,0,False,Retained
+190664,CUNY Queens College,NY,1,2,7,7,1536.0,7,0,False,Retained
+190673,CUNY Queensborough Community College,NY,2,4,7,7,3326.0,7,0,False,Retained
+190682,CUNY School of Law,NY,1,1,0,0,,0,0,False,No observed pre-treatment FTFT
+190691,CUNY York College,NY,1,2,7,7,1089.0,7,0,False,Retained
+190840,Dutchess Community College,NY,2,4,7,7,2043.0,7,0,False,Retained
+191083,Erie Community College,NY,2,4,7,7,2780.0,7,0,False,Retained
+191126,Fashion Institute of Technology,NY,1,3,7,7,1306.0,7,0,False,Retained
+191199,Finger Lakes Community College,NY,2,4,7,7,1509.0,7,0,False,Retained
+191302,Fulton-Montgomery Community College,NY,2,4,7,7,691.0,7,0,False,Retained
+191339,Genesee Community College,NY,2,4,7,7,1276.0,7,0,False,Retained
+191612,Herkimer County Community College,NY,2,4,7,7,1092.0,7,0,False,Retained
+191719,Hudson Valley Community College,NY,2,4,7,7,2660.0,7,0,False,Retained
+191986,Jamestown Community College,NY,2,4,7,7,1147.0,7,0,False,Retained
+192022,Jefferson Community College,NY,2,4,7,7,772.0,7,0,False,Retained
+193283,Mohawk Valley Community College,NY,2,4,7,7,1656.0,7,0,False,Retained
+193326,Monroe Community College,NY,2,4,7,7,4082.0,7,0,False,Retained
+193478,Nassau Community College,NY,2,4,7,7,4922.0,7,0,False,Retained
+193946,Niagara County Community College,NY,2,4,7,7,1629.0,7,0,False,Retained
+194028,North Country Community College,NY,2,4,7,7,398.0,7,0,False,Retained
+194222,Onondaga Community College,NY,2,4,7,7,2293.0,7,0,False,Retained
+194240,Orange County Community College,NY,2,4,7,7,1277.0,7,0,False,Retained
+195058,Rockland Community College,NY,2,4,7,7,1516.0,7,0,False,Retained
+195322,Schenectady County Community College,NY,2,4,7,7,927.0,7,0,False,Retained
+195827,SUNY-System Office,NY,1,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+195988,Sullivan County Community College,NY,2,4,7,7,471.0,7,0,False,Retained
+196006,SUNY College of Technology at Alfred,NY,1,3,7,7,1270.0,7,0,False,Retained
+196015,SUNY College of Technology at Canton,NY,1,3,7,7,989.0,7,0,False,Retained
+196024,SUNY College of Technology at Delhi,NY,1,3,7,7,954.0,7,0,False,Retained
+196033,SUNY College of Agriculture and Technology at Cobleskill,NY,1,2,7,7,780.0,7,0,False,Retained
+196042,Farmingdale State College,NY,1,2,7,7,1248.0,7,0,False,Retained
+196051,Morrisville State College,NY,1,3,7,7,1101.0,7,0,False,Retained
+196060,SUNY at Albany,NY,1,2,7,7,2721.0,7,0,False,Retained
+196079,SUNY at Binghamton,NY,1,2,7,7,2641.0,7,0,False,Retained
+196088,University at Buffalo,NY,1,2,7,7,4082.0,7,0,False,Retained
+196097,Stony Brook University,NY,1,2,7,7,2931.0,7,0,False,Retained
+196103,SUNY College of Environmental Science and Forestry,NY,1,2,7,7,331.0,7,0,False,Retained
+196112,SUNY Polytechnic Institute,NY,1,2,7,7,347.0,7,0,False,Retained
+196121,SUNY College at Brockport,NY,1,2,7,7,1202.0,7,0,False,Retained
+196130,SUNY Buffalo State,NY,1,2,7,7,1856.0,7,0,False,Retained
+196149,SUNY Cortland,NY,1,2,7,7,1238.0,7,0,False,Retained
+196158,SUNY at Fredonia,NY,1,2,7,7,1122.0,7,0,False,Retained
+196167,SUNY College at Geneseo,NY,1,2,7,7,1324.0,7,0,False,Retained
+196176,State University of New York at New Paltz,NY,1,2,7,7,1162.0,7,0,False,Retained
+196185,SUNY Oneonta,NY,1,2,7,7,1172.0,7,0,False,Retained
+196194,SUNY College at Oswego,NY,1,2,7,7,1504.0,7,0,False,Retained
+196200,SUNY College at Potsdam,NY,1,2,7,7,904.0,7,0,False,Retained
+196219,SUNY at Purchase College,NY,1,2,7,7,797.0,7,0,False,Retained
+196228,SUNY College of Optometry,NY,1,1,0,0,,0,0,False,No observed pre-treatment FTFT
+196237,SUNY College at Old Westbury,NY,1,2,7,7,502.0,7,0,False,Retained
+196246,SUNY College at Plattsburgh,NY,1,2,7,7,1034.0,7,0,False,Retained
+196255,SUNY Downstate Medical Center,NY,1,2,0,0,,7,0,False,No observed pre-treatment FTFT
+196264,SUNY Empire State College,NY,1,2,7,7,188.0,7,0,False,Retained
+196291,SUNY Maritime College,NY,1,2,7,7,367.0,7,0,False,Retained
+196307,Upstate Medical University,NY,1,2,0,0,,7,0,False,No observed pre-treatment FTFT
+196565,Tompkins Cortland Community College,NY,2,4,7,7,1075.0,7,0,False,Retained
+196699,Ulster County Community College,NY,2,4,7,7,604.0,7,0,False,Retained
+197027,United States Merchant Marine Academy,NY,1,2,7,7,303.0,7,7,True,Federal service academy
+197036,United States Military Academy,NY,1,2,7,7,1312.0,5,5,False,Federal service academy
+197294,SUNY Westchester Community College,NY,2,4,7,7,2231.0,7,0,False,Retained
+197814,College of the Albemarle,NC,2,4,7,7,400.0,7,0,False,Retained
+197850,South Piedmont Community College,NC,2,4,7,7,192.0,7,0,False,Retained
+197869,Appalachian State University,NC,1,2,7,7,3124.0,7,0,False,Retained
+197887,Asheville-Buncombe Technical Community College,NC,2,4,7,7,624.0,7,0,False,Retained
+197966,Beaufort County Community College,NC,2,4,7,7,231.0,7,0,False,Retained
+198011,Bladen Community College,NC,2,4,7,7,187.0,7,0,False,Retained
+198039,Blue Ridge Community College,NC,2,4,7,7,298.0,7,0,False,Retained
+198084,Brunswick Community College,NC,2,4,7,7,282.0,7,0,False,Retained
+198118,Caldwell Community College and Technical Institute,NC,2,4,7,7,569.0,7,0,False,Retained
+198154,Cape Fear Community College,NC,2,4,7,7,1089.0,7,0,False,Retained
+198206,Carteret Community College,NC,2,4,7,7,201.0,7,0,False,Retained
+198233,Catawba Valley Community College,NC,2,4,7,7,568.0,7,0,False,Retained
+198251,Central Carolina Community College,NC,2,4,7,7,581.0,7,0,False,Retained
+198260,Central Piedmont Community College,NC,2,4,7,7,1710.0,7,0,False,Retained
+198321,Cleveland Community College,NC,2,4,7,7,427.0,7,0,False,Retained
+198330,Coastal Carolina Community College,NC,2,4,7,7,551.0,7,0,False,Retained
+198367,Craven Community College,NC,2,4,7,7,300.0,7,0,False,Retained
+198376,Davidson County Community College,NC,2,4,7,7,587.0,7,0,False,Retained
+198455,Durham Technical Community College,NC,2,4,7,7,418.0,7,0,False,Retained
+198464,East Carolina University,NC,1,2,7,7,4463.0,7,0,False,Retained
+198491,Edgecombe Community College,NC,2,4,7,7,350.0,7,0,False,Retained
+198507,Elizabeth City State University,NC,1,2,7,7,576.0,7,0,False,Retained
+198534,Fayetteville Technical Community College,NC,2,4,7,7,1235.0,7,0,False,Retained
+198543,Fayetteville State University,NC,1,2,7,7,689.0,7,0,False,Retained
+198552,Forsyth Technical Community College,NC,2,4,7,7,1070.0,7,0,False,Retained
+198570,Gaston College,NC,2,4,7,7,574.0,7,0,False,Retained
+198622,Guilford Technical Community College,NC,2,4,7,7,2276.0,7,0,False,Retained
+198640,Halifax Community College,NC,2,4,7,7,274.0,7,0,False,Retained
+198668,Haywood Community College,NC,2,4,7,7,170.0,7,0,False,Retained
+198710,Isothermal Community College,NC,2,4,7,7,293.0,7,0,False,Retained
+198729,James Sprunt Community College,NC,2,4,7,7,164.0,7,0,False,Retained
+198774,Johnston Community College,NC,2,4,7,7,601.0,7,0,False,Retained
+198817,Lenoir Community College,NC,2,4,7,7,414.0,7,0,False,Retained
+198905,Martin Community College,NC,2,4,7,7,154.0,7,0,False,Retained
+198914,Mayland Community College,NC,2,4,7,7,194.0,7,0,False,Retained
+198923,McDowell Technical Community College,NC,2,4,7,7,157.0,7,0,False,Retained
+198941,Mercy School of Nursing,NC,2,6,1,1,1.0,6,0,False,Retained
+198987,Mitchell Community College,NC,2,4,7,7,403.0,7,0,False,Retained
+199023,Montgomery Community College,NC,2,4,7,7,94.0,7,0,False,Retained
+199087,Nash Community College,NC,2,4,7,7,399.0,7,0,False,Retained
+199102,North Carolina A & T State University,NC,1,2,7,7,2040.0,7,0,False,Retained
+199111,University of North Carolina at Asheville,NC,1,2,7,7,734.0,7,0,False,Retained
+199120,University of North Carolina at Chapel Hill,NC,1,2,7,7,4224.0,7,0,False,Retained
+199139,University of North Carolina at Charlotte,NC,1,2,7,7,3512.0,7,0,False,Retained
+199148,University of North Carolina at Greensboro,NC,1,2,7,7,2852.0,7,0,False,Retained
+199157,North Carolina Central University,NC,1,2,7,7,1387.0,7,0,False,Retained
+199175,University of North Carolina General Administration,NC,1,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+199184,University of North Carolina School of the Arts,NC,1,2,7,7,219.0,7,0,False,Retained
+199193,North Carolina State University at Raleigh,NC,1,2,7,7,4689.0,7,0,False,Retained
+199218,University of North Carolina Wilmington,NC,1,2,7,7,2218.0,7,0,False,Retained
+199263,Pamlico Community College,NC,2,4,7,7,94.0,7,0,False,Retained
+199281,University of North Carolina at Pembroke,NC,1,2,7,7,1216.0,7,0,False,Retained
+199324,Piedmont Community College,NC,2,4,7,7,224.0,7,0,False,Retained
+199333,Pitt Community College,NC,2,4,7,7,1186.0,7,0,False,Retained
+199421,Randolph Community College,NC,2,4,7,7,348.0,7,0,False,Retained
+199449,Richmond Community College,NC,2,4,7,7,312.0,7,0,False,Retained
+199467,Roanoke-Chowan Community College,NC,2,4,7,7,122.0,7,0,False,Retained
+199476,Robeson Community College,NC,2,4,7,7,341.0,7,0,False,Retained
+199485,Rockingham Community College,NC,2,4,7,7,301.0,7,0,False,Retained
+199494,Rowan-Cabarrus Community College,NC,2,4,7,7,1633.0,7,0,False,Retained
+199625,Sampson Community College,NC,2,4,7,7,219.0,7,0,False,Retained
+199634,Sandhills Community College,NC,2,4,7,7,645.0,7,0,False,Retained
+199722,Southeastern Community College,NC,2,4,7,7,1011.0,7,0,False,Retained
+199731,Southwestern Community College,NC,2,4,7,7,202.0,7,0,False,Retained
+199740,Stanly Community College,NC,2,4,7,7,403.0,7,0,False,Retained
+199768,Surry Community College,NC,2,4,7,7,468.0,7,0,False,Retained
+199786,Alamance Community College,NC,2,4,7,7,668.0,7,0,False,Retained
+199795,Tri-County Community College,NC,2,4,7,7,146.0,7,0,False,Retained
+199838,Vance-Granville Community College,NC,2,4,7,7,257.0,7,0,False,Retained
+199856,Wake Technical Community College,NC,2,4,7,7,2045.0,7,0,False,Retained
+199892,Wayne Community College,NC,2,4,7,7,440.0,7,0,False,Retained
+199908,Western Piedmont Community College,NC,2,4,7,7,407.0,7,0,False,Retained
+199926,Wilkes Community College,NC,2,4,7,7,465.0,7,0,False,Retained
+199953,Wilson Community College,NC,2,4,7,7,320.0,7,0,False,Retained
+199999,Winston-Salem State University,NC,1,2,7,7,940.0,7,0,False,Retained
+200004,Western Carolina University,NC,1,2,7,7,1912.0,7,0,False,Retained
+200022,Bismarck State College,ND,1,3,7,7,859.0,7,0,False,Retained
+200059,Dickinson State University,ND,1,2,7,7,331.0,7,0,False,Retained
+200086,Nueta Hidatsa Sahnish College,ND,1,3,7,7,33.0,7,0,False,Retained
+200192,Lake Region State College,ND,2,4,7,7,207.0,7,0,False,Retained
+200208,Cankdeska Cikana Community College,ND,2,4,7,7,35.0,7,0,False,Retained
+200226,Mayville State University,ND,1,2,7,7,170.0,7,0,False,Retained
+200253,Minot State University,ND,1,2,7,7,463.0,7,0,False,Retained
+200280,University of North Dakota,ND,1,2,7,7,2334.0,7,0,False,Retained
+200305,North Dakota State College of Science,ND,2,4,7,7,815.0,7,0,False,Retained
+200314,Dakota College at Bottineau,ND,2,4,7,7,192.0,7,0,False,Retained
+200332,North Dakota State University-Main Campus,ND,1,2,7,7,2529.0,7,0,False,Retained
+200341,Williston State College,ND,2,4,7,7,285.0,7,0,False,Retained
+200466,Sitting Bull College,ND,1,3,7,7,57.0,7,0,False,Retained
+200572,Valley City State University,ND,1,2,7,7,218.0,7,0,False,Retained
+200800,University of Akron Main Campus,OH,1,2,7,7,4420.0,7,0,False,Retained
+200846,University of Akron Wayne College,OH,2,4,7,7,352.0,7,0,False,Retained
+201283,Belmont College,OH,2,4,7,7,336.0,7,0,False,Retained
+201432,Bowling Green State University-Firelands,OH,2,4,7,7,370.0,7,0,False,Retained
+201441,Bowling Green State University-Main Campus,OH,1,2,7,7,3866.0,7,0,False,Retained
+201672,Central Ohio Technical College,OH,2,4,7,7,561.0,7,0,False,Retained
+201690,Central State University,OH,1,2,7,7,712.0,7,0,False,Retained
+201885,University of Cincinnati-Main Campus,OH,1,2,7,7,4976.0,7,0,False,Retained
+201928,Cincinnati State Technical and Community College,OH,2,4,7,7,1343.0,7,0,False,Retained
+201946,University of Cincinnati-Clermont College,OH,1,3,7,7,775.0,7,0,False,Retained
+201955,University of Cincinnati-Blue Ash College,OH,1,3,7,7,1158.0,7,0,False,Retained
+201973,Clark State Community College,OH,2,4,7,7,441.0,7,0,False,Retained
+202134,Cleveland State University,OH,1,2,7,7,1892.0,7,0,False,Retained
+202222,Columbus State Community College,OH,2,4,7,7,2190.0,7,0,False,Retained
+202356,Cuyahoga Community College District,OH,2,4,7,7,2088.0,7,0,False,Retained
+202648,Edison State Community College,OH,2,4,7,7,443.0,7,0,False,Retained
+202657,EHOVE Career Center,OH,2,6,7,7,184.0,0,0,False,Retained
+203155,Hocking College,OH,2,4,7,7,1570.0,7,0,False,Retained
+203331,Eastern Gateway Community College,OH,2,4,7,7,557.0,7,0,False,Retained
+203447,Kent State University at Ashtabula,OH,1,3,7,7,321.0,7,0,False,Retained
+203456,Kent State University at East Liverpool,OH,1,3,7,7,139.0,7,0,False,Retained
+203465,Kent State University at Stark,OH,1,3,7,7,627.0,7,0,False,Retained
+203474,Kent State University at Trumbull,OH,1,3,7,7,361.0,7,0,False,Retained
+203483,Kent State University at Tuscarawas,OH,1,3,7,7,408.0,7,0,False,Retained
+203492,Kent State University at Salem,OH,1,3,7,7,244.0,7,0,False,Retained
+203517,Kent State University at Kent,OH,1,2,7,7,4304.0,7,0,False,Retained
+203526,Kent State University at Geauga,OH,1,3,7,7,274.0,7,0,False,Retained
+203599,Lakeland Community College,OH,2,4,7,7,955.0,7,0,False,Retained
+203614,O C Collins Career Center,OH,2,6,7,7,324.0,0,0,False,Retained
+203678,James A Rhodes State College,OH,2,4,7,7,684.0,7,0,False,Retained
+203748,Lorain County Community College,OH,2,4,7,7,1224.0,7,0,False,Retained
+203881,Marion Technical College,OH,2,4,7,7,356.0,7,0,False,Retained
+204006,Miami University-Hamilton,OH,1,2,7,7,944.0,7,0,False,Retained
+204015,Miami University-Middletown,OH,1,2,7,7,414.0,7,0,False,Retained
+204024,Miami University-Oxford,OH,1,2,7,7,3806.0,7,0,False,Retained
+204255,Zane State College,OH,2,4,7,7,593.0,7,0,False,Retained
+204422,North Central State College,OH,2,4,7,7,380.0,7,0,False,Retained
+204440,Northwest State Community College,OH,2,4,7,7,286.0,7,0,False,Retained
+204459,Toledo Public Schools Adult and Continuing Education,OH,2,6,7,7,56.0,0,0,False,Retained
+204477,Northeast Ohio Medical University,OH,1,1,0,0,,0,0,False,No observed pre-treatment FTFT
+204662,Ohio State University Agricultural Technical Institute,OH,2,4,7,7,330.0,7,0,False,Retained
+204671,Ohio State University-Lima Campus,OH,1,3,7,7,472.0,7,0,False,Retained
+204680,Ohio State University-Mansfield Campus,OH,1,3,7,7,514.0,7,0,False,Retained
+204699,Ohio State University-Marion Campus,OH,1,2,7,7,578.0,7,0,False,Retained
+204705,Ohio State University-Newark Campus,OH,1,3,7,7,1235.0,7,0,False,Retained
+204796,Ohio State University-Main Campus,OH,1,2,7,7,7931.0,7,0,False,Retained
+204802,Ohio University-Eastern Campus,OH,1,3,7,7,129.0,7,0,False,Retained
+204820,Ohio University-Chillicothe Campus,OH,1,3,7,7,393.0,7,0,False,Retained
+204839,Ohio University-Southern Campus,OH,1,3,7,7,304.0,7,0,False,Retained
+204848,Ohio University-Lancaster Campus,OH,1,3,7,7,428.0,7,0,False,Retained
+204857,Ohio University-Main Campus,OH,1,2,7,7,4419.0,7,0,False,Retained
+204866,Ohio University-Zanesville Campus,OH,1,3,7,7,308.0,7,0,False,Retained
+204945,Owens Community College,OH,2,4,7,7,2180.0,7,0,False,Retained
+205443,Shawnee State University,OH,1,2,7,7,1146.0,7,0,False,Retained
+205470,Sinclair Community College,OH,2,4,7,7,2353.0,7,0,False,Retained
+205841,Stark State College,OH,2,4,7,7,1799.0,7,0,False,Retained
+205966,Southern State Community College,OH,2,4,7,7,514.0,7,0,False,Retained
+206011,Terra State Community College,OH,2,4,7,7,513.0,7,0,False,Retained
+206084,University of Toledo,OH,1,2,7,7,3826.0,7,0,False,Retained
+206172,Tri-County Adult Career Center,OH,2,6,7,7,82.0,0,0,False,Retained
+206446,Washington State Community College,OH,2,4,7,7,317.0,7,0,False,Retained
+206604,Wright State University-Main Campus,OH,1,2,7,7,2924.0,7,0,False,Retained
+206613,Wright State University-Lake Campus,OH,1,2,7,7,283.0,7,0,False,Retained
+206695,Youngstown State University,OH,1,2,7,7,2643.0,7,0,False,Retained
+206914,Cameron University,OK,1,2,7,7,938.0,7,0,False,Retained
+206923,Carl Albert State College,OK,2,4,7,7,733.0,7,0,False,Retained
+206941,University of Central Oklahoma,OK,1,2,7,7,2298.0,7,0,False,Retained
+206996,Connors State College,OK,2,4,7,7,605.0,7,0,False,Retained
+207041,East Central University,OK,1,2,7,7,741.0,7,0,False,Retained
+207050,Eastern Oklahoma State College,OK,2,4,7,7,404.0,7,0,False,Retained
+207069,Redlands Community College,OK,2,4,7,7,347.0,7,0,False,Retained
+207209,Langston University,OK,1,2,7,7,665.0,7,0,False,Retained
+207236,Murray State College,OK,2,4,7,7,506.0,7,0,False,Retained
+207263,Northeastern State University,OK,1,2,7,7,1102.0,7,0,False,Retained
+207281,Northern Oklahoma College,OK,2,4,7,7,939.0,7,0,False,Retained
+207290,Northeastern Oklahoma A&M College,OK,2,4,7,7,803.0,7,0,False,Retained
+207306,Northwestern Oklahoma State University,OK,1,2,7,7,420.0,7,0,False,Retained
+207315,Oklahoma State University Center for Health Sciences,OK,1,1,0,0,,0,0,False,No observed pre-treatment FTFT
+207342,University of Oklahoma-Health Sciences Center,OK,1,2,0,0,,7,0,False,No observed pre-treatment FTFT
+207351,Oklahoma Panhandle State University,OK,1,2,7,7,324.0,7,0,False,Retained
+207388,Oklahoma State University-Main Campus,OK,1,2,7,7,3980.0,7,0,False,Retained
+207397,Oklahoma State University-Oklahoma City,OK,1,3,7,7,667.0,7,0,False,Retained
+207449,Oklahoma City Community College,OK,2,4,7,7,1472.0,7,0,False,Retained
+207500,University of Oklahoma-Norman Campus,OK,1,2,7,7,4096.0,7,0,False,Retained
+207564,Oklahoma State University Institute of Technology,OK,1,3,7,7,789.0,7,0,False,Retained
+207661,Rogers State University,OK,1,2,7,7,792.0,7,0,False,Retained
+207670,Rose State College,OK,2,4,7,7,1064.0,7,0,False,Retained
+207722,University of Science and Arts of Oklahoma,OK,1,2,7,7,213.0,7,0,False,Retained
+207740,Seminole State College,OK,2,4,7,7,464.0,7,0,False,Retained
+207847,Southeastern Oklahoma State University,OK,1,2,7,7,651.0,7,0,False,Retained
+207865,Southwestern Oklahoma State University,OK,1,2,7,7,975.0,7,0,False,Retained
+207935,Tulsa Community College,OK,2,4,7,7,2099.0,7,0,False,Retained
+208026,Indian Capital Technology Center-Tahlequah,OK,2,6,7,7,121.0,0,0,False,Retained
+208035,Western Oklahoma State College,OK,2,4,7,7,341.0,7,0,False,Retained
+208275,Blue Mountain Community College,OR,2,4,7,7,357.0,7,0,False,Retained
+208318,Central Oregon Community College,OR,2,4,7,7,752.0,7,0,False,Retained
+208390,Chemeketa Community College,OR,2,4,7,7,896.0,7,0,False,Retained
+208406,Clackamas Community College,OR,2,4,7,7,730.0,7,0,False,Retained
+208415,Clatsop Community College,OR,2,4,7,7,126.0,7,0,False,Retained
+208646,Eastern Oregon University,OR,1,2,7,7,438.0,7,0,False,Retained
+209038,Lane Community College,OR,2,4,7,7,870.0,7,0,False,Retained
+209074,Linn-Benton Community College,OR,2,4,7,7,1460.0,7,0,False,Retained
+209250,Mt Hood Community College,OR,2,4,7,7,1461.0,7,0,False,Retained
+209490,Oregon Health & Science University,OR,1,2,0,0,,7,0,False,No observed pre-treatment FTFT
+209506,Oregon Institute of Technology,OR,1,2,7,7,388.0,7,0,False,Retained
+209542,Oregon State University,OR,1,2,7,7,3553.0,7,0,False,Retained
+209551,University of Oregon,OR,1,2,7,7,4105.0,7,0,False,Retained
+209746,Portland Community College,OR,2,4,7,7,1858.0,7,0,False,Retained
+209807,Portland State University,OR,1,2,7,7,1652.0,7,0,False,Retained
+209940,Rogue Community College,OR,2,4,7,7,522.0,7,0,False,Retained
+210146,Southern Oregon University,OR,1,2,7,7,787.0,7,0,False,Retained
+210155,Southwestern Oregon Community College,OR,2,4,7,7,507.0,7,0,False,Retained
+210234,Treasure Valley Community College,OR,2,4,7,7,417.0,7,0,False,Retained
+210270,Umpqua Community College,OR,2,4,7,7,266.0,7,0,False,Retained
+210429,Western Oregon University,OR,1,2,7,7,1039.0,7,0,False,Retained
+210605,Community College of Allegheny County,PA,2,4,7,7,2964.0,7,0,False,Retained
+211079,Community College of Beaver County,PA,2,4,7,7,325.0,7,0,False,Retained
+211158,Bloomsburg University of Pennsylvania,PA,1,2,7,7,2208.0,7,0,False,Retained
+211307,Bucks County Community College,PA,2,4,7,7,1566.0,7,0,False,Retained
+211343,Butler County Community College,PA,2,4,7,7,888.0,7,0,False,Retained
+211361,California University of Pennsylvania,PA,1,2,7,7,1351.0,7,0,False,Retained
+211608,Cheyney University of Pennsylvania,PA,1,2,7,7,472.0,7,0,False,Retained
+211644,Clarion University of Pennsylvania,PA,1,2,7,7,1313.0,7,0,False,Retained
+211927,Delaware County Community College,PA,2,4,7,7,1709.0,7,0,False,Retained
+212018,Pennsylvania State University-Dickinson Law,PA,1,1,0,0,,0,0,False,Penn State: harmonized separately
+212115,East Stroudsburg University of Pennsylvania,PA,1,2,7,7,1373.0,7,0,False,Retained
+212160,Edinboro University of Pennsylvania,PA,1,2,7,7,1551.0,7,0,False,Retained
+212878,Harrisburg Area Community College-Harrisburg,PA,2,4,7,7,2063.0,7,0,False,Retained
+213020,Indiana University of Pennsylvania-Main Campus,PA,1,2,7,7,3039.0,7,0,False,Retained
+213349,Kutztown University of Pennsylvania,PA,1,2,7,7,2030.0,7,0,False,Retained
+213525,Lehigh Carbon Community College,PA,2,4,7,7,1093.0,7,0,False,Retained
+213598,Lincoln University,PA,1,2,7,7,517.0,7,0,False,Retained
+213613,Lock Haven University,PA,1,2,7,7,1228.0,7,0,False,Retained
+213659,Luzerne County Community College,PA,2,4,7,7,1331.0,7,0,False,Retained
+213783,Mansfield University of Pennsylvania,PA,1,2,7,7,636.0,7,0,False,Retained
+214041,Millersville University of Pennsylvania,PA,1,2,7,7,1347.0,7,0,False,Retained
+214111,Montgomery County Community College,PA,2,4,7,7,1550.0,7,0,False,Retained
+214379,Northampton County Area Community College,PA,2,4,7,7,1765.0,7,0,False,Retained
+214591,Pennsylvania State University-Penn State Erie-Behrend College,PA,1,2,7,7,1178.0,7,0,False,Penn State: harmonized separately
+214607,Pennsylvania State University-Penn State Great Valley,PA,1,1,0,0,,0,0,False,Penn State: harmonized separately
+214616,Pennsylvania State University-College of Medicine,PA,1,1,0,0,,0,0,False,Penn State: harmonized separately
+214625,Pennsylvania State University-Penn State New Kensington,PA,1,2,7,7,222.0,7,0,False,Penn State: harmonized separately
+214634,Pennsylvania State University-Penn State Shenango,PA,1,2,7,7,101.0,7,0,False,Penn State: harmonized separately
+214643,Pennsylvania State University-Penn State Wilkes-Barre,PA,1,2,7,7,207.0,7,0,False,Penn State: harmonized separately
+214652,Pennsylvania State University-Penn State Worthington Scranton,PA,1,2,7,7,356.0,7,0,False,Penn State: harmonized separately
+214661,Pennsylvania State System of Higher Education-Central Office,PA,1,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+214670,Pennsylvania State University-Penn State Lehigh Valley,PA,1,2,7,7,271.0,7,0,False,Penn State: harmonized separately
+214689,Pennsylvania State University-Penn State Altoona,PA,1,2,7,7,1577.0,7,0,False,Penn State: harmonized separately
+214698,Pennsylvania State University-Penn State Beaver,PA,1,2,7,7,269.0,7,0,False,Penn State: harmonized separately
+214704,Pennsylvania State University-Penn State Berks,PA,1,2,7,7,881.0,7,0,False,Penn State: harmonized separately
+214713,Pennsylvania State University-Penn State Harrisburg,PA,1,2,7,7,1013.0,7,0,False,Penn State: harmonized separately
+214731,Pennsylvania State University-Penn State Brandywine,PA,1,2,7,7,394.0,7,0,False,Penn State: harmonized separately
+214740,Pennsylvania State University-Penn State DuBois,PA,1,3,7,7,200.0,7,0,False,Penn State: harmonized separately
+214759,Pennsylvania State University-Penn State Fayette- Eberly,PA,1,3,7,7,239.0,7,0,False,Penn State: harmonized separately
+214768,Pennsylvania State University-Penn State Hazleton,PA,1,2,7,7,542.0,7,0,False,Penn State: harmonized separately
+214777,Pennsylvania State University-Main Campus,PA,1,2,7,7,8445.0,7,0,False,Penn State: harmonized separately
+214786,Pennsylvania State University-Penn State Greater Allegheny,PA,1,2,7,7,276.0,7,0,False,Penn State: harmonized separately
+214795,Pennsylvania State University-Penn State Mont Alto,PA,1,3,7,7,398.0,7,0,False,Penn State: harmonized separately
+214801,Pennsylvania State University-Penn State Abington,PA,1,2,7,7,917.0,7,0,False,Penn State: harmonized separately
+214810,Pennsylvania State University-Penn State Schuylkill,PA,1,2,7,7,376.0,7,0,False,Penn State: harmonized separately
+214829,Pennsylvania State University-Penn State York,PA,1,2,7,7,316.0,7,0,False,Penn State: harmonized separately
+215239,Community College of Philadelphia,PA,2,4,7,7,1858.0,7,0,False,Retained
+215266,University of Pittsburgh-Bradford,PA,1,2,7,7,391.0,7,0,False,Retained
+215275,University of Pittsburgh-Greensburg,PA,1,2,7,7,466.0,7,0,False,Retained
+215284,University of Pittsburgh-Johnstown,PA,1,2,7,7,799.0,7,0,False,Retained
+215293,University of Pittsburgh-Pittsburgh Campus,PA,1,2,7,7,4010.0,7,0,False,Retained
+215309,University of Pittsburgh-Titusville,PA,2,4,7,7,176.0,7,0,False,Retained
+215585,Reading Area Community College,PA,2,4,7,7,423.0,7,0,False,Retained
+216010,Shippensburg University of Pennsylvania,PA,1,2,7,7,1746.0,7,0,False,Retained
+216038,Slippery Rock University of Pennsylvania,PA,1,2,7,7,1586.0,7,0,False,Retained
+216296,Thaddeus Stevens College of Technology,PA,2,4,7,7,459.0,7,0,False,Retained
+216339,Temple University,PA,1,2,7,7,5143.0,7,0,False,Retained
+216764,West Chester University of Pennsylvania,PA,1,2,7,7,2441.0,7,0,False,Retained
+216825,Westmoreland County Community College,PA,2,4,7,7,1385.0,7,0,False,Retained
+217420,Rhode Island College,RI,1,2,7,7,1147.0,7,0,False,Retained
+217475,Community College of Rhode Island,RI,2,4,7,7,2077.0,7,0,False,Retained
+217484,University of Rhode Island,RI,1,2,7,7,3235.0,7,0,False,Retained
+217615,Aiken Technical College,SC,2,4,7,7,491.0,7,0,False,Retained
+217712,Technical College of the Lowcountry,SC,2,4,7,7,234.0,7,0,False,Retained
+217819,College of Charleston,SC,1,2,7,7,2342.0,7,0,False,Retained
+217837,Northeastern Technical College,SC,2,4,7,7,223.0,7,0,False,Retained
+217864,Citadel Military College of South Carolina,SC,1,2,7,7,734.0,7,0,False,Retained
+217882,Clemson University,SC,1,2,7,7,3681.0,7,0,False,Retained
+217989,Denmark Technical College,SC,2,4,7,7,627.0,7,0,False,Retained
+218025,Florence-Darlington Technical College,SC,2,4,7,7,956.0,7,0,False,Retained
+218061,Francis Marion University,SC,1,2,7,7,814.0,7,0,False,Retained
+218113,Greenville Technical College,SC,2,4,7,7,1749.0,7,0,False,Retained
+218140,Horry-Georgetown Technical College,SC,2,4,7,7,852.0,7,0,False,Retained
+218229,Lander University,SC,1,2,7,7,685.0,7,0,False,Retained
+218335,Medical University of South Carolina,SC,1,2,0,0,,7,0,False,No observed pre-treatment FTFT
+218353,Midlands Technical College,SC,2,4,7,7,1676.0,7,0,False,Retained
+218487,Orangeburg Calhoun Technical College,SC,2,4,7,7,437.0,7,0,False,Retained
+218520,Piedmont Technical College,SC,2,4,7,7,818.0,7,0,False,Retained
+218645,University of South Carolina-Aiken,SC,1,2,7,7,616.0,7,0,False,Retained
+218654,University of South Carolina-Beaufort,SC,1,2,7,7,484.0,7,0,False,Retained
+218663,University of South Carolina-Columbia,SC,1,2,7,7,5156.0,7,0,False,Retained
+218672,University of South Carolina-Lancaster,SC,2,4,7,7,389.0,7,0,False,Retained
+218681,University of South Carolina-Salkehatchie,SC,2,4,7,7,292.0,7,0,False,Retained
+218690,University of South Carolina-Sumter,SC,2,4,7,7,243.0,7,0,False,Retained
+218706,University of South Carolina-Union,SC,2,4,7,7,131.0,7,0,False,Retained
+218724,Coastal Carolina University,SC,1,2,7,7,2374.0,7,0,False,Retained
+218733,South Carolina State University,SC,1,2,7,7,822.0,7,0,False,Retained
+218742,University of South Carolina-Upstate,SC,1,2,7,7,838.0,7,0,False,Retained
+218830,Spartanburg Community College,SC,2,4,7,7,897.0,7,0,False,Retained
+218858,Central Carolina Technical College,SC,2,4,7,7,543.0,7,0,False,Retained
+218885,Tri-County Technical College,SC,2,4,7,7,1857.0,7,0,False,Retained
+218894,Trident Technical College,SC,2,4,7,7,2031.0,7,0,False,Retained
+218955,Williamsburg Technical College,SC,2,4,7,7,106.0,7,0,False,Retained
+218964,Winthrop University,SC,1,2,7,7,1141.0,7,0,False,Retained
+218991,York Technical College,SC,2,4,7,7,904.0,7,0,False,Retained
+219046,Black Hills State University,SD,1,2,7,7,652.0,7,0,False,Retained
+219082,Dakota State University,SD,1,2,7,7,324.0,7,0,False,Retained
+219143,Lake Area Technical Institute,SD,2,4,7,7,828.0,7,0,False,Retained
+219189,Mitchell Technical Institute,SD,2,4,7,7,552.0,7,0,False,Retained
+219259,Northern State University,SD,1,2,7,7,381.0,7,0,False,Retained
+219277,Oglala Lakota College,SD,1,3,7,7,191.0,7,0,False,Retained
+219347,South Dakota School of Mines and Technology,SD,1,2,7,7,593.0,7,0,False,Retained
+219356,South Dakota State University,SD,1,2,7,7,2206.0,7,0,False,Retained
+219408,Sisseton Wahpeton College,SD,2,4,7,7,61.0,7,0,False,Retained
+219426,Southeast Technical Institute,SD,2,4,7,7,582.0,7,0,False,Retained
+219471,University of South Dakota,SD,1,2,7,7,1250.0,7,0,False,Retained
+219480,Western Dakota Technical Institute,SD,2,4,7,7,357.0,7,0,False,Retained
+219602,Austin Peay State University,TN,1,2,7,7,1649.0,7,0,False,Retained
+219824,Chattanooga State Community College,TN,2,4,7,7,1790.0,7,0,False,Retained
+219879,Cleveland State Community College,TN,2,4,7,7,768.0,7,0,False,Retained
+219888,Columbia State Community College,TN,2,4,7,7,1246.0,7,0,False,Retained
+219921,Tennessee College of Applied Technology-Covington,TN,2,6,7,7,75.0,0,0,False,Retained
+219994,Tennessee College of Applied Technology-Dickson,TN,2,6,7,7,372.0,0,0,False,Retained
+220057,Dyersburg State Community College,TN,2,4,7,7,752.0,7,0,False,Retained
+220075,East Tennessee State University,TN,1,2,7,7,2105.0,7,0,False,Retained
+220127,Tennessee College of Applied Technology-Elizabethton,TN,2,6,7,7,214.0,0,0,False,Retained
+220251,Tennessee College of Applied Technology-Harriman,TN,2,6,7,7,208.0,0,0,False,Retained
+220279,Tennessee College of Applied Technology-Hartsville,TN,2,6,7,7,145.0,0,0,False,Retained
+220321,Tennessee College of Applied Technology-Hohenwald,TN,2,6,7,7,260.0,0,0,False,Retained
+220394,Tennessee College of Applied Technology-Jacksboro,TN,2,6,7,7,173.0,0,0,False,Retained
+220400,Jackson State Community College,TN,2,4,7,7,1039.0,7,0,False,Retained
+220640,Tennessee College of Applied Technology-Livingston,TN,2,6,7,7,145.0,0,0,False,Retained
+220756,Tennessee College of Applied Technology-McKenzie,TN,2,6,7,7,75.0,0,0,False,Retained
+220853,Tennessee College of Applied Technology-Memphis,TN,2,6,7,7,356.0,0,0,False,Retained
+220862,University of Memphis,TN,1,2,7,7,2647.0,7,0,False,Retained
+220978,Middle Tennessee State University,TN,1,2,7,7,3793.0,7,0,False,Retained
+221050,Tennessee College of Applied Technology-Morristown,TN,2,6,7,7,204.0,0,0,False,Retained
+221096,Motlow State Community College,TN,2,4,7,7,1722.0,7,0,False,Retained
+221102,Tennessee College of Applied Technology-Murfreesboro,TN,2,6,7,7,251.0,0,0,False,Retained
+221184,Nashville State Community College,TN,2,4,7,7,1798.0,7,0,False,Retained
+221236,Tennessee College of Applied Technology-Newbern,TN,2,6,7,7,161.0,0,0,False,Retained
+221281,Tennessee College of Applied Technology-Paris,TN,2,6,7,7,106.0,0,0,False,Retained
+221333,Tennessee College of Applied Technology-Pulaski,TN,2,6,7,7,79.0,0,0,False,Retained
+221388,Tennessee College of Applied Technology-Ripley,TN,2,6,7,7,65.0,0,0,False,Retained
+221397,Roane State Community College,TN,2,4,7,7,1156.0,7,0,False,Retained
+221430,Tennessee College of Applied Technology-Crump,TN,2,6,7,7,202.0,0,0,False,Retained
+221485,Southwest Tennessee Community College,TN,2,4,7,7,2152.0,7,0,False,Retained
+221494,Tennessee College of Applied Technology-Shelbyville,TN,2,6,7,7,208.0,0,0,False,Retained
+221582,Tennessee College of Applied Technology-Oneida-Huntsville,TN,2,6,7,7,140.0,0,0,False,Retained
+221591,Tennessee College of Applied Technology-Crossville,TN,2,6,7,7,173.0,0,0,False,Retained
+221607,Tennessee College of Applied Technology-McMinnville,TN,2,6,7,7,86.0,0,0,False,Retained
+221616,Tennessee College of Applied Technology-Jackson,TN,2,6,7,7,244.0,0,0,False,Retained
+221625,Tennessee College of Applied Technology-Knoxville,TN,2,6,7,7,459.0,0,0,False,Retained
+221634,Tennessee College of Applied Technology-Whiteville,TN,2,6,7,7,105.0,0,0,False,Retained
+221643,Pellissippi State Community College,TN,2,4,7,7,2293.0,7,0,False,Retained
+221740,The University of Tennessee-Chattanooga,TN,1,2,7,7,2335.0,7,0,False,Retained
+221759,The University of Tennessee-Knoxville,TN,1,2,7,7,4840.0,7,0,False,Retained
+221768,The University of Tennessee-Martin,TN,1,2,7,7,1315.0,7,0,False,Retained
+221838,Tennessee State University,TN,1,2,7,7,1383.0,7,0,False,Retained
+221847,Tennessee Technological University,TN,1,2,7,7,2161.0,7,0,False,Retained
+221908,Northeast State Community College,TN,2,4,7,7,1440.0,7,0,False,Retained
+222053,Volunteer State Community College,TN,2,4,7,7,2155.0,7,0,False,Retained
+222062,Walters State Community College,TN,2,4,7,7,1545.0,7,0,False,Retained
+222497,Alamo Community College District Central Office,TX,2,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+222567,Alvin Community College,TX,2,4,7,7,431.0,7,0,False,Retained
+222576,Amarillo College,TX,2,4,7,7,886.0,7,0,False,Retained
+222822,Angelina College,TX,2,4,7,7,796.0,7,0,False,Retained
+222831,Angelo State University,TX,1,2,7,7,1556.0,7,0,False,Retained
+222992,Austin Community College District,TX,2,4,7,7,2398.0,7,0,False,Retained
+223320,Coastal Bend College,TX,2,4,7,7,423.0,7,0,False,Retained
+223427,Blinn College,TX,2,4,7,7,5592.0,7,0,False,Retained
+223506,Brazosport College,TX,1,3,7,7,262.0,7,0,False,Retained
+223524,Brookhaven College,TX,2,4,7,7,647.0,7,0,False,Retained
+223773,Cedar Valley College,TX,2,4,7,7,459.0,7,0,False,Retained
+223816,Central Texas College,TX,2,4,7,7,1087.0,7,0,False,Retained
+223898,Cisco College,TX,2,4,7,7,754.0,7,0,False,Retained
+223922,Clarendon College,TX,2,4,7,7,305.0,7,0,False,Retained
+224110,North Central Texas College,TX,2,4,7,7,971.0,7,0,False,Retained
+224147,Texas A & M University-Corpus Christi,TX,1,2,7,7,2380.0,7,0,False,Retained
+224253,Dallas County Community College District,TX,2,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+224350,Del Mar College,TX,2,4,7,7,800.0,7,0,False,Retained
+224545,Texas A&M University-Texarkana,TX,1,2,7,7,209.0,7,0,False,Retained
+224554,Texas A & M University-Commerce,TX,1,2,7,7,1016.0,7,0,False,Retained
+224572,Eastfield College,TX,2,4,7,7,919.0,7,0,False,Retained
+224615,El Centro College,TX,2,4,7,7,594.0,7,0,False,Retained
+224642,El Paso Community College,TX,2,4,7,7,3171.0,7,0,False,Retained
+224891,Frank Phillips College,TX,2,4,7,7,187.0,7,0,False,Retained
+224961,Galveston College,TX,2,4,7,7,220.0,7,0,False,Retained
+225070,Grayson College,TX,2,4,7,7,731.0,7,0,False,Retained
+225308,Trinity Valley Community College,TX,2,4,7,7,939.0,7,0,False,Retained
+225371,Hill College,TX,2,4,7,7,629.0,7,0,False,Retained
+225414,University of Houston-Clear Lake,TX,1,2,3,3,228.0,7,0,False,Retained
+225423,Houston Community College,TX,2,4,7,7,3990.0,7,0,False,Retained
+225432,University of Houston-Downtown,TX,1,2,7,7,1157.0,7,0,False,Retained
+225502,University of Houston-Victoria,TX,1,2,7,7,333.0,7,0,False,Retained
+225511,University of Houston,TX,1,2,7,7,4263.0,7,0,False,Retained
+225520,Howard College,TX,2,4,7,7,462.0,7,0,False,Retained
+226019,Kilgore College,TX,2,4,7,7,1029.0,7,0,False,Retained
+226091,Lamar University,TX,1,2,7,7,1638.0,7,0,False,Retained
+226107,Lamar State College-Orange,TX,2,4,7,7,458.0,7,0,False,Retained
+226116,Lamar State College-Port Arthur,TX,2,4,7,7,428.0,7,0,False,Retained
+226134,Laredo Community College,TX,2,4,7,7,964.0,7,0,False,Retained
+226152,Texas A & M International University,TX,1,2,7,7,1096.0,7,0,False,Retained
+226204,Lee College,TX,2,4,7,7,452.0,7,0,False,Retained
+226408,College of the Mainland,TX,2,4,7,7,251.0,7,0,False,Retained
+226578,McLennan Community College,TX,2,4,7,7,1288.0,7,0,False,Retained
+226806,Midland College,TX,1,3,7,7,525.0,7,0,False,Retained
+226833,Midwestern State University,TX,1,2,7,7,828.0,7,0,False,Retained
+226930,Mountain View College,TX,2,4,7,7,820.0,7,0,False,Retained
+227146,Navarro College,TX,2,4,7,7,1579.0,7,0,False,Retained
+227182,Lone Star College System,TX,2,4,7,7,6391.0,7,0,False,Retained
+227191,North Lake College,TX,2,4,7,7,740.0,7,0,False,Retained
+227216,University of North Texas,TX,1,2,7,7,4760.0,7,0,False,Retained
+227225,Northeast Texas Community College,TX,2,4,7,7,635.0,7,0,False,Retained
+227304,Odessa College,TX,2,4,7,7,613.0,7,0,False,Retained
+227368,The University of Texas Rio Grande Valley,TX,1,2,7,7,3778.0,7,0,False,Retained
+227377,Texas Southmost College,TX,2,4,7,7,1676.0,7,0,False,Retained
+227386,Panola College,TX,2,4,7,7,390.0,7,0,False,Retained
+227401,Paris Junior College,TX,2,4,7,7,1082.0,7,0,False,Retained
+227526,Prairie View A & M University,TX,1,2,7,7,1823.0,7,0,False,Retained
+227687,Ranger College,TX,2,4,7,7,396.0,7,0,False,Retained
+227766,Richland College,TX,2,4,7,7,1027.0,7,0,False,Retained
+227854,St Philip's College,TX,2,4,7,7,660.0,7,0,False,Retained
+227881,Sam Houston State University,TX,1,2,7,7,2667.0,7,0,False,Retained
+227924,San Antonio College,TX,2,4,7,7,1786.0,7,0,False,Retained
+227979,San Jacinto Community College,TX,2,4,7,7,3182.0,7,0,False,Retained
+228158,South Plains College,TX,2,4,7,7,1394.0,7,0,False,Retained
+228316,Southwest Texas Junior College,TX,2,4,7,7,795.0,7,0,False,Retained
+228431,Stephen F Austin State University,TX,1,2,7,7,2559.0,7,0,False,Retained
+228459,Texas State University,TX,1,2,7,7,5536.0,7,0,False,Retained
+228501,Sul Ross State University,TX,1,2,7,7,348.0,7,0,False,Retained
+228529,Tarleton State University,TX,1,2,7,7,2043.0,7,0,False,Retained
+228547,Tarrant County College District,TX,2,4,7,7,5670.0,7,0,False,Retained
+228608,Temple College,TX,2,4,7,7,482.0,7,0,False,Retained
+228635,University of Texas Southwestern Medical Center,TX,1,1,0,0,,6,0,False,No observed pre-treatment FTFT
+228644,The University of Texas Health Science Center at San Antonio,TX,1,2,2,2,2.0,7,0,False,Retained
+228653,The University of Texas Medical Branch,TX,1,2,0,0,,7,0,False,No observed pre-treatment FTFT
+228699,Texarkana College,TX,2,4,7,7,613.0,7,0,False,Retained
+228705,Texas A & M University-Kingsville,TX,1,2,7,7,1278.0,7,0,False,Retained
+228723,Texas A & M University-College Station,TX,1,2,7,7,9489.0,7,0,False,Retained
+228732,Texas A & M University-System Office,TX,1,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+228769,The University of Texas at Arlington,TX,1,2,7,7,2893.0,7,0,False,Retained
+228778,The University of Texas at Austin,TX,1,2,7,7,8570.0,7,0,False,Retained
+228787,The University of Texas at Dallas,TX,1,2,7,7,3137.0,7,0,False,Retained
+228796,The University of Texas at El Paso,TX,1,2,7,7,3061.0,7,0,False,Retained
+228802,The University of Texas at Tyler,TX,1,2,7,7,815.0,7,0,False,Retained
+228909,University of North Texas Health Science Center,TX,1,1,0,0,,0,0,False,No observed pre-treatment FTFT
+229018,The University of Texas of the Permian Basin,TX,1,2,7,7,475.0,7,0,False,Retained
+229027,The University of Texas at San Antonio,TX,1,2,7,7,4948.0,7,0,False,Retained
+229063,Texas Southern University,TX,1,2,7,7,1434.0,7,0,False,Retained
+229090,The University of Texas System Office,TX,1,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+229115,Texas Tech University,TX,1,2,7,7,5519.0,7,0,False,Retained
+229179,Texas Woman's University,TX,1,2,7,7,1278.0,7,0,False,Retained
+229300,The University of Texas Health Science Center at Houston,TX,1,2,0,0,,7,0,False,No observed pre-treatment FTFT
+229337,Texas Tech University Health Sciences Center,TX,1,2,0,0,,7,0,False,No observed pre-treatment FTFT
+229355,Tyler Junior College,TX,1,3,7,7,2477.0,7,0,False,Retained
+229407,University of Houston-System Administration,TX,1,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+229504,Vernon College,TX,2,4,7,7,340.0,7,0,False,Retained
+229540,Victoria College,TX,2,4,7,7,601.0,7,0,False,Retained
+229799,Weatherford College,TX,2,4,7,7,908.0,7,0,False,Retained
+229814,West Texas A & M University,TX,1,2,7,7,1382.0,7,0,False,Retained
+229832,Western Texas College,TX,2,4,7,7,350.0,7,0,False,Retained
+229841,Wharton County Junior College,TX,2,4,7,7,1195.0,7,0,False,Retained
+230010,Bridgerland Applied Technology College,UT,2,6,7,7,151.0,0,0,False,Retained
+230162,Davis Applied Technology College,UT,2,6,7,7,230.0,0,0,False,Retained
+230171,Dixie State University,UT,1,3,7,7,1903.0,7,0,False,Retained
+230597,Snow College,UT,1,3,7,7,1475.0,7,0,False,Retained
+230603,Southern Utah University,UT,1,2,7,7,1485.0,7,0,False,Retained
+230728,Utah State University,UT,1,2,7,7,4292.0,7,0,False,Retained
+230737,Utah Valley University,UT,1,2,7,7,3261.0,7,0,False,Retained
+230746,Salt Lake Community College,UT,2,4,7,7,2299.0,7,0,False,Retained
+230764,University of Utah,UT,1,2,7,7,3319.0,7,0,False,Retained
+230782,Weber State University,UT,1,2,7,7,2186.0,7,0,False,Retained
+230834,Castleton University,VT,1,2,7,7,498.0,7,0,False,Retained
+230861,Community College of Vermont,VT,2,4,7,7,340.0,7,0,False,Retained
+230913,Johnson State College,VT,1,2,7,7,272.0,7,0,False,Retained
+230931,Lyndon State College,VT,1,2,7,7,378.0,7,0,False,Retained
+231156,Vermont State Colleges-Office of the Chancellor,VT,1,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+231165,Vermont Technical College,VT,1,3,7,7,265.0,7,0,False,Retained
+231174,University of Vermont,VT,1,2,7,7,2484.0,7,0,False,Retained
+231536,Blue Ridge Community College,VA,2,4,7,7,564.0,7,0,False,Retained
+231624,College of William and Mary,VA,1,2,7,7,1517.0,7,0,False,Retained
+231697,Central Virginia Community College,VA,2,4,7,7,558.0,7,0,False,Retained
+231712,Christopher Newport University,VA,1,2,7,7,1376.0,7,0,False,Retained
+231873,Dabney S Lancaster Community College,VA,2,4,7,7,173.0,7,0,False,Retained
+231882,Danville Community College,VA,2,4,7,7,458.0,7,0,False,Retained
+231970,Eastern Virginia Medical School,VA,1,1,0,0,,1,0,False,No observed pre-treatment FTFT
+232052,Eastern Shore Community College,VA,2,4,7,7,112.0,7,0,False,Retained
+232186,George Mason University,VA,1,2,7,7,3175.0,7,0,False,Retained
+232195,Germanna Community College,VA,2,4,7,7,799.0,7,0,False,Retained
+232414,J Sargeant Reynolds Community College,VA,2,4,7,7,991.0,7,0,False,Retained
+232423,James Madison University,VA,1,2,7,7,4501.0,7,0,False,Retained
+232450,John Tyler Community College,VA,2,4,7,7,889.0,7,0,False,Retained
+232566,Longwood University,VA,1,2,7,7,1091.0,7,0,False,Retained
+232575,Lord Fairfax Community College,VA,2,4,7,7,614.0,7,0,False,Retained
+232681,University of Mary Washington,VA,1,2,7,7,954.0,7,0,False,Retained
+232788,Mountain Empire Community College,VA,2,4,7,7,526.0,7,0,False,Retained
+232867,New River Community College,VA,2,4,7,7,502.0,7,0,False,Retained
+232937,Norfolk State University,VA,1,2,7,7,1058.0,7,0,False,Retained
+232946,Northern Virginia Community College,VA,2,4,7,7,5881.0,7,0,False,Retained
+232982,Old Dominion University,VA,1,2,7,7,2927.0,7,0,False,Retained
+233019,Patrick Henry Community College,VA,2,4,7,7,542.0,7,0,False,Retained
+233037,Paul D Camp Community College,VA,2,4,7,7,149.0,7,0,False,Retained
+233116,Piedmont Virginia Community College,VA,2,4,7,7,398.0,7,0,False,Retained
+233277,Radford University,VA,1,2,7,7,2052.0,7,0,False,Retained
+233310,Rappahannock Community College,VA,2,4,7,7,299.0,7,0,False,Retained
+233338,Richard Bland College of William and Mary,VA,2,4,7,7,534.0,7,0,False,Retained
+233639,Southside Virginia Community College,VA,2,4,7,7,507.0,7,0,False,Retained
+233648,Southwest Virginia Community College,VA,2,4,7,7,472.0,7,0,False,Retained
+233754,Thomas Nelson Community College,VA,2,4,7,7,935.0,7,0,False,Retained
+233772,Tidewater Community College,VA,2,4,7,7,3611.0,7,0,False,Retained
+233897,The University of Virginia's College at Wise,VA,1,2,7,7,399.0,7,0,False,Retained
+233903,Virginia Highlands Community College,VA,2,4,7,7,396.0,7,0,False,Retained
+233921,Virginia Polytechnic Institute and State University,VA,1,2,7,7,6315.0,7,0,False,Retained
+233949,Virginia Western Community College,VA,2,4,7,7,1056.0,7,0,False,Retained
+234030,Virginia Commonwealth University,VA,1,2,7,7,4139.0,7,0,False,Retained
+234076,University of Virginia-Main Campus,VA,1,2,7,7,3706.0,7,0,False,Retained
+234085,Virginia Military Institute,VA,1,2,7,7,454.0,7,0,False,Retained
+234155,Virginia State University,VA,1,2,7,7,1358.0,7,0,False,Retained
+234377,Wytheville Community College,VA,2,4,7,7,462.0,7,0,False,Retained
+234669,Bellevue College,WA,1,3,7,7,679.0,7,0,False,Retained
+234696,Bellingham Technical College,WA,1,3,7,7,59.0,7,0,False,Retained
+234711,Big Bend Community College,WA,2,4,7,7,332.0,7,0,False,Retained
+234827,Central Washington University,WA,1,2,7,7,1892.0,7,0,False,Retained
+234845,Centralia College,WA,1,3,7,7,359.0,7,0,False,Retained
+234933,Clark College,WA,1,3,7,7,1118.0,7,0,False,Retained
+234951,Clover Park Technical College,WA,1,3,7,7,337.0,7,0,False,Retained
+234979,Columbia Basin College,WA,1,3,7,7,898.0,7,0,False,Retained
+235097,Eastern Washington University,WA,1,2,7,7,1695.0,7,0,False,Retained
+235103,Edmonds Community College,WA,2,4,7,7,579.0,7,0,False,Retained
+235149,Everett Community College,WA,2,4,7,7,733.0,7,0,False,Retained
+235167,The Evergreen State College,WA,1,2,7,7,612.0,7,0,False,Retained
+235237,Pierce College-Fort Steilacoom,WA,1,3,7,7,418.0,7,0,False,Retained
+235334,Grays Harbor College,WA,1,3,7,7,285.0,7,0,False,Retained
+235343,Green River College,WA,1,3,7,7,704.0,7,0,False,Retained
+235431,Highline College,WA,1,3,7,7,442.0,7,0,False,Retained
+235671,Bates Technical College,WA,2,4,7,7,204.0,7,0,False,Retained
+235699,Lake Washington Institute of Technology,WA,1,3,7,7,170.0,7,0,False,Retained
+235750,Lower Columbia College,WA,2,4,7,7,327.0,7,0,False,Retained
+236072,North Seattle College,WA,1,3,7,7,143.0,7,0,False,Retained
+236188,Olympic College,WA,1,3,7,7,575.0,7,0,False,Retained
+236258,Peninsula College,WA,1,3,7,7,184.0,7,0,False,Retained
+236382,Renton Technical College,WA,1,3,7,7,197.0,7,0,False,Retained
+236504,South Seattle College,WA,1,3,7,7,208.0,7,0,False,Retained
+236513,Seattle Central College,WA,1,3,7,7,278.0,7,0,False,Retained
+236610,Shoreline Community College,WA,2,4,7,7,344.0,7,0,False,Retained
+236638,Skagit Valley College,WA,1,3,7,7,530.0,7,0,False,Retained
+236656,South Puget Sound Community College,WA,2,4,7,7,459.0,7,0,False,Retained
+236692,Spokane Community College,WA,2,4,7,7,1041.0,7,0,False,Retained
+236708,Spokane Falls Community College,WA,1,3,7,7,1232.0,7,0,False,Retained
+236753,Tacoma Community College,WA,1,3,7,7,1041.0,7,0,False,Retained
+236887,Walla Walla Community College,WA,2,4,7,7,454.0,7,0,False,Retained
+236939,Washington State University,WA,1,2,7,7,4625.0,7,0,False,Retained
+236948,University of Washington-Seattle Campus,WA,1,2,7,7,6731.0,7,0,False,Retained
+236975,Wenatchee Valley College,WA,2,4,7,7,499.0,7,0,False,Retained
+237011,Western Washington University,WA,1,2,7,7,2859.0,7,0,False,Retained
+237039,Whatcom Community College,WA,2,4,7,7,408.0,7,0,False,Retained
+237109,Yakima Valley College,WA,1,3,7,7,364.0,7,0,False,Retained
+237215,Bluefield State College,WV,1,2,7,7,300.0,7,0,False,Retained
+237330,Concord University,WV,1,2,7,7,581.0,7,0,False,Retained
+237367,Fairmont State University,WV,1,2,7,7,809.0,7,0,False,Retained
+237385,Glenville State College,WV,1,2,7,7,339.0,7,0,False,Retained
+237525,Marshall University,WV,1,2,7,7,1991.0,7,0,False,Retained
+237686,West Virginia University at Parkersburg,WV,1,3,7,7,680.0,7,0,False,Retained
+237701,Potomac State College of West Virginia University,WV,1,3,7,7,721.0,7,0,False,Retained
+237792,Shepherd University,WV,1,2,7,7,783.0,7,0,False,Retained
+237817,Southern West Virginia Community and Technical College,WV,2,4,7,7,504.0,7,0,False,Retained
+237844,Fred W Eberle Technical Center,WV,2,6,7,7,90.0,0,0,False,Retained
+237880,West Virginia School of Osteopathic Medicine,WV,1,1,0,0,,0,0,False,No observed pre-treatment FTFT
+237899,West Virginia State University,WV,1,2,7,7,410.0,7,0,False,Retained
+237932,West Liberty University,WV,1,2,7,7,546.0,7,0,False,Retained
+237950,West Virginia University Institute of Technology,WV,1,2,7,7,299.0,7,0,False,Retained
+238014,West Virginia Northern Community College,WV,2,4,7,7,452.0,7,0,False,Retained
+238032,West Virginia University,WV,1,2,7,7,5108.0,7,0,False,Retained
+238263,Madison Area Technical College,WI,1,4,7,7,1367.0,7,0,False,Retained
+238397,Blackhawk Technical College,WI,2,4,7,7,419.0,7,0,False,Retained
+238722,Fox Valley Technical College,WI,2,4,7,7,462.0,7,0,False,Retained
+238759,Gateway Technical College,WI,2,4,7,7,535.0,7,0,False,Retained
+239008,Lakeshore Technical College,WI,2,4,7,7,226.0,7,0,False,Retained
+239220,Mid-State Technical College,WI,2,4,7,7,303.0,7,0,False,Retained
+239248,Milwaukee Area Technical College,WI,2,4,7,7,1347.0,7,0,False,Retained
+239372,Moraine Park Technical College,WI,2,4,7,7,426.0,7,0,False,Retained
+239442,Nicolet Area Technical College,WI,2,4,7,7,269.0,7,0,False,Retained
+239460,Northcentral Technical College,WI,2,4,7,7,531.0,7,0,False,Retained
+239488,Northeast Wisconsin Technical College,WI,2,4,7,7,1072.0,7,0,False,Retained
+239910,Southwest Wisconsin Technical College,WI,2,4,7,7,336.0,7,0,False,Retained
+240055,University of Wisconsin Colleges,WI,1,3,7,7,3911.0,7,0,False,Retained
+240116,Chippewa Valley Technical College,WI,2,4,7,7,1511.0,7,0,False,Retained
+240125,Waukesha County Technical College,WI,2,4,7,7,428.0,7,0,False,Retained
+240170,Western Technical College,WI,2,4,7,7,819.0,7,0,False,Retained
+240189,University of Wisconsin-Whitewater,WI,1,2,7,7,2199.0,7,0,False,Retained
+240198,Wisconsin Indianhead Technical College,WI,2,4,7,7,447.0,7,0,False,Retained
+240268,University of Wisconsin-Eau Claire,WI,1,2,7,7,2304.0,7,0,False,Retained
+240277,University of Wisconsin-Green Bay,WI,1,2,7,7,894.0,7,0,False,Retained
+240329,University of Wisconsin-La Crosse,WI,1,2,7,7,2089.0,7,0,False,Retained
+240365,University of Wisconsin-Oshkosh,WI,1,2,7,7,1836.0,7,0,False,Retained
+240374,University of Wisconsin-Parkside,WI,1,2,7,7,711.0,7,0,False,Retained
+240417,University of Wisconsin-Stout,WI,1,2,7,7,1571.0,7,0,False,Retained
+240426,University of Wisconsin-Superior,WI,1,2,7,7,371.0,7,0,False,Retained
+240435,University of Wisconsin-System Administration,WI,1,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+240444,University of Wisconsin-Madison,WI,1,2,7,7,6414.0,7,0,False,Retained
+240453,University of Wisconsin-Milwaukee,WI,1,2,7,7,3731.0,7,0,False,Retained
+240462,University of Wisconsin-Platteville,WI,1,2,7,7,1684.0,7,0,False,Retained
+240471,University of Wisconsin-River Falls,WI,1,2,7,7,1230.0,7,0,False,Retained
+240480,University of Wisconsin-Stevens Point,WI,1,2,7,7,1762.0,7,0,False,Retained
+240505,Casper College,WY,2,4,7,7,683.0,7,0,False,Retained
+240514,Central Wyoming College,WY,2,4,7,7,286.0,7,0,False,Retained
+240596,Eastern Wyoming College,WY,2,4,7,7,229.0,7,0,False,Retained
+240620,Laramie County Community College,WY,2,4,7,7,485.0,7,0,False,Retained
+240657,Northwest College,WY,2,4,7,7,514.0,7,0,False,Retained
+240666,Sheridan College,WY,2,4,7,7,536.0,7,0,False,Retained
+240693,Western Wyoming Community College,WY,2,4,7,7,401.0,7,0,False,Retained
+240727,University of Wyoming,WY,1,2,7,7,1674.0,7,0,False,Retained
+243780,Purdue University-Main Campus,IN,1,2,7,7,7380.0,7,0,False,Retained
+244437,Georgia State University-Perimeter College,GA,2,4,7,7,3369.0,7,0,False,Retained
+244446,Georgia Piedmont Technical College,GA,2,4,7,7,385.0,7,0,False,Retained
+245625,Warren County Community College,NJ,2,4,7,7,328.0,7,0,False,Retained
+246354,Palo Alto College,TX,2,4,7,7,497.0,7,0,False,Retained
+246813,Athens Technical College,GA,2,4,7,7,445.0,7,0,False,Retained
+247083,University of Louisiana-System Administration,LA,1,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+247603,Sussex County Community College,NJ,2,4,7,7,723.0,7,0,False,Retained
+247737,Mississippi Community College Board,MS,2,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+247834,Collin County Community College District,TX,2,4,7,7,3247.0,7,0,False,Retained
+247940,Owensboro Community and Technical College,KY,2,4,7,7,607.0,7,0,False,Retained
+248606,Moore Norman Technology Center,OK,2,6,7,7,149.0,0,0,False,Retained
+248925,Tennessee College of Applied Technology Nashville,TN,2,6,7,7,282.0,0,0,False,Retained
+251260,Southern Union State Community College,AL,2,4,7,7,1136.0,7,0,False,Retained
+260372,Lac Courte Oreilles Ojibwa Community College,WI,2,4,7,7,60.0,7,0,False,Retained
+260381,University of Wisconsin Extension,WI,1,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+262031,St Charles Community College,MO,2,4,7,7,1385.0,7,0,False,Retained
+262129,New College of Florida,FL,1,2,7,7,261.0,7,0,False,Retained
+363165,Metro Technology Centers,OK,2,6,7,7,291.0,0,0,False,Retained
+363633,Luna Community College,NM,2,4,7,7,130.0,7,0,False,Retained
+364016,Paradise Valley Community College,AZ,2,4,7,7,882.0,7,0,False,Retained
+364025,Chandler-Gilbert Community College,AZ,2,4,7,7,1425.0,7,0,False,Retained
+364548,Great Plains Technology Center,OK,2,6,7,7,253.0,0,0,False,Retained
+365213,Autry Technology Center,OK,2,6,7,7,44.0,0,0,False,Retained
+365480,Meridian Technology Center,OK,2,6,7,7,60.0,0,0,False,Retained
+366252,Pennsylvania College of Technology,PA,1,3,7,7,1387.0,7,0,False,Retained
+366340,Stone Child College,MT,2,4,7,7,43.0,7,0,False,Retained
+366395,Suffolk County Community College,NY,2,4,7,7,4876.0,7,0,False,Retained
+366401,Las Positas College,CA,2,4,7,7,1003.0,7,0,False,Retained
+366465,Ogeechee Technical College,GA,2,4,7,7,373.0,7,0,False,Retained
+366711,California State University-San Marcos,CA,1,2,7,7,2127.0,7,1,False,Retained
+367459,NorthWest Arkansas Community College,AR,2,4,7,7,953.0,7,0,False,Retained
+367875,Brewster Technical College,FL,2,6,7,7,231.0,0,0,False,Retained
+368364,Southwest Technology Center,OK,2,6,7,7,52.0,0,0,False,Retained
+368911,Southeastern Technical College,GA,2,4,7,7,196.0,7,0,False,Retained
+369419,Erwin Technical College,FL,2,6,7,7,760.0,6,0,False,Retained
+375407,Madison Adult Career Center,OH,2,6,7,7,79.0,0,0,False,Retained
+375568,U S Grant Joint Vocational School,OH,2,6,7,7,16.0,7,0,False,Retained
+375683,Gordon Cooper Technology Center,OK,2,6,7,7,122.0,0,0,False,Retained
+375708,Kiamichi Technology Center-Durant,OK,2,6,7,7,69.0,0,0,False,Retained
+377555,University of Washington-Bothell Campus,WA,1,2,7,7,786.0,7,0,False,Retained
+377564,University of Washington-Tacoma Campus,WA,1,2,7,7,498.0,7,0,False,Retained
+380359,Bay Mills Community College,MI,2,4,7,7,113.0,7,0,False,Retained
+380368,Fond du Lac Tribal and Community College,MN,2,4,7,7,187.0,7,0,False,Retained
+380377,Northwest Indian College,WA,1,3,7,7,81.0,7,0,False,Retained
+382911,Southwest Collegiate Institute for the Deaf,TX,2,4,7,7,49.0,7,0,False,Retained
+383084,Hacienda La Puente Adult Education,CA,2,4,7,7,1608.0,0,0,False,Retained
+383190,Hawaii Community College,HI,2,4,7,7,630.0,7,0,False,Retained
+383996,Eastern New Mexico University-Ruidoso Campus,NM,2,4,7,7,80.0,7,0,False,Retained
+384333,Estrella Mountain Community College,AZ,2,4,7,7,954.0,7,0,False,Retained
+384342,Heartland Community College,IL,2,4,7,7,662.0,7,0,False,Retained
+395362,Copper Mountain Community College,CA,2,4,7,7,199.0,7,0,False,Retained
+399212,Santiago Canyon College,CA,2,4,7,7,1141.0,7,0,False,Retained
+403469,Frontier Community College,IL,2,4,7,7,117.0,7,0,False,Retained
+403478,Lincoln Trail College,IL,2,4,7,7,160.0,7,0,False,Retained
+403487,Wabash Valley College,IL,2,4,7,7,269.0,7,0,False,Retained
+404426,Coconino Community College,AZ,2,4,7,7,448.0,7,0,False,Retained
+404480,University System of Maryland-Research Centers,MD,1,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+405872,Carroll Community College,MD,2,4,7,7,684.0,7,0,False,Retained
+407009,Arizona State University-West,AZ,1,2,4,4,386.0,4,0,False,Retained
+407832,Warren County Career Center,OH,2,6,7,7,177.0,0,0,False,Retained
+409315,South Texas College,TX,1,3,7,7,3100.0,7,0,False,Retained
+409379,Tennessee Board of Regents,TN,1,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+409591,Lorain County Joint Vocational School District,OH,2,6,7,7,85.0,0,0,False,Retained
+409698,California State University-Monterey Bay,CA,1,2,7,7,1295.0,7,1,False,Retained
+413626,Leech Lake Tribal College,MN,2,4,7,7,108.0,7,0,False,Retained
+413802,East San Gabriel Valley Regional Occupational Program,CA,2,4,7,7,243.0,2,0,False,Retained
+414911,Pennsylvania Highlands Community College,PA,2,4,7,7,282.0,7,0,False,Retained
+416801,The University of Texas MD Anderson Cancer Center,TX,1,2,0,0,,7,0,False,No observed pre-treatment FTFT
+417868,Clinton Essex Warren Washington BOCES,NY,2,6,7,7,39.0,0,0,False,Retained
+418205,Career and Technology Education Centers of Licking County,OH,2,6,7,7,123.0,0,0,False,Retained
+418250,Washington County Career Center-Adult Technical Training,OH,2,6,7,7,377.0,0,0,False,Retained
+418296,Indian Capital Technology Center-Muskogee,OK,2,6,7,7,96.0,0,0,False,Retained
+418533,Lancaster County Career and Technology Center,PA,2,4,7,7,171.0,0,0,False,Howard Appendix A / named exclusion
+419226,Marion Technical College,FL,2,6,7,7,546.0,0,0,False,Retained
+420398,Northwest Vista College,TX,2,4,7,7,1308.0,7,0,False,Retained
+420431,Oconee Fall Line Technical College,GA,2,4,7,7,127.0,7,0,False,Retained
+420440,York County Community College,ME,2,4,7,7,213.0,7,0,False,Retained
+420468,Western Suffolk BOCES,NY,2,6,7,7,212.0,0,0,False,Retained
+420538,Arkansas State University-Mountain Home,AR,2,4,7,7,278.0,7,0,False,Retained
+420556,Columbia Gorge Community College,OR,2,4,7,7,116.0,7,0,False,Retained
+420574,Arizona State University-Polytechnic,AZ,1,2,4,4,526.0,4,0,False,Retained
+420723,Tillamook Bay Community College,OR,2,4,7,7,102.0,7,0,False,Retained
+420802,Arizona Board of Regents,AZ,1,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+423652,Oregon Coast Community College,OR,2,4,7,7,61.0,7,0,False,Retained
+428392,Klamath Community College,OR,2,4,7,7,230.0,7,0,False,Retained
+428426,San Bernardino Community College District,CA,2,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+430795,Carver Career Center,WV,2,4,7,7,167.0,0,0,False,Retained
+432144,South Orange County Community College District,CA,2,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+433068,Okaloosa Technical College,FL,2,6,7,7,218.0,0,0,False,Retained
+433174,Carolinas College of Health Sciences,NC,2,4,7,7,4.0,3,0,False,Retained
+433660,Florida Gulf Coast University,FL,1,2,7,7,2725.0,7,0,False,Retained
+434061,South Louisiana Community College,LA,2,4,7,7,1502.0,7,0,False,Retained
+434584,Ilisagvik College,AK,2,4,7,7,21.0,7,0,False,Retained
+434672,The Community College of Baltimore County,MD,2,4,7,7,2540.0,7,0,False,Retained
+435000,Louisiana State University Health Sciences Center-Shreveport,LA,1,2,0,0,,7,0,False,No observed pre-treatment FTFT
+436304,River Parishes Community College,LA,2,4,7,7,360.0,7,0,False,Retained
+436818,University of Connecticut-Tri-Campus,CT,1,2,7,7,786.0,7,0,False,Retained
+436827,University of Connecticut-Avery Point,CT,1,2,7,7,269.0,7,0,False,Retained
+436836,University of Connecticut-Stamford,CT,1,2,7,7,373.0,7,0,False,Retained
+437103,Baton Rouge Community College,LA,2,4,7,7,1510.0,7,0,False,Retained
+438665,Rancho Santiago Community College District Office,CA,2,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+438708,Eastern West Virginia Community and Technical College,WV,2,4,7,7,81.0,7,0,False,Retained
+439145,Pierce College-Puyallup,WA,2,4,7,7,331.0,7,0,False,Retained
+439154,Texas Tech University System Administration,TX,1,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+439190,Cascadia College,WA,1,3,7,7,293.0,7,0,False,Retained
+440402,Arkansas State University-Newport,AR,2,4,7,7,353.0,7,0,False,Retained
+440828,Oregon State University-Cascades Campus,OR,1,2,2,2,24.0,7,0,False,Retained
+440916,Southern University Law Center,LA,1,1,0,0,,0,0,False,No observed pre-treatment FTFT
+441070,Saginaw Chippewa Tribal College,MI,2,4,7,7,16.0,7,0,False,Retained
+441760,Lamar Institute of Technology,TX,2,4,7,7,733.0,7,0,False,Retained
+441900,Nevada State College,NV,1,2,7,7,305.0,7,0,False,Retained
+441937,California State University-Channel Islands,CA,1,2,7,7,965.0,7,1,False,Retained
+442781,Tohono O'Odham Community College,AZ,2,4,7,7,34.0,7,0,False,Retained
+443368,Illinois Eastern Community College-System Office,IL,2,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+443492,Pierpont Community and Technical College,WV,2,4,7,7,635.0,7,0,False,Retained
+443711,University of North Texas System,TX,1,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+444219,Folsom Lake College,CA,2,4,7,7,777.0,7,7,True,Zero in-state tuition throughout pre-treatment
+444954,Mountwest Community and Technical College,WV,2,4,7,7,546.0,7,0,False,Retained
+445188,University of California-Merced,CA,1,2,7,7,2039.0,7,0,False,Retained
+446774,Blue Ridge Community and Technical College,WV,2,4,7,7,331.0,7,0,False,Retained
+446978,Colorado State University-System Office,CO,1,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+447582,New River Community and Technical College,WV,2,4,7,7,575.0,7,0,False,Retained
+447689,Georgia Gwinnett College,GA,1,2,7,7,2186.0,7,0,False,Retained
+448248,Mountainland Applied Technology College,UT,2,6,7,7,168.0,0,0,False,Retained
+448336,Arkansas State University-System Office,AR,1,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+448594,West Hills College-Lemoore,CA,2,4,7,7,516.0,7,0,False,Retained
+448637,West Hills Community College District,CA,2,-2,0,0,,0,0,False,No observed pre-treatment FTFT
+448840,University of South Florida-St Petersburg,FL,1,2,7,7,636.0,7,0,False,Retained
+448886,Arizona State University-Downtown Phoenix,AZ,1,2,4,4,1288.0,4,0,False,Retained
+451671,University of South Florida-Sarasota-Manatee,FL,1,2,4,4,96.0,7,0,False,Retained
+455114,College of Western Idaho,ID,2,4,7,7,1021.0,7,0,False,Retained
+455512,Woodland Community College,CA,2,4,7,7,225.0,7,0,False,Retained
+456959,University of Minnesota-Rochester,MN,1,2,7,7,155.0,7,0,False,Retained
+457378,Emerald Coast Technical College,FL,2,6,7,7,40.0,0,0,False,Retained
+457387,Immokalee Technical College,FL,2,6,7,7,172.0,2,0,False,Retained
+459329,Marchman Technical Education Center,FL,2,6,7,7,126.0,0,0,False,Retained
+459949,Texas A&M University-San Antonio,TX,1,2,1,1,435.0,2,0,False,Retained
+460394,Moreno Valley College,CA,2,4,7,7,570.0,7,0,False,Retained
+460464,Norco College,CA,2,4,7,7,738.0,7,0,False,Retained
+460604,Stratford School of Aviation Maintenance Technicians,CT,2,6,6,6,25.0,0,0,False,Retained
+461306,D A Dorsey Technical College,FL,2,6,6,6,71.0,1,0,False,Retained
+461315,Keweenaw Bay Ojibwa Community College,MI,2,4,6,6,21.0,6,0,False,Retained
+475565,Stella and Charles Guttman Community College,NY,2,4,5,5,443.0,5,0,False,Began enrolling students in 2012 (Guttman)
+476975,Colorado State University-Global Campus,CO,1,2,0,0,,5,0,False,No observed pre-treatment FTFT
+479956,Pennsylvania State University-World Campus,PA,1,2,5,5,132.0,5,0,False,Penn State: harmonized separately
+480967,College of the Muscogee Nation,OK,2,4,4,4,56.0,4,0,False,Retained
+482149,Augusta University,GA,1,2,4,4,800.0,4,0,False,Retained
+482158,Middle Georgia State University,GA,1,2,4,4,1435.0,4,0,False,Retained
+482680,University of North Georgia,GA,1,2,4,4,3664.0,4,0,False,Retained
+482699,South Georgia State College,GA,1,3,4,4,910.0,4,0,False,Retained
+482936,Florida Polytechnic University,FL,1,2,3,3,459.0,3,0,False,Retained
+483036,Texas A & M University-Central Texas,TX,1,2,0,0,,4,0,False,No observed pre-treatment FTFT
+483045,Central Georgia Technical College,GA,2,4,4,4,848.0,4,0,False,Retained
+483124,Arizona State University-Skysong,AZ,1,2,4,4,1250.0,4,0,False,Retained
+483212,Louisiana Delta Community College,LA,2,4,4,4,653.0,4,0,False,Retained
+483522,Comanche Nation College,OK,2,4,3,3,11.0,3,0,False,Retained
+484473,University of Florida-Online,FL,1,2,3,3,402.0,3,0,False,Retained
+484905,University of North Texas at Dallas,TX,1,2,3,3,256.0,3,0,False,Retained
+484932,BridgeValley Community & Technical College,WV,2,4,3,3,348.0,3,0,False,Retained
+485111,Georgia Military College,GA,1,3,3,3,1649.0,3,0,False,Retained
+485351,Fred D. Learey Technical College,FL,2,6,3,3,421.0,1,0,False,Retained
+485458,Coastal Pines Technical College,GA,2,4,3,3,120.0,3,0,False,Retained
+485537,University of Texas Health Science Center at Tyler,TX,1,1,0,0,,0,0,False,No observed pre-treatment FTFT
+486840,Kennesaw State University,GA,1,2,2,2,5207.0,2,0,False,Retained
+487010,The University of Tennessee-Health Science Center,TN,1,2,0,0,,2,0,False,No observed pre-treatment FTFT
+487162,Southern Regional Technical College,GA,2,4,2,2,299.0,2,0,False,Retained
+487296,University of Arizona-South,AZ,1,2,0,0,,2,0,False,No observed pre-treatment FTFT
+487320,Texas State Technical College,TX,2,4,2,2,1656.0,2,0,False,Retained
+488730,Northeast Lakeview College,TX,2,4,1,1,199.0,1,0,False,Retained
+488800,Teachers College of San Joaquin,CA,1,1,0,0,,0,0,False,No observed pre-treatment FTFT
+488934,Tulsa Technology Center,OK,2,6,1,1,182.0,0,0,False,Retained
+489201,Clovis Community College,CA,2,4,1,1,726.0,1,0,False,Retained

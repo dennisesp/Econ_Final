@@ -1,0 +1,13 @@
+stabbr,analytical_units,institution_years,sample
+DE,3,30,With PSU (primary)
+MD,28,280,With PSU (primary)
+NJ,31,310,With PSU (primary)
+NY,75,750,With PSU (primary)
+PA,38,380,With PSU (primary)
+DE,3,30,Without PSU
+MD,28,280,Without PSU
+NJ,31,310,Without PSU
+NY,75,750,Without PSU
+PA,37,370,Without PSU
+Total,175,1750,With PSU (primary)
+Total,174,1740,Without PSU

@@ -1,0 +1,31 @@
+specification,stabbr,initial_policy_status,program_or_issue,provisional_without_holds,final_policy_decision,final_reporting_decision
+with_psu,AK,hold_review,Alaska Performance Scholarship,False,pending,pending
+with_psu,CO,not_flagged,,True,pending,pending
+with_psu,DE,hold_review,SEED and other state tuition programs,False,pending,pending
+with_psu,ID,hold_review,"Direct Enrollment (admissions, not tuition)",False,pending,pending
+with_psu,ME,not_flagged,,True,pending,pending
+with_psu,MS,hold_review,Promise-related legislative activity,False,pending,pending
+with_psu,MT,hold_review,Montana Promise Grant,False,pending,pending
+with_psu,ND,hold_review,Promise-related legislative activity,False,pending,pending
+with_psu,NE,not_flagged,,True,pending,pending
+with_psu,NH,not_flagged,,True,pending,pending
+with_psu,NM,not_flagged,,True,pending,pending
+with_psu,PA,hold_review,Promise-related legislative activity,False,pending,pending
+with_psu,SC,hold_review,Promise-related legislative activity,False,pending,pending
+with_psu,VA,not_flagged,,True,pending,pending
+with_psu,WY,hold_review,Existing aid and reported promise expansion,False,pending,pending
+without_psu,AK,hold_review,Alaska Performance Scholarship,False,pending,pending
+without_psu,CO,not_flagged,,True,pending,pending
+without_psu,DE,hold_review,SEED and other state tuition programs,False,pending,pending
+without_psu,ID,hold_review,"Direct Enrollment (admissions, not tuition)",False,pending,pending
+without_psu,ME,not_flagged,,True,pending,pending
+without_psu,MS,hold_review,Promise-related legislative activity,False,pending,pending
+without_psu,MT,hold_review,Montana Promise Grant,False,pending,pending
+without_psu,ND,hold_review,Promise-related legislative activity,False,pending,pending
+without_psu,NE,not_flagged,,True,pending,pending
+without_psu,NH,not_flagged,,True,pending,pending
+without_psu,NM,not_flagged,,True,pending,pending
+without_psu,PA,hold_review,Promise-related legislative activity,False,pending,pending
+without_psu,SC,hold_review,Promise-related legislative activity,False,pending,pending
+without_psu,VA,not_flagged,,True,pending,pending
+without_psu,WY,hold_review,Existing aid and reported promise expansion,False,pending,pending

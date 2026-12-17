@@ -1,0 +1,996 @@
+unitid,stabbr,year,variable,previous,current,change,change_pct,specification,instnm
+101161,AL,2018,ug_grand_total,4968.0,7419.0,2451.0,49.335748792270536,with_psu,James H Faulkner State Community College
+104151,AZ,2013,ug_grand_total,59382.0,38730.0,-20652.0,-34.77821562089522,with_psu,Arizona State University-Tempe
+105792,AZ,2011,ug_grand_total,6354.0,4738.0,-1616.0,-25.432798237330818,with_psu,South Mountain Community College
+106980,AR,2018,ug_grand_total,2768.0,2017.0,-751.0,-27.131502890173408,with_psu,National Park College
+107992,AR,2016,ug_grand_total,1650.0,780.0,-870.0,-52.72727272727272,with_psu,Southern Arkansas University Tech
+109907,CA,2012,ug_grand_total,2130.0,3153.0,1023.0,48.02816901408451,with_psu,Barstow Community College
+109907,CA,2014,ug_grand_total,3211.0,1859.0,-1352.0,-42.10526315789473,with_psu,Barstow Community College
+109907,CA,2015,ug_grand_total,1859.0,3108.0,1249.0,67.1866594943518,with_psu,Barstow Community College
+111461,CA,2011,ug_grand_total,23332.0,17216.0,-6116.0,-26.212926452940167,with_psu,College of the Canyons
+111887,CA,2018,ug_grand_total,17218.0,21745.0,4527.0,26.292252294110813,with_psu,Cerritos College
+117052,CA,2015,ug_grand_total,14633.0,9836.0,-4797.0,-32.78206792865441,with_psu,Reedley College
+121707,CA,2012,ug_grand_total,6874.0,4827.0,-2047.0,-29.7788769275531,with_psu,College of the Redwoods
+124113,CA,2011,ug_grand_total,7920.0,5346.0,-2574.0,-32.5,with_psu,Taft College
+124113,CA,2016,ug_grand_total,4449.0,6025.0,1576.0,35.42369071701506,with_psu,Taft College
+125462,CA,2016,ug_grand_total,2643.0,3584.0,941.0,35.60348089292471,with_psu,West Hills College-Coalinga
+125462,CA,2018,ug_grand_total,3550.0,4623.0,1073.0,30.225352112676056,with_psu,West Hills College-Coalinga
+126915,CO,2011,ug_grand_total,1089.0,583.0,-506.0,-46.464646464646464,with_psu,Delta Montrose Technical College
+132374,FL,2014,ug_grand_total,902.0,2599.0,1697.0,188.13747228381374,with_psu,Atlantic Technical College
+132374,FL,2017,ug_grand_total,2737.0,3907.0,1170.0,42.74753379612714,with_psu,Atlantic Technical College
+135407,FL,2011,ug_grand_total,1205.0,1714.0,509.0,42.24066390041494,with_psu,Manatee Technical College
+135735,FL,2015,ug_grand_total,1826.0,2632.0,806.0,44.14019715224535,with_psu,Orange Technical College-Mid Florida Campus
+136303,FL,2015,ug_grand_total,909.0,1495.0,586.0,64.46644664466447,with_psu,Orange Technical College-Orlando Campus
+136826,FL,2012,ug_grand_total,1450.0,661.0,-789.0,-54.41379310344827,with_psu,Robert Morgan Educational Center and Technical College
+137087,FL,2011,ug_grand_total,2219.0,1404.0,-815.0,-36.72825597115818,with_psu,Pinellas Technical College-St. Petersburg
+137087,FL,2015,ug_grand_total,1488.0,682.0,-806.0,-54.166666666666664,with_psu,Pinellas Technical College-St. Petersburg
+138372,FL,2011,ug_grand_total,755.0,1353.0,598.0,79.20529801324503,with_psu,Orange Technical College-Westside Campus
+138372,FL,2012,ug_grand_total,1353.0,740.0,-613.0,-45.30672579453067,with_psu,Orange Technical College-Westside Campus
+138372,FL,2017,ug_grand_total,874.0,1897.0,1023.0,117.04805491990847,with_psu,Orange Technical College-Westside Campus
+138558,GA,2018,ug_grand_total,3394.0,4291.0,897.0,26.428992339422507,with_psu,Abraham Baldwin Agricultural College
+138716,GA,2017,ug_grand_total,2594.0,6262.0,3668.0,141.40323824209716,with_psu,Albany State University
+139010,GA,2017,ug_grand_total,2468.0,1746.0,-722.0,-29.25445705024311,with_psu,Bainbridge State College
+139931,GA,2018,ug_grand_total,17759.0,23130.0,5371.0,30.243820034911877,with_psu,Georgia Southern University
+144005,IL,2016,ug_grand_total,3462.0,2352.0,-1110.0,-32.06239168110919,with_psu,Chicago State University
+146205,IL,2015,ug_grand_total,6718.0,3575.0,-3143.0,-46.784757368264366,with_psu,John A Logan College
+148256,IL,2013,ug_grand_total,3815.0,2714.0,-1101.0,-28.859764089121885,with_psu,Rend Lake College
+150987,IN,2012,ug_grand_total,21046.0,100272.0,79226.0,376.44207925496534,with_psu,Ivy Tech Community College
+151333,IN,2017,ug_grand_total,3977.0,2876.0,-1101.0,-27.684184058335426,with_psu,Indiana University-Kokomo
+151342,IN,2017,ug_grand_total,6653.0,4876.0,-1777.0,-26.709754997745378,with_psu,Indiana University-South Bend
+151360,IN,2017,ug_grand_total,5244.0,3700.0,-1544.0,-29.443173150266972,with_psu,Indiana University-Northwest
+156107,KS,2012,ug_grand_total,2136.0,2677.0,541.0,25.327715355805243,with_psu,Wichita Area Technical College
+157058,KY,2014,ug_grand_total,2370.0,1754.0,-616.0,-25.991561181434598,with_psu,Kentucky State University
+157386,KY,2011,ug_grand_total,7123.0,9417.0,2294.0,32.205531377228695,with_psu,Morehead State University
+157553,KY,2019,ug_grand_total,4375.0,2718.0,-1657.0,-37.87428571428572,with_psu,Big Sandy Community and Technical College
+157739,KY,2014,ug_grand_total,5221.0,3660.0,-1561.0,-29.898486879908067,with_psu,Southeast Kentucky Community and Technical College
+158088,LA,2011,ug_grand_total,3193.0,2190.0,-1003.0,-31.412464766677108,with_psu,Central Louisiana Technical Community College
+158088,LA,2013,ug_grand_total,1691.0,2242.0,551.0,32.58426966292135,with_psu,Central Louisiana Technical Community College
+158352,LA,2013,ug_grand_total,3762.0,2324.0,-1438.0,-38.22434875066454,with_psu,Capital Area Technical College
+160010,LA,2016,ug_grand_total,2924.0,1972.0,-952.0,-32.55813953488372,with_psu,Northwest Louisiana Technical College
+160010,LA,2017,ug_grand_total,1972.0,1130.0,-842.0,-42.697768762677484,with_psu,Northwest Louisiana Technical College
+160630,LA,2015,ug_grand_total,1658.0,2213.0,555.0,33.47406513872135,with_psu,Southern University at New Orleans
+160667,LA,2017,ug_grand_total,3839.0,4995.0,1156.0,30.112008335504036,with_psu,Northshore Technical Community College
+160913,LA,2015,ug_grand_total,2039.0,2669.0,630.0,30.897498773908776,with_psu,South Central Louisiana Technical College
+161138,ME,2012,ug_grand_total,1952.0,2472.0,520.0,26.639344262295083,with_psu,Eastern Maine Community College
+163204,MD,2014,ug_grand_total,26740.0,35154.0,8414.0,31.465968586387433,with_psu,University of Maryland-University College
+167525,MA,2018,ug_grand_total,5342.0,3867.0,-1475.0,-27.61138150505429,with_psu,Quincy College
+174570,MN,2017,ug_grand_total,1319.0,1969.0,650.0,49.27975739196361,with_psu,Pine Technical & Community College
+177995,MO,2012,ug_grand_total,6209.0,20141.0,13932.0,224.38395876952814,with_psu,Metropolitan Community College-Kansas City
+179308,MO,2011,ug_grand_total,8716.0,29200.0,20484.0,235.01606241395137,with_psu,Saint Louis Community College
+180179,MT,2011,ug_grand_total,3258.0,4658.0,1400.0,42.97114794352363,with_psu,Montana State University-Billings
+187596,NM,2012,ug_grand_total,1173.0,1777.0,604.0,51.4919011082694,with_psu,Navajo Technical University
+187903,NM,2014,ug_grand_total,2320.0,3332.0,1012.0,43.62068965517241,with_psu,New Mexico Junior College
+188137,NM,2013,ug_grand_total,4956.0,6265.0,1309.0,26.412429378531073,with_psu,Santa Fe Community College
+191986,NY,2011,ug_grand_total,4285.0,5457.0,1172.0,27.351225204200702,with_psu,Jamestown Community College
+195322,NY,2017,ug_grand_total,4745.0,6588.0,1843.0,38.840885142255004,with_psu,Schenectady County Community College
+196565,NY,2015,ug_grand_total,5559.0,3083.0,-2476.0,-44.54038496132398,with_psu,Tompkins Cortland Community College
+198206,NC,2018,ug_grand_total,1536.0,966.0,-570.0,-37.109375,with_psu,Carteret Community College
+198206,NC,2019,ug_grand_total,966.0,1530.0,564.0,58.38509316770186,with_psu,Carteret Community College
+198914,NC,2019,ug_grand_total,1082.0,399.0,-683.0,-63.12384473197782,with_psu,Mayland Community College
+201946,OH,2019,ug_grand_total,3017.0,6349.0,3332.0,110.44083526682134,with_psu,University of Cincinnati-Clermont College
+203331,OH,2016,ug_grand_total,3024.0,4527.0,1503.0,49.702380952380956,with_psu,Eastern Gateway Community College
+203331,OH,2017,ug_grand_total,4527.0,8526.0,3999.0,88.33664678595096,with_psu,Eastern Gateway Community College
+203331,OH,2018,ug_grand_total,8526.0,13940.0,5414.0,63.49988271170537,with_psu,Eastern Gateway Community College
+203331,OH,2019,ug_grand_total,13940.0,25648.0,11708.0,83.98852223816355,with_psu,Eastern Gateway Community College
+204440,OH,2011,ug_grand_total,5077.0,3595.0,-1482.0,-29.190466811108923,with_psu,Northwest State Community College
+204440,OH,2013,ug_grand_total,3308.0,4603.0,1295.0,39.14752116082225,with_psu,Northwest State Community College
+204440,OH,2018,ug_grand_total,3620.0,2377.0,-1243.0,-34.33701657458563,with_psu,Northwest State Community College
+204802,OH,2019,ug_grand_total,512.0,1025.0,513.0,100.1953125,with_psu,Ohio University-Eastern Campus
+204820,OH,2019,ug_grand_total,1586.0,2178.0,592.0,37.3266078184111,with_psu,Ohio University-Chillicothe Campus
+204839,OH,2015,ug_grand_total,2018.0,1426.0,-592.0,-29.33597621407334,with_psu,Ohio University-Southern Campus
+204839,OH,2019,ug_grand_total,1235.0,2232.0,997.0,80.72874493927125,with_psu,Ohio University-Southern Campus
+204848,OH,2019,ug_grand_total,1568.0,2532.0,964.0,61.47959183673469,with_psu,Ohio University-Lancaster Campus
+204866,OH,2015,ug_grand_total,2116.0,1478.0,-638.0,-30.151228733459355,with_psu,Ohio University-Zanesville Campus
+204866,OH,2019,ug_grand_total,1103.0,1827.0,724.0,65.63916591115141,with_psu,Ohio University-Zanesville Campus
+206613,OH,2019,ug_grand_total,1063.0,1648.0,585.0,55.03292568203199,with_psu,Wright State University-Lake Campus
+207069,OK,2017,ug_grand_total,2946.0,2023.0,-923.0,-31.330617786829603,with_psu,Redlands Community College
+208035,OK,2013,ug_grand_total,5263.0,1690.0,-3573.0,-67.88903667110013,with_psu,Western Oklahoma State College
+208275,OR,2013,ug_grand_total,2911.0,1880.0,-1031.0,-35.41738234283751,with_psu,Blue Mountain Community College
+210270,OR,2018,ug_grand_total,1909.0,2703.0,794.0,41.59245678365636,with_psu,Umpqua Community College
+214111,PA,2012,ug_grand_total,10735.0,13645.0,2910.0,27.10759198882161,with_psu,Montgomery County Community College
+217989,SC,2011,ug_grand_total,1033.0,1607.0,574.0,55.56631171345595,with_psu,Denmark Technical College
+217989,SC,2015,ug_grand_total,1678.0,1043.0,-635.0,-37.842669845053635,with_psu,Denmark Technical College
+220640,TN,2017,ug_grand_total,553.0,1075.0,522.0,94.39421338155516,with_psu,Tennessee College of Applied Technology-Livingston
+221430,TN,2019,ug_grand_total,461.0,964.0,503.0,109.11062906724511,with_psu,Tennessee College of Applied Technology-Crump
+221625,TN,2014,ug_grand_total,760.0,1300.0,540.0,71.05263157894737,with_psu,Tennessee College of Applied Technology-Knoxville
+222831,TX,2015,ug_grand_total,5359.0,7177.0,1818.0,33.92423959693973,with_psu,Angelo State University
+225308,TX,2011,ug_grand_total,7743.0,5321.0,-2422.0,-31.27986568513496,with_psu,Trinity Valley Community College
+225308,TX,2019,ug_grand_total,4245.0,6233.0,1988.0,46.831566548881035,with_psu,Trinity Valley Community College
+227368,TX,2015,ug_grand_total,17858.0,24547.0,6689.0,37.45660208310001,with_psu,The University of Texas Rio Grande Valley
+227377,TX,2015,ug_grand_total,10938.0,4029.0,-6909.0,-63.16511245200219,with_psu,Texas Southmost College
+227377,TX,2016,ug_grand_total,4029.0,5062.0,1033.0,25.639116406056097,with_psu,Texas Southmost College
+228705,TX,2015,ug_grand_total,9744.0,6605.0,-3139.0,-32.21469622331691,with_psu,Texas A & M University-Kingsville
+229018,TX,2013,ug_grand_total,3335.0,4246.0,911.0,27.316341829085456,with_psu,The University of Texas of the Permian Basin
+230162,UT,2013,ug_grand_total,4176.0,2769.0,-1407.0,-33.69252873563218,with_psu,Davis Applied Technology College
+230728,UT,2011,ug_grand_total,14646.0,23279.0,8633.0,58.94442168510173,with_psu,Utah State University
+230913,VT,2018,ug_grand_total,1379.0,2291.0,912.0,66.13488034807831,with_psu,Johnson State College
+233338,VA,2015,ug_grand_total,1525.0,2255.0,730.0,47.868852459016395,with_psu,Richard Bland College of William and Mary
+234951,WA,2011,ug_grand_total,6468.0,4738.0,-1730.0,-26.747062461348175,with_psu,Clover Park Technical College
+235671,WA,2018,ug_grand_total,3448.0,4445.0,997.0,28.915313225058004,with_psu,Bates Technical College
+236692,WA,2014,ug_grand_total,6731.0,9974.0,3243.0,48.180062397860645,with_psu,Spokane Community College
+236708,WA,2014,ug_grand_total,8855.0,5970.0,-2885.0,-32.58046301524563,with_psu,Spokane Falls Community College
+238759,WI,2019,ug_grand_total,7037.0,10050.0,3013.0,42.81654113969021,with_psu,Gateway Technical College
+239910,WI,2013,ug_grand_total,3386.0,2424.0,-962.0,-28.4111045481394,with_psu,Southwest Wisconsin Technical College
+239910,WI,2019,ug_grand_total,2009.0,2640.0,631.0,31.408661025385765,with_psu,Southwest Wisconsin Technical College
+247940,KY,2012,ug_grand_total,7091.0,4762.0,-2329.0,-32.84445071217036,with_psu,Owensboro Community and Technical College
+248606,OK,2012,ug_grand_total,1030.0,526.0,-504.0,-48.932038834951456,with_psu,Moore Norman Technology Center
+248606,OK,2013,ug_grand_total,526.0,1165.0,639.0,121.4828897338403,with_psu,Moore Norman Technology Center
+383084,CA,2011,ug_grand_total,3168.0,5930.0,2762.0,87.18434343434343,with_psu,Hacienda La Puente Adult Education
+383084,CA,2018,ug_grand_total,4020.0,903.0,-3117.0,-77.53731343283582,with_psu,Hacienda La Puente Adult Education
+413802,CA,2013,ug_grand_total,324.0,983.0,659.0,203.39506172839506,with_psu,East San Gabriel Valley Regional Occupational Program
+414911,PA,2011,ug_grand_total,1942.0,3031.0,1089.0,56.07621009268795,with_psu,Pennsylvania Highlands Community College
+418296,OK,2018,ug_grand_total,732.0,1237.0,505.0,68.98907103825137,with_psu,Indian Capital Technology Center-Muskogee
+420431,GA,2011,ug_grand_total,1028.0,1868.0,840.0,81.71206225680933,with_psu,Oconee Fall Line Technical College
+434061,LA,2014,ug_grand_total,4593.0,6332.0,1739.0,37.86196385804485,with_psu,South Louisiana Community College
+436304,LA,2012,ug_grand_total,2673.0,3566.0,893.0,33.40815563037785,with_psu,River Parishes Community College
+436304,LA,2014,ug_grand_total,3146.0,1981.0,-1165.0,-37.031150667514304,with_psu,River Parishes Community College
+436304,LA,2018,ug_grand_total,2342.0,3470.0,1128.0,48.16396242527754,with_psu,River Parishes Community College
+436818,CT,2017,ug_grand_total,2096.0,872.0,-1224.0,-58.396946564885496,with_psu,University of Connecticut-Tri-Campus
+439190,WA,2015,ug_grand_total,2759.0,3497.0,738.0,26.748822036969916,with_psu,Cascadia College
+447689,GA,2011,ug_grand_total,5380.0,7742.0,2362.0,43.90334572490706,with_psu,Georgia Gwinnett College
+448248,UT,2011,ug_grand_total,1004.0,1846.0,842.0,83.86454183266933,with_psu,Mountainland Applied Technology College
+455114,ID,2011,ug_grand_total,6277.0,8077.0,1800.0,28.67611916520631,with_psu,College of Western Idaho
+483124,AZ,2014,ug_grand_total,8227.0,11342.0,3115.0,37.863133584538716,with_psu,Arizona State University-Skysong
+483124,AZ,2015,ug_grand_total,11342.0,16220.0,4878.0,43.00828777993299,with_psu,Arizona State University-Skysong
+483124,AZ,2016,ug_grand_total,16220.0,20594.0,4374.0,26.966707768187426,with_psu,Arizona State University-Skysong
+483212,LA,2015,ug_grand_total,3081.0,2080.0,-1001.0,-32.48945147679325,with_psu,Louisiana Delta Community College
+483212,LA,2016,ug_grand_total,2080.0,3242.0,1162.0,55.86538461538461,with_psu,Louisiana Delta Community College
+484473,FL,2015,ug_grand_total,891.0,1641.0,750.0,84.17508417508418,with_psu,University of Florida-Online
+484473,FL,2016,ug_grand_total,1641.0,2240.0,599.0,36.50213284582571,with_psu,University of Florida-Online
+484473,FL,2017,ug_grand_total,2240.0,2865.0,625.0,27.901785714285715,with_psu,University of Florida-Online
+484473,FL,2018,ug_grand_total,2865.0,3585.0,720.0,25.13089005235602,with_psu,University of Florida-Online
+485458,GA,2019,ug_grand_total,3467.0,4498.0,1031.0,29.73752523795789,with_psu,Coastal Pines Technical College
+488730,TX,2018,ug_grand_total,3860.0,5510.0,1650.0,42.74611398963731,with_psu,Northeast Lakeview College
+100706,AL,2015,ftfirst_full_time_total,714.0,1027.0,313.0,43.8375350140056,with_psu,University of Alabama in Huntsville
+100724,AL,2012,ftfirst_full_time_total,1102.0,1436.0,334.0,30.30852994555354,with_psu,Alabama State University
+100724,AL,2014,ftfirst_full_time_total,1520.0,1068.0,-452.0,-29.736842105263158,with_psu,Alabama State University
+100760,AL,2012,ftfirst_full_time_total,587.0,886.0,299.0,50.936967632027255,with_psu,Central Alabama Community College
+100760,AL,2013,ftfirst_full_time_total,886.0,470.0,-416.0,-46.95259593679458,with_psu,Central Alabama Community College
+101143,AL,2012,ftfirst_full_time_total,488.0,292.0,-196.0,-40.16393442622951,with_psu,Enterprise State Community College
+101161,AL,2018,ftfirst_full_time_total,927.0,1441.0,514.0,55.44768069039914,with_psu,James H Faulkner State Community College
+101240,AL,2012,ftfirst_full_time_total,1380.0,993.0,-387.0,-28.043478260869563,with_psu,Gadsden State Community College
+101301,AL,2015,ftfirst_full_time_total,383.0,262.0,-121.0,-31.59268929503917,with_psu,George C Wallace State Community College-Selma
+101480,AL,2016,ftfirst_full_time_total,1021.0,1294.0,273.0,26.7384916748286,with_psu,Jacksonville State University
+101480,AL,2019,ftfirst_full_time_total,1060.0,1469.0,409.0,38.58490566037736,with_psu,Jacksonville State University
+101569,AL,2012,ftfirst_full_time_total,894.0,617.0,-277.0,-30.98434004474273,with_psu,Lawson State Community College-Birmingham Campus
+101949,AL,2017,ftfirst_full_time_total,381.0,267.0,-114.0,-29.92125984251969,with_psu,Alabama Southern Community College
+102030,AL,2011,ftfirst_full_time_total,555.0,727.0,172.0,30.99099099099099,with_psu,Bishop State Community College
+102067,AL,2011,ftfirst_full_time_total,918.0,662.0,-256.0,-27.886710239651418,with_psu,Shelton State Community College
+102067,AL,2012,ftfirst_full_time_total,662.0,855.0,193.0,29.154078549848943,with_psu,Shelton State Community College
+102067,AL,2017,ftfirst_full_time_total,613.0,795.0,182.0,29.690048939641112,with_psu,Shelton State Community College
+102076,AL,2019,ftfirst_full_time_total,449.0,577.0,128.0,28.507795100222715,with_psu,Snead State Community College
+102429,AL,2017,ftfirst_full_time_total,507.0,646.0,139.0,27.416173570019726,with_psu,Bevill State Community College
+104160,AZ,2016,ftfirst_full_time_total,836.0,625.0,-211.0,-25.239234449760765,with_psu,Arizona Western College
+104577,AZ,2018,ftfirst_full_time_total,350.0,496.0,146.0,41.714285714285715,with_psu,Eastern Arizona College
+105330,AZ,2012,ftfirst_full_time_total,3194.0,4092.0,898.0,28.115216030056356,with_psu,Northern Arizona University
+105525,AZ,2018,ftfirst_full_time_total,2129.0,1468.0,-661.0,-31.04744011272898,with_psu,Pima Community College
+105668,AZ,2012,ftfirst_full_time_total,430.0,265.0,-165.0,-38.372093023255815,with_psu,Rio Salado College
+105747,AZ,2017,ftfirst_full_time_total,673.0,484.0,-189.0,-28.083209509658246,with_psu,Scottsdale Community College
+106148,AZ,2011,ftfirst_full_time_total,498.0,346.0,-152.0,-30.522088353413658,with_psu,Yavapai College
+106148,AZ,2013,ftfirst_full_time_total,302.0,440.0,138.0,45.6953642384106,with_psu,Yavapai College
+106148,AZ,2014,ftfirst_full_time_total,440.0,556.0,116.0,26.36363636363636,with_psu,Yavapai College
+106412,AR,2015,ftfirst_full_time_total,484.0,671.0,187.0,38.63636363636363,with_psu,University of Arkansas at Pine Bluff
+106412,AR,2017,ftfirst_full_time_total,763.0,507.0,-256.0,-33.551769331585845,with_psu,University of Arkansas at Pine Bluff
+106449,AR,2017,ftfirst_full_time_total,565.0,730.0,165.0,29.20353982300885,with_psu,Arkansas State University-Beebe
+106485,AR,2017,ftfirst_full_time_total,489.0,624.0,135.0,27.607361963190186,with_psu,University of Arkansas at Monticello
+106980,AR,2018,ftfirst_full_time_total,430.0,238.0,-192.0,-44.651162790697676,with_psu,National Park College
+106980,AR,2019,ftfirst_full_time_total,238.0,358.0,120.0,50.42016806722689,with_psu,National Park College
+107071,AR,2018,ftfirst_full_time_total,615.0,842.0,227.0,36.91056910569105,with_psu,Henderson State University
+107664,AR,2016,ftfirst_full_time_total,775.0,461.0,-314.0,-40.516129032258064,with_psu,Pulaski Technical College
+107664,AR,2018,ftfirst_full_time_total,501.0,641.0,140.0,27.944111776447105,with_psu,Pulaski Technical College
+107664,AR,2019,ftfirst_full_time_total,641.0,830.0,189.0,29.485179407176286,with_psu,Pulaski Technical College
+107725,AR,2012,ftfirst_full_time_total,210.0,312.0,102.0,48.57142857142857,with_psu,University of Arkansas Community College-Hope
+108807,CA,2018,ftfirst_full_time_total,764.0,1077.0,313.0,40.968586387434556,with_psu,Allan Hancock College
+109819,CA,2011,ftfirst_full_time_total,1583.0,1145.0,-438.0,-27.668982943777635,with_psu,Bakersfield College
+109907,CA,2014,ftfirst_full_time_total,265.0,109.0,-156.0,-58.867924528301884,with_psu,Barstow Community College
+109907,CA,2015,ftfirst_full_time_total,109.0,244.0,135.0,123.8532110091743,with_psu,Barstow Community College
+110246,CA,2013,ftfirst_full_time_total,953.0,1299.0,346.0,36.306400839454355,with_psu,Butte College
+110422,CA,2013,ftfirst_full_time_total,3620.0,4765.0,1145.0,31.629834254143645,with_psu,California Polytechnic State University-San Luis Obispo
+110529,CA,2011,ftfirst_full_time_total,1924.0,3152.0,1228.0,63.82536382536382,with_psu,California State Polytechnic University-Pomona
+110529,CA,2015,ftfirst_full_time_total,3555.0,2656.0,-899.0,-25.288326300984533,with_psu,California State Polytechnic University-Pomona
+110529,CA,2016,ftfirst_full_time_total,2656.0,4079.0,1423.0,53.576807228915655,with_psu,California State Polytechnic University-Pomona
+110538,CA,2011,ftfirst_full_time_total,1880.0,2396.0,516.0,27.4468085106383,with_psu,California State University-Chico
+110538,CA,2014,ftfirst_full_time_total,2316.0,2907.0,591.0,25.51813471502591,with_psu,California State University-Chico
+110547,CA,2013,ftfirst_full_time_total,1133.0,1460.0,327.0,28.86142983230362,with_psu,California State University-Dominguez Hills
+110547,CA,2017,ftfirst_full_time_total,1257.0,1635.0,378.0,30.071599045346066,with_psu,California State University-Dominguez Hills
+110574,CA,2012,ftfirst_full_time_total,1213.0,1549.0,336.0,27.699917559769165,with_psu,California State University-East Bay
+110608,CA,2013,ftfirst_full_time_total,4088.0,5760.0,1672.0,40.90019569471624,with_psu,California State University-Northridge
+110662,CA,2011,ftfirst_full_time_total,4626.0,5796.0,1170.0,25.291828793774318,with_psu,University of California-Los Angeles
+110671,CA,2016,ftfirst_full_time_total,4033.0,5345.0,1312.0,32.53161418299033,with_psu,University of California-Riverside
+110680,CA,2012,ftfirst_full_time_total,3444.0,4570.0,1126.0,32.69454123112659,with_psu,University of California-San Diego
+111461,CA,2012,ftfirst_full_time_total,950.0,1395.0,445.0,46.8421052631579,with_psu,College of the Canyons
+111939,CA,2011,ftfirst_full_time_total,1200.0,797.0,-403.0,-33.58333333333333,with_psu,Chaffey College
+111939,CA,2013,ftfirst_full_time_total,949.0,1247.0,298.0,31.401475237091674,with_psu,Chaffey College
+112172,CA,2013,ftfirst_full_time_total,774.0,1217.0,443.0,57.235142118863045,with_psu,Citrus College
+112826,CA,2018,ftfirst_full_time_total,243.0,379.0,136.0,55.96707818930041,with_psu,Contra Costa College
+113111,CA,2014,ftfirst_full_time_total,366.0,574.0,208.0,56.830601092896174,with_psu,Crafton Hills College
+113218,CA,2011,ftfirst_full_time_total,669.0,409.0,-260.0,-38.86397608370702,with_psu,Cuyamaca College
+113218,CA,2013,ftfirst_full_time_total,403.0,600.0,197.0,48.883374689826304,with_psu,Cuyamaca College
+113236,CA,2011,ftfirst_full_time_total,1125.0,746.0,-379.0,-33.68888888888889,with_psu,Cypress College
+113236,CA,2013,ftfirst_full_time_total,706.0,1084.0,378.0,53.54107648725213,with_psu,Cypress College
+113573,CA,2017,ftfirst_full_time_total,1121.0,1410.0,289.0,25.780553077609277,with_psu,College of the Desert
+113856,CA,2012,ftfirst_full_time_total,1433.0,1032.0,-401.0,-27.983251919050943,with_psu,East Los Angeles College
+113856,CA,2013,ftfirst_full_time_total,1032.0,1331.0,299.0,28.972868217054266,with_psu,East Los Angeles College
+113856,CA,2014,ftfirst_full_time_total,1331.0,1667.0,336.0,25.244177310293015,with_psu,East Los Angeles College
+114789,CA,2011,ftfirst_full_time_total,2105.0,1537.0,-568.0,-26.9833729216152,with_psu,Fresno City College
+114859,CA,2011,ftfirst_full_time_total,1771.0,844.0,-927.0,-52.343308865048,with_psu,Fullerton College
+114859,CA,2013,ftfirst_full_time_total,760.0,2157.0,1397.0,183.81578947368422,with_psu,Fullerton College
+114859,CA,2019,ftfirst_full_time_total,1717.0,2318.0,601.0,35.00291205591147,with_psu,Fullerton College
+115001,CA,2012,ftfirst_full_time_total,970.0,1276.0,306.0,31.546391752577318,with_psu,Glendale Community College
+115296,CA,2013,ftfirst_full_time_total,1240.0,1600.0,360.0,29.03225806451613,with_psu,Grossmont College
+117052,CA,2015,ftfirst_full_time_total,1843.0,1045.0,-798.0,-43.29896907216495,with_psu,Reedley College
+117247,CA,2015,ftfirst_full_time_total,302.0,416.0,114.0,37.74834437086093,with_psu,Laney College
+117645,CA,2019,ftfirst_full_time_total,2339.0,3001.0,662.0,28.30269345874305,with_psu,Long Beach City College
+117690,CA,2012,ftfirst_full_time_total,589.0,419.0,-170.0,-28.862478777589136,with_psu,Los Angeles Harbor College
+117690,CA,2017,ftfirst_full_time_total,515.0,793.0,278.0,53.980582524271846,with_psu,Los Angeles Harbor College
+117706,CA,2011,ftfirst_full_time_total,1191.0,878.0,-313.0,-26.280436607892526,with_psu,Los Angeles Pierce College
+117706,CA,2014,ftfirst_full_time_total,865.0,1335.0,470.0,54.33526011560693,with_psu,Los Angeles Pierce College
+117715,CA,2011,ftfirst_full_time_total,261.0,155.0,-106.0,-40.61302681992337,with_psu,Los Angeles Southwest College
+117724,CA,2018,ftfirst_full_time_total,451.0,671.0,220.0,48.78048780487805,with_psu,Los Angeles Trade Technical College
+117724,CA,2019,ftfirst_full_time_total,671.0,462.0,-209.0,-31.147540983606557,with_psu,Los Angeles Trade Technical College
+117788,CA,2017,ftfirst_full_time_total,540.0,388.0,-152.0,-28.14814814814815,with_psu,Los Angeles City College
+117788,CA,2018,ftfirst_full_time_total,388.0,796.0,408.0,105.15463917525774,with_psu,Los Angeles City College
+117788,CA,2019,ftfirst_full_time_total,796.0,557.0,-239.0,-30.025125628140703,with_psu,Los Angeles City College
+117867,CA,2011,ftfirst_full_time_total,679.0,464.0,-215.0,-31.66421207658321,with_psu,Los Angeles Mission College
+117867,CA,2014,ftfirst_full_time_total,302.0,512.0,210.0,69.5364238410596,with_psu,Los Angeles Mission College
+117894,CA,2014,ftfirst_full_time_total,535.0,707.0,172.0,32.149532710280376,with_psu,Los Medanos College
+117894,CA,2018,ftfirst_full_time_total,670.0,849.0,179.0,26.71641791044776,with_psu,Los Medanos College
+118930,CA,2015,ftfirst_full_time_total,302.0,407.0,105.0,34.7682119205298,with_psu,Mission College
+118930,CA,2018,ftfirst_full_time_total,278.0,408.0,130.0,46.76258992805755,with_psu,Mission College
+119067,CA,2014,ftfirst_full_time_total,415.0,580.0,165.0,39.75903614457831,with_psu,Monterey Peninsula College
+119216,CA,2013,ftfirst_full_time_total,732.0,943.0,211.0,28.825136612021858,with_psu,Mt San Jacinto Community College District
+119216,CA,2016,ftfirst_full_time_total,1291.0,1619.0,328.0,25.406661502711074,with_psu,Mt San Jacinto Community College District
+119331,CA,2011,ftfirst_full_time_total,378.0,518.0,140.0,37.03703703703704,with_psu,Napa Valley College
+119331,CA,2019,ftfirst_full_time_total,479.0,646.0,167.0,34.864300626304804,with_psu,Napa Valley College
+120342,CA,2012,ftfirst_full_time_total,2001.0,1360.0,-641.0,-32.03398300849575,with_psu,Orange Coast College
+120342,CA,2013,ftfirst_full_time_total,1360.0,1930.0,570.0,41.911764705882355,with_psu,Orange Coast College
+120421,CA,2017,ftfirst_full_time_total,539.0,726.0,187.0,34.69387755102041,with_psu,Oxnard College
+121044,CA,2013,ftfirst_full_time_total,1507.0,3343.0,1836.0,121.83145321831452,with_psu,Pasadena City College
+121707,CA,2012,ftfirst_full_time_total,460.0,304.0,-156.0,-33.91304347826087,with_psu,College of the Redwoods
+121707,CA,2015,ftfirst_full_time_total,334.0,189.0,-145.0,-43.41317365269461,with_psu,College of the Redwoods
+121707,CA,2016,ftfirst_full_time_total,189.0,396.0,207.0,109.52380952380953,with_psu,College of the Redwoods
+121707,CA,2018,ftfirst_full_time_total,358.0,473.0,115.0,32.122905027932966,with_psu,College of the Redwoods
+121886,CA,2011,ftfirst_full_time_total,1484.0,1101.0,-383.0,-25.80862533692722,with_psu,Rio Hondo College
+121886,CA,2016,ftfirst_full_time_total,769.0,1008.0,239.0,31.079323797139143,with_psu,Rio Hondo College
+121901,CA,2011,ftfirst_full_time_total,1018.0,724.0,-294.0,-28.880157170923383,with_psu,Riverside City College
+121901,CA,2012,ftfirst_full_time_total,724.0,1012.0,288.0,39.77900552486188,with_psu,Riverside City College
+121901,CA,2013,ftfirst_full_time_total,1012.0,1415.0,403.0,39.822134387351774,with_psu,Riverside City College
+122384,CA,2016,ftfirst_full_time_total,638.0,804.0,166.0,26.01880877742947,with_psu,San Diego Miramar College
+122658,CA,2014,ftfirst_full_time_total,1683.0,2109.0,426.0,25.311942959001783,with_psu,San Joaquin Delta College
+122658,CA,2019,ftfirst_full_time_total,1698.0,2444.0,746.0,43.93404004711425,with_psu,San Joaquin Delta College
+122755,CA,2011,ftfirst_full_time_total,2697.0,3857.0,1160.0,43.01075268817204,with_psu,San Jose State University
+122755,CA,2017,ftfirst_full_time_total,3065.0,4320.0,1255.0,40.94616639477977,with_psu,San Jose State University
+122889,CA,2011,ftfirst_full_time_total,1719.0,2267.0,548.0,31.878999418266435,with_psu,Santa Barbara City College
+122889,CA,2014,ftfirst_full_time_total,2366.0,3057.0,691.0,29.205409974640745,with_psu,Santa Barbara City College
+122889,CA,2015,ftfirst_full_time_total,3057.0,2117.0,-940.0,-30.749100425253516,with_psu,Santa Barbara City College
+122889,CA,2016,ftfirst_full_time_total,2117.0,1494.0,-623.0,-29.42843646669816,with_psu,Santa Barbara City College
+123493,CA,2011,ftfirst_full_time_total,382.0,280.0,-102.0,-26.701570680628272,with_psu,Charles A Jones Career and Education Center
+123493,CA,2013,ftfirst_full_time_total,278.0,663.0,385.0,138.48920863309354,with_psu,Charles A Jones Career and Education Center
+123493,CA,2015,ftfirst_full_time_total,592.0,425.0,-167.0,-28.209459459459456,with_psu,Charles A Jones Career and Education Center
+123493,CA,2016,ftfirst_full_time_total,425.0,242.0,-183.0,-43.05882352941177,with_psu,Charles A Jones Career and Education Center
+123800,CA,2013,ftfirst_full_time_total,1196.0,1743.0,547.0,45.735785953177256,with_psu,Southwestern College
+125170,CA,2012,ftfirst_full_time_total,294.0,176.0,-118.0,-40.136054421768705,with_psu,Berkeley City College
+125170,CA,2013,ftfirst_full_time_total,176.0,309.0,133.0,75.56818181818183,with_psu,Berkeley City College
+125170,CA,2015,ftfirst_full_time_total,325.0,449.0,124.0,38.15384615384615,with_psu,Berkeley City College
+125170,CA,2017,ftfirst_full_time_total,476.0,355.0,-121.0,-25.42016806722689,with_psu,Berkeley City College
+125471,CA,2013,ftfirst_full_time_total,470.0,338.0,-132.0,-28.085106382978726,with_psu,West Los Angeles College
+125499,CA,2016,ftfirst_full_time_total,640.0,800.0,160.0,25.0,with_psu,West Valley College
+126119,CA,2017,ftfirst_full_time_total,576.0,352.0,-224.0,-38.88888888888889,with_psu,Yuba College
+126119,CA,2018,ftfirst_full_time_total,352.0,688.0,336.0,95.45454545454545,with_psu,Yuba College
+126207,CO,2011,ftfirst_full_time_total,330.0,434.0,104.0,31.515151515151512,with_psu,Aims Community College
+126207,CO,2012,ftfirst_full_time_total,434.0,273.0,-161.0,-37.096774193548384,with_psu,Aims Community College
+126207,CO,2013,ftfirst_full_time_total,273.0,378.0,105.0,38.46153846153847,with_psu,Aims Community College
+126207,CO,2014,ftfirst_full_time_total,378.0,276.0,-102.0,-26.984126984126984,with_psu,Aims Community College
+126207,CO,2017,ftfirst_full_time_total,363.0,479.0,116.0,31.955922865013775,with_psu,Aims Community College
+126863,CO,2012,ftfirst_full_time_total,452.0,321.0,-131.0,-28.98230088495575,with_psu,Community College of Aurora
+126942,CO,2011,ftfirst_full_time_total,891.0,591.0,-300.0,-33.670033670033675,with_psu,Community College of Denver
+126942,CO,2013,ftfirst_full_time_total,584.0,407.0,-177.0,-30.30821917808219,with_psu,Community College of Denver
+126942,CO,2014,ftfirst_full_time_total,407.0,557.0,150.0,36.85503685503686,with_psu,Community College of Denver
+126942,CO,2017,ftfirst_full_time_total,430.0,590.0,160.0,37.2093023255814,with_psu,Community College of Denver
+127732,CO,2014,ftfirst_full_time_total,267.0,389.0,122.0,45.69288389513109,with_psu,Northeastern Junior College
+127732,CO,2016,ftfirst_full_time_total,312.0,431.0,119.0,38.141025641025635,with_psu,Northeastern Junior College
+127884,CO,2012,ftfirst_full_time_total,561.0,351.0,-210.0,-37.4331550802139,with_psu,Pueblo Community College
+127909,CO,2016,ftfirst_full_time_total,394.0,521.0,127.0,32.233502538071065,with_psu,Red Rocks Community College
+127909,CO,2017,ftfirst_full_time_total,521.0,685.0,164.0,31.477927063339735,with_psu,Red Rocks Community College
+128151,CO,2011,ftfirst_full_time_total,385.0,173.0,-212.0,-55.064935064935064,with_psu,Pickens Technical College
+128151,CO,2018,ftfirst_full_time_total,129.0,258.0,129.0,100.0,with_psu,Pickens Technical College
+130004,CT,2018,ftfirst_full_time_total,613.0,441.0,-172.0,-28.05872756933116,with_psu,Norwalk Community College
+132374,FL,2014,ftfirst_full_time_total,512.0,1076.0,564.0,110.15625,with_psu,Atlantic Technical College
+133155,FL,2011,ftfirst_full_time_total,276.0,112.0,-164.0,-59.42028985507246,with_psu,Lorenzo Walker Technical College
+133155,FL,2014,ftfirst_full_time_total,144.0,327.0,183.0,127.08333333333333,with_psu,Lorenzo Walker Technical College
+133155,FL,2016,ftfirst_full_time_total,322.0,144.0,-178.0,-55.27950310559007,with_psu,Lorenzo Walker Technical College
+133386,FL,2015,ftfirst_full_time_total,1170.0,1476.0,306.0,26.153846153846157,with_psu,Daytona State College
+133386,FL,2016,ftfirst_full_time_total,1476.0,383.0,-1093.0,-74.05149051490515,with_psu,Daytona State College
+133386,FL,2017,ftfirst_full_time_total,383.0,1277.0,894.0,233.42036553524804,with_psu,Daytona State College
+133650,FL,2011,ftfirst_full_time_total,2702.0,1941.0,-761.0,-28.164322723908214,with_psu,Florida Agricultural and Mechanical University
+133650,FL,2017,ftfirst_full_time_total,1293.0,1655.0,362.0,27.9969064191802,with_psu,Florida Agricultural and Mechanical University
+133702,FL,2011,ftfirst_full_time_total,1866.0,2564.0,698.0,37.40621650589496,with_psu,Florida State College at Jacksonville
+133702,FL,2017,ftfirst_full_time_total,1570.0,1141.0,-429.0,-27.32484076433121,with_psu,Florida State College at Jacksonville
+134291,FL,2014,ftfirst_full_time_total,312.0,39.0,-273.0,-87.5,with_psu,George Stone Technical Center
+134291,FL,2015,ftfirst_full_time_total,39.0,160.0,121.0,310.2564102564103,with_psu,George Stone Technical Center
+134291,FL,2017,ftfirst_full_time_total,86.0,328.0,242.0,281.3953488372093,with_psu,George Stone Technical Center
+134343,FL,2012,ftfirst_full_time_total,716.0,415.0,-301.0,-42.039106145251395,with_psu,Gulf Coast State College
+134343,FL,2013,ftfirst_full_time_total,415.0,536.0,121.0,29.156626506024097,with_psu,Gulf Coast State College
+134343,FL,2015,ftfirst_full_time_total,645.0,272.0,-373.0,-57.82945736434109,with_psu,Gulf Coast State College
+134343,FL,2016,ftfirst_full_time_total,272.0,586.0,314.0,115.44117647058823,with_psu,Gulf Coast State College
+134608,FL,2019,ftfirst_full_time_total,1051.0,1401.0,350.0,33.30161750713606,with_psu,Indian River State College
+135188,FL,2015,ftfirst_full_time_total,462.0,583.0,121.0,26.190476190476193,with_psu,Lake-Sumter State College
+135267,FL,2011,ftfirst_full_time_total,494.0,334.0,-160.0,-32.388663967611336,with_psu,Fort Myers Technical College
+135267,FL,2012,ftfirst_full_time_total,334.0,499.0,165.0,49.40119760479042,with_psu,Fort Myers Technical College
+135267,FL,2013,ftfirst_full_time_total,499.0,327.0,-172.0,-34.46893787575151,with_psu,Fort Myers Technical College
+135267,FL,2015,ftfirst_full_time_total,321.0,435.0,114.0,35.51401869158878,with_psu,Fort Myers Technical College
+135267,FL,2017,ftfirst_full_time_total,361.0,501.0,140.0,38.78116343490305,with_psu,Fort Myers Technical College
+135267,FL,2018,ftfirst_full_time_total,501.0,648.0,147.0,29.34131736526946,with_psu,Fort Myers Technical College
+135267,FL,2019,ftfirst_full_time_total,648.0,457.0,-191.0,-29.475308641975307,with_psu,Fort Myers Technical College
+135407,FL,2012,ftfirst_full_time_total,200.0,745.0,545.0,272.5,with_psu,Manatee Technical College
+135407,FL,2014,ftfirst_full_time_total,903.0,576.0,-327.0,-36.21262458471761,with_psu,Manatee Technical College
+135407,FL,2018,ftfirst_full_time_total,406.0,713.0,307.0,75.61576354679804,with_psu,Manatee Technical College
+135647,FL,2011,ftfirst_full_time_total,255.0,388.0,133.0,52.156862745098046,with_psu,Miami Lakes Educational Center and Technical College
+135647,FL,2012,ftfirst_full_time_total,388.0,938.0,550.0,141.75257731958763,with_psu,Miami Lakes Educational Center and Technical College
+135647,FL,2013,ftfirst_full_time_total,938.0,272.0,-666.0,-71.00213219616205,with_psu,Miami Lakes Educational Center and Technical College
+135735,FL,2012,ftfirst_full_time_total,395.0,176.0,-219.0,-55.44303797468354,with_psu,Orange Technical College-Mid Florida Campus
+135735,FL,2013,ftfirst_full_time_total,176.0,404.0,228.0,129.54545454545453,with_psu,Orange Technical College-Mid Florida Campus
+135735,FL,2014,ftfirst_full_time_total,404.0,303.0,-101.0,-25.0,with_psu,Orange Technical College-Mid Florida Campus
+135735,FL,2017,ftfirst_full_time_total,414.0,258.0,-156.0,-37.68115942028986,with_psu,Orange Technical College-Mid Florida Campus
+136303,FL,2011,ftfirst_full_time_total,339.0,117.0,-222.0,-65.48672566371681,with_psu,Orange Technical College-Orlando Campus
+136358,FL,2014,ftfirst_full_time_total,2506.0,1729.0,-777.0,-31.00558659217877,with_psu,Palm Beach State College
+136358,FL,2015,ftfirst_full_time_total,1729.0,2210.0,481.0,27.819548872180448,with_psu,Palm Beach State College
+136491,FL,2011,ftfirst_full_time_total,182.0,288.0,106.0,58.24175824175825,with_psu,Pinellas Technical College-Clearwater
+136491,FL,2014,ftfirst_full_time_total,205.0,608.0,403.0,196.58536585365854,with_psu,Pinellas Technical College-Clearwater
+136491,FL,2015,ftfirst_full_time_total,608.0,274.0,-334.0,-54.93421052631579,with_psu,Pinellas Technical College-Clearwater
+136491,FL,2019,ftfirst_full_time_total,278.0,122.0,-156.0,-56.11510791366906,with_psu,Pinellas Technical College-Clearwater
+136826,FL,2013,ftfirst_full_time_total,83.0,216.0,133.0,160.24096385542168,with_psu,Robert Morgan Educational Center and Technical College
+136826,FL,2019,ftfirst_full_time_total,243.0,134.0,-109.0,-44.8559670781893,with_psu,Robert Morgan Educational Center and Technical College
+137087,FL,2011,ftfirst_full_time_total,646.0,477.0,-169.0,-26.160990712074305,with_psu,Pinellas Technical College-St. Petersburg
+137087,FL,2012,ftfirst_full_time_total,477.0,344.0,-133.0,-27.882599580712785,with_psu,Pinellas Technical College-St. Petersburg
+137087,FL,2013,ftfirst_full_time_total,344.0,216.0,-128.0,-37.2093023255814,with_psu,Pinellas Technical College-St. Petersburg
+137087,FL,2014,ftfirst_full_time_total,216.0,400.0,184.0,85.18518518518519,with_psu,Pinellas Technical College-St. Petersburg
+137087,FL,2015,ftfirst_full_time_total,400.0,245.0,-155.0,-38.75,with_psu,Pinellas Technical College-St. Petersburg
+137087,FL,2017,ftfirst_full_time_total,241.0,641.0,400.0,165.97510373443984,with_psu,Pinellas Technical College-St. Petersburg
+137087,FL,2018,ftfirst_full_time_total,641.0,202.0,-439.0,-68.48673946957878,with_psu,Pinellas Technical College-St. Petersburg
+138354,FL,2012,ftfirst_full_time_total,1240.0,1625.0,385.0,31.048387096774192,with_psu,The University of West Florida
+138372,FL,2011,ftfirst_full_time_total,295.0,130.0,-165.0,-55.932203389830505,with_psu,Orange Technical College-Westside Campus
+138479,FL,2012,ftfirst_full_time_total,370.0,576.0,206.0,55.67567567567567,with_psu,William T McFatter Technical College
+138479,FL,2016,ftfirst_full_time_total,533.0,360.0,-173.0,-32.4577861163227,with_psu,William T McFatter Technical College
+138497,FL,2012,ftfirst_full_time_total,306.0,185.0,-121.0,-39.54248366013072,with_psu,Withlacoochee Technical College
+138497,FL,2017,ftfirst_full_time_total,197.0,89.0,-108.0,-54.82233502538071,with_psu,Withlacoochee Technical College
+138497,FL,2019,ftfirst_full_time_total,63.0,171.0,108.0,171.42857142857142,with_psu,Withlacoochee Technical College
+138691,GA,2016,ftfirst_full_time_total,716.0,356.0,-360.0,-50.27932960893855,with_psu,Darton State College
+138716,GA,2012,ftfirst_full_time_total,1028.0,495.0,-533.0,-51.84824902723736,with_psu,Albany State University
+138716,GA,2017,ftfirst_full_time_total,435.0,1378.0,943.0,216.78160919540227,with_psu,Albany State University
+138840,GA,2011,ftfirst_full_time_total,488.0,218.0,-270.0,-55.32786885245902,with_psu,Atlanta Technical College
+138840,GA,2012,ftfirst_full_time_total,218.0,403.0,185.0,84.86238532110092,with_psu,Atlanta Technical College
+138840,GA,2014,ftfirst_full_time_total,430.0,281.0,-149.0,-34.651162790697676,with_psu,Atlanta Technical College
+138901,GA,2013,ftfirst_full_time_total,389.0,265.0,-124.0,-31.876606683804624,with_psu,Atlanta Metropolitan State College
+138956,GA,2011,ftfirst_full_time_total,626.0,316.0,-310.0,-49.52076677316294,with_psu,Augusta Technical College
+139010,GA,2012,ftfirst_full_time_total,535.0,345.0,-190.0,-35.51401869158878,with_psu,Bainbridge State College
+139010,GA,2013,ftfirst_full_time_total,345.0,234.0,-111.0,-32.17391304347826,with_psu,Bainbridge State College
+139278,GA,2011,ftfirst_full_time_total,911.0,379.0,-532.0,-58.397365532382,with_psu,West Georgia Technical College
+139278,GA,2012,ftfirst_full_time_total,379.0,502.0,123.0,32.45382585751979,with_psu,West Georgia Technical College
+139278,GA,2013,ftfirst_full_time_total,502.0,662.0,160.0,31.872509960159363,with_psu,West Georgia Technical College
+139357,GA,2011,ftfirst_full_time_total,467.0,238.0,-229.0,-49.03640256959314,with_psu,Columbus Technical College
+139357,GA,2012,ftfirst_full_time_total,238.0,347.0,109.0,45.79831932773109,with_psu,Columbus Technical College
+139384,GA,2011,ftfirst_full_time_total,849.0,466.0,-383.0,-45.111896348645466,with_psu,Georgia Northwestern Technical College
+139384,GA,2019,ftfirst_full_time_total,301.0,468.0,167.0,55.48172757475083,with_psu,Georgia Northwestern Technical College
+139621,GA,2011,ftfirst_full_time_total,1074.0,1541.0,467.0,43.48230912476723,with_psu,East Georgia State College
+139719,GA,2012,ftfirst_full_time_total,1049.0,635.0,-414.0,-39.46615824594852,with_psu,Fort Valley State University
+139719,GA,2014,ftfirst_full_time_total,524.0,217.0,-307.0,-58.587786259541986,with_psu,Fort Valley State University
+139719,GA,2015,ftfirst_full_time_total,217.0,427.0,210.0,96.7741935483871,with_psu,Fort Valley State University
+139764,GA,2016,ftfirst_full_time_total,374.0,475.0,101.0,27.00534759358289,with_psu,Georgia Southwestern State University
+139968,GA,2011,ftfirst_full_time_total,1594.0,1100.0,-494.0,-30.99121706398996,with_psu,Gordon State College
+139968,GA,2017,ftfirst_full_time_total,763.0,1145.0,382.0,50.06553079947575,with_psu,Gordon State College
+139968,GA,2018,ftfirst_full_time_total,1145.0,837.0,-308.0,-26.899563318777293,with_psu,Gordon State College
+139986,GA,2011,ftfirst_full_time_total,719.0,379.0,-340.0,-47.28789986091794,with_psu,Southern Crescent Technical College
+140012,GA,2011,ftfirst_full_time_total,554.0,376.0,-178.0,-32.12996389891697,with_psu,Gwinnett Technical College
+140012,GA,2014,ftfirst_full_time_total,454.0,291.0,-163.0,-35.90308370044053,with_psu,Gwinnett Technical College
+140243,GA,2011,ftfirst_full_time_total,424.0,165.0,-259.0,-61.08490566037735,with_psu,Lanier Technical College
+140243,GA,2013,ftfirst_full_time_total,195.0,378.0,183.0,93.84615384615384,with_psu,Lanier Technical College
+140331,GA,2011,ftfirst_full_time_total,1520.0,986.0,-534.0,-35.13157894736842,with_psu,Chattahoochee Technical College
+140678,GA,2011,ftfirst_full_time_total,562.0,363.0,-199.0,-35.40925266903915,with_psu,North Georgia Technical College
+140942,GA,2011,ftfirst_full_time_total,551.0,282.0,-269.0,-48.82032667876588,with_psu,Savannah Technical College
+140942,GA,2012,ftfirst_full_time_total,282.0,384.0,102.0,36.17021276595745,with_psu,Savannah Technical College
+140960,GA,2017,ftfirst_full_time_total,1254.0,866.0,-388.0,-30.94098883572568,with_psu,Savannah State University
+141006,GA,2011,ftfirst_full_time_total,530.0,285.0,-245.0,-46.22641509433962,with_psu,South Georgia Technical College
+141255,GA,2011,ftfirst_full_time_total,613.0,287.0,-326.0,-53.181076672104396,with_psu,Wiregrass Georgia Technical College
+141981,HI,2012,ftfirst_full_time_total,36.0,162.0,126.0,350.0,with_psu,University of Hawaii-West Oahu
+143215,IL,2012,ftfirst_full_time_total,794.0,1140.0,346.0,43.57682619647355,with_psu,Southwestern Illinois College
+143279,IL,2015,ftfirst_full_time_total,383.0,517.0,134.0,34.9869451697128,with_psu,Black Hawk College
+143279,IL,2016,ftfirst_full_time_total,517.0,652.0,135.0,26.11218568665377,with_psu,Black Hawk College
+144005,IL,2012,ftfirst_full_time_total,432.0,263.0,-169.0,-39.120370370370374,with_psu,Chicago State University
+144157,IL,2013,ftfirst_full_time_total,778.0,504.0,-274.0,-35.2185089974293,with_psu,City Colleges of Chicago-Kennedy-King College
+144157,IL,2018,ftfirst_full_time_total,377.0,238.0,-139.0,-36.87002652519894,with_psu,City Colleges of Chicago-Kennedy-King College
+144175,IL,2014,ftfirst_full_time_total,319.0,194.0,-125.0,-39.18495297805642,with_psu,City Colleges of Chicago-Olive-Harvey College
+144184,IL,2012,ftfirst_full_time_total,951.0,618.0,-333.0,-35.01577287066246,with_psu,City Colleges of Chicago-Harry S Truman College
+144184,IL,2013,ftfirst_full_time_total,618.0,447.0,-171.0,-27.669902912621357,with_psu,City Colleges of Chicago-Harry S Truman College
+144564,IL,2012,ftfirst_full_time_total,621.0,395.0,-226.0,-36.39291465378422,with_psu,Danville Area Community College
+144892,IL,2016,ftfirst_full_time_total,1136.0,770.0,-366.0,-32.21830985915493,with_psu,Eastern Illinois University
+145521,IL,2017,ftfirst_full_time_total,310.0,206.0,-104.0,-33.5483870967742,with_psu,Highland Community College
+145707,IL,2011,ftfirst_full_time_total,63.0,239.0,176.0,279.36507936507934,with_psu,Olney Central College
+145831,IL,2017,ftfirst_full_time_total,182.0,372.0,190.0,104.39560439560441,with_psu,Illinois Valley Community College
+146205,IL,2019,ftfirst_full_time_total,365.0,515.0,150.0,41.0958904109589,with_psu,John A Logan College
+146366,IL,2012,ftfirst_full_time_total,984.0,284.0,-700.0,-71.13821138211382,with_psu,Kaskaskia College
+146506,IL,2011,ftfirst_full_time_total,564.0,958.0,394.0,69.8581560283688,with_psu,Lake Land College
+146603,IL,2011,ftfirst_full_time_total,326.0,621.0,295.0,90.49079754601227,with_psu,Lewis and Clark Community College
+146685,IL,2012,ftfirst_full_time_total,624.0,931.0,307.0,49.19871794871795,with_psu,Lincoln Land Community College
+147004,IL,2013,ftfirst_full_time_total,408.0,748.0,340.0,83.33333333333334,with_psu,McHenry County College
+147378,IL,2011,ftfirst_full_time_total,1294.0,850.0,-444.0,-34.31221020092735,with_psu,Moraine Valley Community College
+147378,IL,2012,ftfirst_full_time_total,850.0,1623.0,773.0,90.94117647058823,with_psu,Moraine Valley Community College
+147411,IL,2012,ftfirst_full_time_total,167.0,281.0,114.0,68.26347305389223,with_psu,Morton College
+147411,IL,2015,ftfirst_full_time_total,309.0,433.0,124.0,40.1294498381877,with_psu,Morton College
+147776,IL,2018,ftfirst_full_time_total,792.0,425.0,-367.0,-46.33838383838384,with_psu,Northeastern Illinois University
+147916,IL,2014,ftfirst_full_time_total,675.0,857.0,182.0,26.962962962962962,with_psu,Parkland College
+148007,IL,2011,ftfirst_full_time_total,665.0,381.0,-284.0,-42.70676691729323,with_psu,Prairie State College
+148007,IL,2014,ftfirst_full_time_total,418.0,243.0,-175.0,-41.866028708133975,with_psu,Prairie State College
+148256,IL,2013,ftfirst_full_time_total,879.0,355.0,-524.0,-59.613196814561995,with_psu,Rend Lake College
+148256,IL,2014,ftfirst_full_time_total,355.0,518.0,163.0,45.91549295774648,with_psu,Rend Lake College
+148672,IL,2012,ftfirst_full_time_total,234.0,373.0,139.0,59.401709401709404,with_psu,Sauk Valley Community College
+148821,IL,2017,ftfirst_full_time_total,82.0,189.0,107.0,130.4878048780488,with_psu,Shawnee Community College
+149365,IL,2012,ftfirst_full_time_total,227.0,727.0,500.0,220.26431718061673,with_psu,South Suburban College
+149365,IL,2013,ftfirst_full_time_total,727.0,502.0,-225.0,-30.949105914718018,with_psu,South Suburban College
+149532,IL,2013,ftfirst_full_time_total,1386.0,751.0,-635.0,-45.81529581529581,with_psu,Triton College
+149532,IL,2017,ftfirst_full_time_total,629.0,817.0,188.0,29.88871224165342,with_psu,Triton College
+149532,IL,2019,ftfirst_full_time_total,648.0,827.0,179.0,27.623456790123456,with_psu,Triton College
+150987,IN,2012,ftfirst_full_time_total,1540.0,9953.0,8413.0,546.2987012987013,with_psu,Ivy Tech Community College
+152266,IN,2011,ftfirst_full_time_total,768.0,560.0,-208.0,-27.083333333333332,with_psu,Purdue University-North Central Campus
+152266,IN,2016,ftfirst_full_time_total,531.0,378.0,-153.0,-28.8135593220339,with_psu,Purdue University-North Central Campus
+153311,IA,2011,ftfirst_full_time_total,1281.0,921.0,-360.0,-28.10304449648712,with_psu,Eastern Iowa Community College District
+153311,IA,2019,ftfirst_full_time_total,409.0,666.0,257.0,62.8361858190709,with_psu,Eastern Iowa Community College District
+153445,IA,2011,ftfirst_full_time_total,944.0,1328.0,384.0,40.67796610169492,with_psu,Hawkeye Community College
+154572,IA,2011,ftfirst_full_time_total,334.0,692.0,358.0,107.18562874251496,with_psu,Western Iowa Tech Community College
+154572,IA,2013,ftfirst_full_time_total,582.0,427.0,-155.0,-26.632302405498283,with_psu,Western Iowa Tech Community College
+154572,IA,2015,ftfirst_full_time_total,384.0,534.0,150.0,39.0625,with_psu,Western Iowa Tech Community College
+154572,IA,2018,ftfirst_full_time_total,386.0,576.0,190.0,49.22279792746114,with_psu,Western Iowa Tech Community College
+154697,KS,2016,ftfirst_full_time_total,544.0,343.0,-201.0,-36.94852941176471,with_psu,Barton County Community College
+154907,KS,2011,ftfirst_full_time_total,234.0,341.0,107.0,45.72649572649573,with_psu,Cloud County Community College
+154934,KS,2015,ftfirst_full_time_total,347.0,195.0,-152.0,-43.804034582132566,with_psu,Colby Community College
+154952,KS,2013,ftfirst_full_time_total,863.0,561.0,-302.0,-34.994206257242176,with_psu,Cowley County Community College
+154952,KS,2017,ftfirst_full_time_total,421.0,591.0,170.0,40.38004750593824,with_psu,Cowley County Community College
+154998,KS,2019,ftfirst_full_time_total,349.0,225.0,-124.0,-35.53008595988539,with_psu,Dodge City Community College
+156107,KS,2016,ftfirst_full_time_total,213.0,316.0,103.0,48.35680751173709,with_psu,Wichita Area Technical College
+156107,KS,2017,ftfirst_full_time_total,316.0,443.0,127.0,40.189873417721515,with_psu,Wichita Area Technical College
+156338,KY,2011,ftfirst_full_time_total,363.0,224.0,-139.0,-38.29201101928375,with_psu,Southcentral Kentucky Community and Technical College
+156338,KY,2012,ftfirst_full_time_total,224.0,359.0,135.0,60.26785714285714,with_psu,Southcentral Kentucky Community and Technical College
+156338,KY,2018,ftfirst_full_time_total,188.0,492.0,304.0,161.70212765957444,with_psu,Southcentral Kentucky Community and Technical College
+156860,KY,2016,ftfirst_full_time_total,300.0,167.0,-133.0,-44.333333333333336,with_psu,Hopkinsville Community College
+156860,KY,2018,ftfirst_full_time_total,156.0,282.0,126.0,80.76923076923077,with_psu,Hopkinsville Community College
+156921,KY,2014,ftfirst_full_time_total,874.0,1118.0,244.0,27.91762013729977,with_psu,Jefferson Community and Technical College
+157058,KY,2012,ftfirst_full_time_total,547.0,390.0,-157.0,-28.70201096892139,with_psu,Kentucky State University
+157058,KY,2013,ftfirst_full_time_total,390.0,519.0,129.0,33.07692307692307,with_psu,Kentucky State University
+157058,KY,2014,ftfirst_full_time_total,519.0,284.0,-235.0,-45.27938342967245,with_psu,Kentucky State University
+157058,KY,2019,ftfirst_full_time_total,291.0,421.0,130.0,44.67353951890035,with_psu,Kentucky State University
+157304,KY,2017,ftfirst_full_time_total,213.0,336.0,123.0,57.74647887323944,with_psu,Madisonville Community College
+157331,KY,2017,ftfirst_full_time_total,332.0,433.0,101.0,30.42168674698795,with_psu,Maysville Community and Technical College
+157438,KY,2011,ftfirst_full_time_total,336.0,229.0,-107.0,-31.845238095238095,with_psu,Gateway Community and Technical College
+157483,KY,2012,ftfirst_full_time_total,516.0,711.0,195.0,37.7906976744186,with_psu,West Kentucky Community and Technical College
+157553,KY,2018,ftfirst_full_time_total,361.0,572.0,211.0,58.448753462603875,with_psu,Big Sandy Community and Technical College
+157553,KY,2019,ftfirst_full_time_total,572.0,308.0,-264.0,-46.15384615384615,with_psu,Big Sandy Community and Technical College
+158352,LA,2011,ftfirst_full_time_total,289.0,392.0,103.0,35.6401384083045,with_psu,Capital Area Technical College
+158352,LA,2012,ftfirst_full_time_total,392.0,275.0,-117.0,-29.846938775510207,with_psu,Capital Area Technical College
+158352,LA,2013,ftfirst_full_time_total,275.0,155.0,-120.0,-43.63636363636363,with_psu,Capital Area Technical College
+158662,LA,2012,ftfirst_full_time_total,2623.0,1961.0,-662.0,-25.238276782310333,with_psu,Delgado Community College
+159009,LA,2014,ftfirst_full_time_total,701.0,399.0,-302.0,-43.081312410841655,with_psu,Grambling State University
+159009,LA,2015,ftfirst_full_time_total,399.0,617.0,218.0,54.63659147869674,with_psu,Grambling State University
+159009,LA,2016,ftfirst_full_time_total,617.0,846.0,229.0,37.11507293354943,with_psu,Grambling State University
+160481,LA,2011,ftfirst_full_time_total,301.0,411.0,110.0,36.544850498338874,with_psu,Fletcher Technical Community College
+160481,LA,2013,ftfirst_full_time_total,368.0,495.0,127.0,34.51086956521739,with_psu,Fletcher Technical Community College
+160621,LA,2013,ftfirst_full_time_total,743.0,1104.0,361.0,48.58681022880215,with_psu,Southern University and A & M College
+160621,LA,2015,ftfirst_full_time_total,905.0,1177.0,272.0,30.055248618784532,with_psu,Southern University and A & M College
+160630,LA,2011,ftfirst_full_time_total,319.0,104.0,-215.0,-67.39811912225704,with_psu,Southern University at New Orleans
+160649,LA,2016,ftfirst_full_time_total,401.0,670.0,269.0,67.08229426433915,with_psu,Southern University at Shreveport
+160649,LA,2019,ftfirst_full_time_total,630.0,364.0,-266.0,-42.22222222222222,with_psu,Southern University at Shreveport
+160667,LA,2011,ftfirst_full_time_total,264.0,375.0,111.0,42.04545454545455,with_psu,Northshore Technical Community College
+160667,LA,2015,ftfirst_full_time_total,342.0,182.0,-160.0,-46.783625730994146,with_psu,Northshore Technical Community College
+160667,LA,2016,ftfirst_full_time_total,182.0,392.0,210.0,115.38461538461537,with_psu,Northshore Technical Community College
+161299,ME,2011,ftfirst_full_time_total,278.0,555.0,277.0,99.64028776978418,with_psu,Maine Maritime Academy
+161299,ME,2012,ftfirst_full_time_total,555.0,268.0,-287.0,-51.711711711711715,with_psu,Maine Maritime Academy
+161688,MD,2011,ftfirst_full_time_total,714.0,390.0,-324.0,-45.378151260504204,with_psu,Allegany College of Maryland
+161688,MD,2012,ftfirst_full_time_total,390.0,503.0,113.0,28.974358974358978,with_psu,Allegany College of Maryland
+161688,MD,2015,ftfirst_full_time_total,627.0,453.0,-174.0,-27.751196172248804,with_psu,Allegany College of Maryland
+161864,MD,2012,ftfirst_full_time_total,850.0,449.0,-401.0,-47.17647058823529,with_psu,Baltimore City Community College
+161864,MD,2018,ftfirst_full_time_total,335.0,610.0,275.0,82.08955223880598,with_psu,Baltimore City Community College
+162007,MD,2013,ftfirst_full_time_total,477.0,625.0,148.0,31.027253668763105,with_psu,Bowie State University
+162007,MD,2016,ftfirst_full_time_total,559.0,958.0,399.0,71.37745974955277,with_psu,Bowie State University
+162283,MD,2016,ftfirst_full_time_total,242.0,383.0,141.0,58.26446280991735,with_psu,Coppin State University
+162690,MD,2019,ftfirst_full_time_total,406.0,534.0,128.0,31.527093596059114,with_psu,Hagerstown Community College
+163204,MD,2014,ftfirst_full_time_total,88.0,227.0,139.0,157.95454545454547,with_psu,University of Maryland-University College
+163286,MD,2016,ftfirst_full_time_total,3958.0,5703.0,1745.0,44.087923193532085,with_psu,University of Maryland-College Park
+163338,MD,2013,ftfirst_full_time_total,882.0,604.0,-278.0,-31.519274376417233,with_psu,University of Maryland Eastern Shore
+163338,MD,2014,ftfirst_full_time_total,604.0,756.0,152.0,25.165562913907287,with_psu,University of Maryland Eastern Shore
+163338,MD,2015,ftfirst_full_time_total,756.0,1011.0,255.0,33.730158730158735,with_psu,University of Maryland Eastern Shore
+163338,MD,2016,ftfirst_full_time_total,1011.0,698.0,-313.0,-30.95944609297725,with_psu,University of Maryland Eastern Shore
+163657,MD,2016,ftfirst_full_time_total,776.0,1205.0,429.0,55.28350515463918,with_psu,Prince George's Community College
+163657,MD,2017,ftfirst_full_time_total,1205.0,883.0,-322.0,-26.721991701244814,with_psu,Prince George's Community College
+165112,MA,2015,ftfirst_full_time_total,1211.0,825.0,-386.0,-31.874483897605284,with_psu,Bunker Hill Community College
+165112,MA,2016,ftfirst_full_time_total,825.0,1035.0,210.0,25.454545454545453,with_psu,Bunker Hill Community College
+165866,MA,2011,ftfirst_full_time_total,720.0,920.0,200.0,27.77777777777778,with_psu,Framingham State University
+166638,MA,2018,ftfirst_full_time_total,1799.0,2279.0,480.0,26.681489716509173,with_psu,University of Massachusetts-Boston
+167525,MA,2011,ftfirst_full_time_total,529.0,341.0,-188.0,-35.53875236294896,with_psu,Quincy College
+167525,MA,2018,ftfirst_full_time_total,457.0,314.0,-143.0,-31.291028446389497,with_psu,Quincy College
+167525,MA,2019,ftfirst_full_time_total,314.0,194.0,-120.0,-38.21656050955414,with_psu,Quincy College
+167631,MA,2014,ftfirst_full_time_total,226.0,96.0,-130.0,-57.52212389380531,with_psu,Roxbury Community College
+168263,MA,2013,ftfirst_full_time_total,994.0,1285.0,291.0,29.275653923541245,with_psu,Westfield State University
+168883,MI,2013,ftfirst_full_time_total,413.0,304.0,-109.0,-26.39225181598063,with_psu,Bay de Noc Community College
+169248,MI,2014,ftfirst_full_time_total,2964.0,3766.0,802.0,27.058029689608638,with_psu,Central Michigan University
+169275,MI,2014,ftfirst_full_time_total,301.0,649.0,348.0,115.61461794019934,with_psu,Mott Community College
+170240,MI,2013,ftfirst_full_time_total,2275.0,1564.0,-711.0,-31.252747252747255,with_psu,Henry Ford College
+170550,MI,2012,ftfirst_full_time_total,456.0,317.0,-139.0,-30.482456140350877,with_psu,Kellogg Community College
+170620,MI,2017,ftfirst_full_time_total,434.0,297.0,-137.0,-31.566820276497698,with_psu,Lake Michigan College
+170657,MI,2011,ftfirst_full_time_total,1440.0,2307.0,867.0,60.20833333333333,with_psu,Lansing Community College
+170657,MI,2019,ftfirst_full_time_total,1142.0,1441.0,299.0,26.182136602451838,with_psu,Lansing Community College
+170790,MI,2015,ftfirst_full_time_total,647.0,1506.0,859.0,132.76661514683153,with_psu,Macomb Community College
+171155,MI,2012,ftfirst_full_time_total,766.0,484.0,-282.0,-36.81462140992167,with_psu,Mid Michigan Community College
+171155,MI,2015,ftfirst_full_time_total,401.0,629.0,228.0,56.85785536159601,with_psu,Mid Michigan Community College
+171155,MI,2017,ftfirst_full_time_total,664.0,387.0,-277.0,-41.71686746987952,with_psu,Mid Michigan Community College
+171225,MI,2011,ftfirst_full_time_total,411.0,304.0,-107.0,-26.034063260340634,with_psu,Monroe County Community College
+171225,MI,2016,ftfirst_full_time_total,173.0,282.0,109.0,63.005780346820806,with_psu,Monroe County Community College
+171304,MI,2013,ftfirst_full_time_total,364.0,491.0,127.0,34.89010989010989,with_psu,Muskegon Community College
+171535,MI,2012,ftfirst_full_time_total,1920.0,1294.0,-626.0,-32.604166666666664,with_psu,Oakland Community College
+171535,MI,2016,ftfirst_full_time_total,1093.0,618.0,-475.0,-43.4583714547118,with_psu,Oakland Community College
+171535,MI,2017,ftfirst_full_time_total,618.0,811.0,193.0,31.22977346278317,with_psu,Oakland Community College
+172051,MI,2018,ftfirst_full_time_total,1218.0,1571.0,353.0,28.981937602627255,with_psu,Saginaw Valley State University
+172635,MI,2011,ftfirst_full_time_total,1443.0,985.0,-458.0,-31.73943173943174,with_psu,Wayne County Community College District
+172635,MI,2012,ftfirst_full_time_total,985.0,1236.0,251.0,25.482233502538072,with_psu,Wayne County Community College District
+173638,MN,2011,ftfirst_full_time_total,443.0,314.0,-129.0,-29.119638826185103,with_psu,Minnesota West Community and Technical College
+174376,MN,2011,ftfirst_full_time_total,608.0,449.0,-159.0,-26.151315789473685,with_psu,North Hennepin Community College
+174473,MN,2014,ftfirst_full_time_total,422.0,297.0,-125.0,-29.620853080568722,with_psu,Northland Community and Technical College
+175078,MN,2017,ftfirst_full_time_total,481.0,329.0,-152.0,-31.600831600831604,with_psu,Southwest Minnesota State University
+175342,MS,2017,ftfirst_full_time_total,525.0,732.0,207.0,39.42857142857143,with_psu,Alcorn State University
+175519,MS,2012,ftfirst_full_time_total,655.0,476.0,-179.0,-27.328244274809162,with_psu,Coahoma Community College
+175643,MS,2012,ftfirst_full_time_total,570.0,732.0,162.0,28.421052631578945,with_psu,East Central Community College
+175829,MS,2017,ftfirst_full_time_total,1061.0,1359.0,298.0,28.086710650329877,with_psu,Itawamba Community College
+175856,MS,2013,ftfirst_full_time_total,862.0,1095.0,233.0,27.030162412993043,with_psu,Jackson State University
+175856,MS,2017,ftfirst_full_time_total,1281.0,925.0,-356.0,-27.79078844652615,with_psu,Jackson State University
+175935,MS,2013,ftfirst_full_time_total,800.0,483.0,-317.0,-39.625,with_psu,Meridian Community College
+176178,MS,2016,ftfirst_full_time_total,1342.0,1977.0,635.0,47.317436661698956,with_psu,Northwest Mississippi Community College
+176239,MS,2013,ftfirst_full_time_total,1833.0,948.0,-885.0,-48.28150572831424,with_psu,Pearl River Community College
+176239,MS,2018,ftfirst_full_time_total,824.0,1124.0,300.0,36.407766990291265,with_psu,Pearl River Community College
+177551,MO,2013,ftfirst_full_time_total,290.0,182.0,-108.0,-37.24137931034483,with_psu,Harris-Stowe State University
+177551,MO,2018,ftfirst_full_time_total,260.0,507.0,247.0,95.0,with_psu,Harris-Stowe State University
+177551,MO,2019,ftfirst_full_time_total,507.0,374.0,-133.0,-26.232741617357004,with_psu,Harris-Stowe State University
+177940,MO,2012,ftfirst_full_time_total,606.0,424.0,-182.0,-30.033003300330037,with_psu,Lincoln University
+177940,MO,2014,ftfirst_full_time_total,400.0,522.0,122.0,30.5,with_psu,Lincoln University
+177995,MO,2012,ftfirst_full_time_total,909.0,2548.0,1639.0,180.3080308030803,with_psu,Metropolitan Community College-Kansas City
+179308,MO,2011,ftfirst_full_time_total,682.0,3165.0,2483.0,364.07624633431084,with_psu,Saint Louis Community College
+180179,MT,2011,ftfirst_full_time_total,519.0,774.0,255.0,49.13294797687861,with_psu,Montana State University-Billings
+180522,MT,2011,ftfirst_full_time_total,333.0,199.0,-134.0,-40.24024024024024,with_psu,Montana State University-Northern
+181303,NE,2012,ftfirst_full_time_total,961.0,1237.0,276.0,28.720083246618106,with_psu,Metropolitan Community College Area
+181303,NE,2017,ftfirst_full_time_total,1057.0,666.0,-391.0,-36.9914853358562,with_psu,Metropolitan Community College Area
+182005,NV,2018,ftfirst_full_time_total,2467.0,3272.0,805.0,32.630725577624645,with_psu,College of Southern Nevada
+182500,NV,2011,ftfirst_full_time_total,715.0,495.0,-220.0,-30.76923076923077,with_psu,Truckee Meadows Community College
+182564,NV,2011,ftfirst_full_time_total,453.0,300.0,-153.0,-33.77483443708609,with_psu,Western Nevada College
+182564,NV,2014,ftfirst_full_time_total,329.0,446.0,117.0,35.56231003039514,with_psu,Western Nevada College
+183062,NH,2015,ftfirst_full_time_total,1266.0,918.0,-348.0,-27.488151658767773,with_psu,Keene State College
+183080,NH,2015,ftfirst_full_time_total,750.0,1343.0,593.0,79.06666666666666,with_psu,Plymouth State University
+183938,NJ,2018,ftfirst_full_time_total,1488.0,1053.0,-435.0,-29.233870967741936,with_psu,Camden County College
+184782,NJ,2014,ftfirst_full_time_total,1509.0,2278.0,769.0,50.96090125911199,with_psu,Rowan University
+185129,NJ,2015,ftfirst_full_time_total,624.0,787.0,163.0,26.121794871794872,with_psu,New Jersey City University
+185590,NJ,2013,ftfirst_full_time_total,2202.0,3030.0,828.0,37.60217983651226,with_psu,Montclair State University
+186371,NJ,2016,ftfirst_full_time_total,422.0,654.0,232.0,54.976303317535546,with_psu,Rutgers University-Camden
+186876,NJ,2017,ftfirst_full_time_total,1187.0,1564.0,377.0,31.760741364785172,with_psu,Stockton University
+187444,NJ,2018,ftfirst_full_time_total,1311.0,1698.0,387.0,29.51945080091533,with_psu,William Paterson University of New Jersey
+187596,NM,2011,ftfirst_full_time_total,155.0,261.0,106.0,68.38709677419355,with_psu,Navajo Technical University
+187639,NM,2013,ftfirst_full_time_total,156.0,327.0,171.0,109.61538461538463,with_psu,Clovis Community College
+187666,NM,2014,ftfirst_full_time_total,396.0,292.0,-104.0,-26.262626262626267,with_psu,Eastern New Mexico University-Roswell Campus
+187666,NM,2016,ftfirst_full_time_total,269.0,377.0,108.0,40.14869888475837,with_psu,Eastern New Mexico University-Roswell Campus
+187903,NM,2018,ftfirst_full_time_total,312.0,178.0,-134.0,-42.94871794871795,with_psu,New Mexico Junior College
+187903,NM,2019,ftfirst_full_time_total,178.0,309.0,131.0,73.59550561797754,with_psu,New Mexico Junior College
+188137,NM,2014,ftfirst_full_time_total,438.0,317.0,-121.0,-27.62557077625571,with_psu,Santa Fe Community College
+188438,NY,2013,ftfirst_full_time_total,740.0,989.0,249.0,33.648648648648646,with_psu,Adirondack Community College
+190512,NY,2019,ftfirst_full_time_total,1682.0,2261.0,579.0,34.423305588585016,with_psu,CUNY Bernard M Baruch College
+190585,NY,2012,ftfirst_full_time_total,1135.0,827.0,-308.0,-27.13656387665198,with_psu,CUNY Hostos Community College
+190585,NY,2013,ftfirst_full_time_total,827.0,1118.0,291.0,35.18742442563482,with_psu,CUNY Hostos Community College
+190637,NY,2017,ftfirst_full_time_total,672.0,919.0,247.0,36.75595238095239,with_psu,CUNY Lehman College
+190646,NY,2019,ftfirst_full_time_total,1148.0,857.0,-291.0,-25.348432055749132,with_psu,CUNY Medgar Evers College
+191612,NY,2018,ftfirst_full_time_total,599.0,436.0,-163.0,-27.212020033388985,with_psu,Herkimer County Community College
+194028,NY,2015,ftfirst_full_time_total,398.0,269.0,-129.0,-32.41206030150754,with_psu,North Country Community College
+196042,NY,2012,ftfirst_full_time_total,921.0,1162.0,241.0,26.167209554831704,with_psu,Farmingdale State College
+196042,NY,2016,ftfirst_full_time_total,997.0,1248.0,251.0,25.175526579739216,with_psu,Farmingdale State College
+196112,NY,2017,ftfirst_full_time_total,314.0,463.0,149.0,47.452229299363054,with_psu,SUNY Polytechnic Institute
+196130,NY,2014,ftfirst_full_time_total,1320.0,1856.0,536.0,40.60606060606061,with_psu,SUNY Buffalo State
+196200,NY,2019,ftfirst_full_time_total,873.0,620.0,-253.0,-28.980526918671252,with_psu,SUNY College at Potsdam
+196237,NY,2016,ftfirst_full_time_total,372.0,502.0,130.0,34.946236559139784,with_psu,SUNY College at Old Westbury
+196237,NY,2017,ftfirst_full_time_total,502.0,659.0,157.0,31.274900398406373,with_psu,SUNY College at Old Westbury
+197887,NC,2012,ftfirst_full_time_total,468.0,624.0,156.0,33.33333333333333,with_psu,Asheville-Buncombe Technical Community College
+197966,NC,2012,ftfirst_full_time_total,220.0,115.0,-105.0,-47.72727272727273,with_psu,Beaufort County Community College
+198118,NC,2013,ftfirst_full_time_total,457.0,272.0,-185.0,-40.48140043763676,with_psu,Caldwell Community College and Technical Institute
+198118,NC,2016,ftfirst_full_time_total,365.0,216.0,-149.0,-40.821917808219176,with_psu,Caldwell Community College and Technical Institute
+198233,NC,2012,ftfirst_full_time_total,502.0,334.0,-168.0,-33.46613545816733,with_psu,Catawba Valley Community College
+198233,NC,2013,ftfirst_full_time_total,334.0,486.0,152.0,45.50898203592814,with_psu,Catawba Valley Community College
+198233,NC,2019,ftfirst_full_time_total,585.0,367.0,-218.0,-37.26495726495727,with_psu,Catawba Valley Community College
+198251,NC,2012,ftfirst_full_time_total,386.0,504.0,118.0,30.569948186528496,with_psu,Central Carolina Community College
+198260,NC,2013,ftfirst_full_time_total,1157.0,1710.0,553.0,47.79602420051858,with_psu,Central Piedmont Community College
+198321,NC,2018,ftfirst_full_time_total,245.0,124.0,-121.0,-49.38775510204081,with_psu,Cleveland Community College
+198330,NC,2011,ftfirst_full_time_total,412.0,527.0,115.0,27.9126213592233,with_psu,Coastal Carolina Community College
+198376,NC,2013,ftfirst_full_time_total,458.0,587.0,129.0,28.16593886462882,with_psu,Davidson County Community College
+198455,NC,2013,ftfirst_full_time_total,418.0,261.0,-157.0,-37.55980861244019,with_psu,Durham Technical Community College
+198455,NC,2019,ftfirst_full_time_total,243.0,45.0,-198.0,-81.48148148148148,with_psu,Durham Technical Community College
+198491,NC,2014,ftfirst_full_time_total,328.0,222.0,-106.0,-32.31707317073171,with_psu,Edgecombe Community College
+198507,NC,2011,ftfirst_full_time_total,576.0,387.0,-189.0,-32.8125,with_psu,Elizabeth City State University
+198507,NC,2012,ftfirst_full_time_total,387.0,523.0,136.0,35.14211886304909,with_psu,Elizabeth City State University
+198507,NC,2013,ftfirst_full_time_total,523.0,322.0,-201.0,-38.4321223709369,with_psu,Elizabeth City State University
+198507,NC,2014,ftfirst_full_time_total,322.0,204.0,-118.0,-36.64596273291926,with_psu,Elizabeth City State University
+198507,NC,2017,ftfirst_full_time_total,202.0,341.0,139.0,68.8118811881188,with_psu,Elizabeth City State University
+198534,NC,2011,ftfirst_full_time_total,820.0,1028.0,208.0,25.365853658536587,with_psu,Fayetteville Technical Community College
+198543,NC,2014,ftfirst_full_time_total,689.0,468.0,-221.0,-32.075471698113205,with_psu,Fayetteville State University
+198543,NC,2015,ftfirst_full_time_total,468.0,627.0,159.0,33.97435897435898,with_psu,Fayetteville State University
+198552,NC,2017,ftfirst_full_time_total,601.0,770.0,169.0,28.1198003327787,with_psu,Forsyth Technical Community College
+198570,NC,2013,ftfirst_full_time_total,574.0,401.0,-173.0,-30.139372822299652,with_psu,Gaston College
+198622,NC,2017,ftfirst_full_time_total,1138.0,826.0,-312.0,-27.416520210896312,with_psu,Guilford Technical Community College
+198774,NC,2014,ftfirst_full_time_total,490.0,353.0,-137.0,-27.95918367346939,with_psu,Johnston Community College
+199087,NC,2019,ftfirst_full_time_total,335.0,204.0,-131.0,-39.1044776119403,with_psu,Nash Community College
+199157,NC,2013,ftfirst_full_time_total,1387.0,922.0,-465.0,-33.525594808940156,with_psu,North Carolina Central University
+199333,NC,2011,ftfirst_full_time_total,1109.0,647.0,-462.0,-41.659152389540125,with_psu,Pitt Community College
+199333,NC,2012,ftfirst_full_time_total,647.0,859.0,212.0,32.766615146831526,with_psu,Pitt Community College
+199333,NC,2015,ftfirst_full_time_total,1186.0,864.0,-322.0,-27.150084317032043,with_psu,Pitt Community College
+199421,NC,2012,ftfirst_full_time_total,348.0,235.0,-113.0,-32.4712643678161,with_psu,Randolph Community College
+199476,NC,2012,ftfirst_full_time_total,232.0,341.0,109.0,46.98275862068966,with_psu,Robeson Community College
+199476,NC,2013,ftfirst_full_time_total,341.0,193.0,-148.0,-43.401759530791786,with_psu,Robeson Community College
+199494,NC,2013,ftfirst_full_time_total,824.0,1633.0,809.0,98.17961165048543,with_psu,Rowan-Cabarrus Community College
+199494,NC,2014,ftfirst_full_time_total,1633.0,889.0,-744.0,-45.56031843233313,with_psu,Rowan-Cabarrus Community College
+199494,NC,2015,ftfirst_full_time_total,889.0,535.0,-354.0,-39.82002249718785,with_psu,Rowan-Cabarrus Community College
+199494,NC,2016,ftfirst_full_time_total,535.0,685.0,150.0,28.037383177570092,with_psu,Rowan-Cabarrus Community College
+199494,NC,2019,ftfirst_full_time_total,648.0,373.0,-275.0,-42.43827160493827,with_psu,Rowan-Cabarrus Community College
+199634,NC,2013,ftfirst_full_time_total,645.0,478.0,-167.0,-25.891472868217054,with_psu,Sandhills Community College
+199634,NC,2015,ftfirst_full_time_total,411.0,285.0,-126.0,-30.656934306569344,with_psu,Sandhills Community College
+199634,NC,2016,ftfirst_full_time_total,285.0,425.0,140.0,49.122807017543856,with_psu,Sandhills Community College
+199722,NC,2011,ftfirst_full_time_total,1011.0,402.0,-609.0,-60.23738872403561,with_psu,Southeastern Community College
+199722,NC,2012,ftfirst_full_time_total,402.0,209.0,-193.0,-48.00995024875622,with_psu,Southeastern Community College
+199786,NC,2012,ftfirst_full_time_total,552.0,367.0,-185.0,-33.51449275362319,with_psu,Alamance Community College
+199786,NC,2015,ftfirst_full_time_total,369.0,567.0,198.0,53.65853658536586,with_psu,Alamance Community College
+199856,NC,2012,ftfirst_full_time_total,1253.0,1892.0,639.0,50.997605746209096,with_psu,Wake Technical Community College
+199856,NC,2014,ftfirst_full_time_total,1629.0,2045.0,416.0,25.537139349294048,with_psu,Wake Technical Community College
+199926,NC,2017,ftfirst_full_time_total,228.0,407.0,179.0,78.50877192982456,with_psu,Wilkes Community College
+199953,NC,2011,ftfirst_full_time_total,320.0,201.0,-119.0,-37.1875,with_psu,Wilson Community College
+200059,ND,2012,ftfirst_full_time_total,311.0,211.0,-100.0,-32.154340836012864,with_psu,Dickinson State University
+200341,ND,2015,ftfirst_full_time_total,150.0,285.0,135.0,90.0,with_psu,Williston State College
+201672,OH,2012,ftfirst_full_time_total,429.0,254.0,-175.0,-40.79254079254079,with_psu,Central Ohio Technical College
+201690,OH,2011,ftfirst_full_time_total,503.0,712.0,209.0,41.5506958250497,with_psu,Central State University
+201690,OH,2012,ftfirst_full_time_total,712.0,503.0,-209.0,-29.353932584269664,with_psu,Central State University
+201690,OH,2015,ftfirst_full_time_total,401.0,510.0,109.0,27.18204488778055,with_psu,Central State University
+201928,OH,2011,ftfirst_full_time_total,1343.0,635.0,-708.0,-52.71779597915115,with_psu,Cincinnati State Technical and Community College
+201928,OH,2012,ftfirst_full_time_total,635.0,862.0,227.0,35.74803149606299,with_psu,Cincinnati State Technical and Community College
+201928,OH,2017,ftfirst_full_time_total,761.0,472.0,-289.0,-37.97634691195795,with_psu,Cincinnati State Technical and Community College
+201955,OH,2014,ftfirst_full_time_total,921.0,1158.0,237.0,25.732899022801302,with_psu,University of Cincinnati-Blue Ash College
+201973,OH,2013,ftfirst_full_time_total,416.0,289.0,-127.0,-30.528846153846157,with_psu,Clark State Community College
+202222,OH,2012,ftfirst_full_time_total,2145.0,1505.0,-640.0,-29.836829836829835,with_psu,Columbus State Community College
+202222,OH,2016,ftfirst_full_time_total,1189.0,1898.0,709.0,59.62994112699748,with_psu,Columbus State Community College
+202356,OH,2017,ftfirst_full_time_total,1232.0,1542.0,310.0,25.162337662337663,with_psu,Cuyahoga Community College District
+203331,OH,2013,ftfirst_full_time_total,354.0,458.0,104.0,29.37853107344633,with_psu,Eastern Gateway Community College
+203331,OH,2015,ftfirst_full_time_total,557.0,380.0,-177.0,-31.77737881508079,with_psu,Eastern Gateway Community College
+203331,OH,2018,ftfirst_full_time_total,359.0,858.0,499.0,138.9972144846797,with_psu,Eastern Gateway Community College
+203599,OH,2015,ftfirst_full_time_total,726.0,430.0,-296.0,-40.77134986225895,with_psu,Lakeland Community College
+203599,OH,2016,ftfirst_full_time_total,430.0,547.0,117.0,27.209302325581397,with_psu,Lakeland Community College
+203678,OH,2012,ftfirst_full_time_total,577.0,418.0,-159.0,-27.55632582322357,with_psu,James A Rhodes State College
+203748,OH,2011,ftfirst_full_time_total,1175.0,831.0,-344.0,-29.27659574468085,with_psu,Lorain County Community College
+203748,OH,2012,ftfirst_full_time_total,831.0,1224.0,393.0,47.292418772563174,with_psu,Lorain County Community College
+204255,OH,2015,ftfirst_full_time_total,270.0,131.0,-139.0,-51.48148148148148,with_psu,Zane State College
+204699,OH,2011,ftfirst_full_time_total,578.0,382.0,-196.0,-33.910034602076124,with_psu,Ohio State University-Marion Campus
+204820,OH,2011,ftfirst_full_time_total,393.0,290.0,-103.0,-26.208651399491096,with_psu,Ohio University-Chillicothe Campus
+204839,OH,2011,ftfirst_full_time_total,304.0,200.0,-104.0,-34.21052631578947,with_psu,Ohio University-Southern Campus
+204945,OH,2011,ftfirst_full_time_total,2180.0,1538.0,-642.0,-29.44954128440367,with_psu,Owens Community College
+204945,OH,2015,ftfirst_full_time_total,1061.0,743.0,-318.0,-29.971724787935912,with_psu,Owens Community College
+205443,OH,2019,ftfirst_full_time_total,607.0,772.0,165.0,27.182866556836906,with_psu,Shawnee State University
+205470,OH,2013,ftfirst_full_time_total,2353.0,1639.0,-714.0,-30.34424139396515,with_psu,Sinclair Community College
+205966,OH,2011,ftfirst_full_time_total,514.0,341.0,-173.0,-33.65758754863813,with_psu,Southern State Community College
+205966,OH,2012,ftfirst_full_time_total,341.0,192.0,-149.0,-43.6950146627566,with_psu,Southern State Community College
+206011,OH,2011,ftfirst_full_time_total,513.0,379.0,-134.0,-26.120857699805068,with_psu,Terra State Community College
+206011,OH,2013,ftfirst_full_time_total,318.0,212.0,-106.0,-33.33333333333333,with_psu,Terra State Community College
+206011,OH,2018,ftfirst_full_time_total,136.0,264.0,128.0,94.11764705882352,with_psu,Terra State Community College
+206446,OH,2012,ftfirst_full_time_total,268.0,77.0,-191.0,-71.26865671641791,with_psu,Washington State Community College
+206604,OH,2019,ftfirst_full_time_total,1854.0,1345.0,-509.0,-27.45415318230852,with_psu,Wright State University-Main Campus
+206923,OK,2012,ftfirst_full_time_total,520.0,733.0,213.0,40.96153846153846,with_psu,Carl Albert State College
+206923,OK,2016,ftfirst_full_time_total,658.0,478.0,-180.0,-27.35562310030395,with_psu,Carl Albert State College
+206923,OK,2017,ftfirst_full_time_total,478.0,255.0,-223.0,-46.65271966527197,with_psu,Carl Albert State College
+206923,OK,2018,ftfirst_full_time_total,255.0,397.0,142.0,55.68627450980392,with_psu,Carl Albert State College
+206996,OK,2016,ftfirst_full_time_total,413.0,569.0,156.0,37.77239709443099,with_psu,Connors State College
+207041,OK,2015,ftfirst_full_time_total,581.0,741.0,160.0,27.538726333907054,with_psu,East Central University
+207069,OK,2011,ftfirst_full_time_total,234.0,335.0,101.0,43.162393162393165,with_psu,Redlands Community College
+207209,OK,2013,ftfirst_full_time_total,417.0,597.0,180.0,43.16546762589928,with_psu,Langston University
+207236,OK,2012,ftfirst_full_time_total,489.0,340.0,-149.0,-30.470347648261757,with_psu,Murray State College
+207236,OK,2013,ftfirst_full_time_total,340.0,441.0,101.0,29.705882352941178,with_psu,Murray State College
+207397,OK,2016,ftfirst_full_time_total,456.0,667.0,211.0,46.271929824561404,with_psu,Oklahoma State University-Oklahoma City
+207564,OK,2017,ftfirst_full_time_total,519.0,688.0,169.0,32.5626204238921,with_psu,Oklahoma State University Institute of Technology
+207935,OK,2019,ftfirst_full_time_total,1646.0,2157.0,511.0,31.044957472660993,with_psu,Tulsa Community College
+208275,OR,2016,ftfirst_full_time_total,169.0,289.0,120.0,71.00591715976331,with_psu,Blue Mountain Community College
+208318,OR,2013,ftfirst_full_time_total,650.0,484.0,-166.0,-25.538461538461537,with_psu,Central Oregon Community College
+208318,OR,2016,ftfirst_full_time_total,491.0,752.0,261.0,53.15682281059063,with_psu,Central Oregon Community College
+208390,OR,2017,ftfirst_full_time_total,738.0,1393.0,655.0,88.75338753387534,with_psu,Chemeketa Community College
+208406,OR,2015,ftfirst_full_time_total,701.0,485.0,-216.0,-30.813124108416545,with_psu,Clackamas Community College
+208406,OR,2017,ftfirst_full_time_total,532.0,829.0,297.0,55.82706766917293,with_psu,Clackamas Community College
+208646,OR,2011,ftfirst_full_time_total,438.0,327.0,-111.0,-25.34246575342466,with_psu,Eastern Oregon University
+209074,OR,2013,ftfirst_full_time_total,1187.0,809.0,-378.0,-31.844987363100252,with_psu,Linn-Benton Community College
+209074,OR,2015,ftfirst_full_time_total,625.0,1001.0,376.0,60.160000000000004,with_psu,Linn-Benton Community College
+209250,OR,2014,ftfirst_full_time_total,1269.0,897.0,-372.0,-29.314420803782504,with_psu,Mt Hood Community College
+209746,OR,2015,ftfirst_full_time_total,1043.0,1559.0,516.0,49.47267497603068,with_psu,Portland Community College
+210270,OR,2018,ftfirst_full_time_total,90.0,410.0,320.0,355.55555555555554,with_psu,Umpqua Community College
+211343,PA,2012,ftfirst_full_time_total,815.0,567.0,-248.0,-30.429447852760738,with_psu,Butler County Community College
+211361,PA,2012,ftfirst_full_time_total,1272.0,945.0,-327.0,-25.707547169811324,with_psu,California University of Pennsylvania
+211608,PA,2011,ftfirst_full_time_total,472.0,203.0,-269.0,-56.99152542372882,with_psu,Cheyney University of Pennsylvania
+211608,PA,2012,ftfirst_full_time_total,203.0,315.0,112.0,55.172413793103445,with_psu,Cheyney University of Pennsylvania
+211608,PA,2014,ftfirst_full_time_total,344.0,229.0,-115.0,-33.43023255813954,with_psu,Cheyney University of Pennsylvania
+211608,PA,2015,ftfirst_full_time_total,229.0,100.0,-129.0,-56.33187772925764,with_psu,Cheyney University of Pennsylvania
+211608,PA,2019,ftfirst_full_time_total,101.0,213.0,112.0,110.8910891089109,with_psu,Cheyney University of Pennsylvania
+211927,PA,2019,ftfirst_full_time_total,867.0,614.0,-253.0,-29.18108419838524,with_psu,Delaware County Community College
+212160,PA,2018,ftfirst_full_time_total,823.0,578.0,-245.0,-29.76913730255164,with_psu,Edinboro University of Pennsylvania
+212878,PA,2014,ftfirst_full_time_total,1030.0,2063.0,1033.0,100.29126213592232,with_psu,Harrisburg Area Community College-Harrisburg
+213598,PA,2012,ftfirst_full_time_total,305.0,447.0,142.0,46.557377049180324,with_psu,Lincoln University
+213598,PA,2013,ftfirst_full_time_total,447.0,331.0,-116.0,-25.95078299776286,with_psu,Lincoln University
+213598,PA,2015,ftfirst_full_time_total,301.0,453.0,152.0,50.498338870431894,with_psu,Lincoln University
+213598,PA,2017,ftfirst_full_time_total,517.0,660.0,143.0,27.659574468085108,with_psu,Lincoln University
+213783,PA,2019,ftfirst_full_time_total,325.0,446.0,121.0,37.230769230769226,with_psu,Mansfield University of Pennsylvania
+215585,PA,2011,ftfirst_full_time_total,423.0,277.0,-146.0,-34.515366430260045,with_psu,Reading Area Community College
+217475,RI,2017,ftfirst_full_time_total,1210.0,1653.0,443.0,36.611570247933884,with_psu,Community College of Rhode Island
+217475,RI,2018,ftfirst_full_time_total,1653.0,2581.0,928.0,56.14035087719298,with_psu,Community College of Rhode Island
+217615,SC,2013,ftfirst_full_time_total,405.0,254.0,-151.0,-37.28395061728395,with_psu,Aiken Technical College
+217615,SC,2015,ftfirst_full_time_total,306.0,189.0,-117.0,-38.23529411764706,with_psu,Aiken Technical College
+217989,SC,2011,ftfirst_full_time_total,263.0,525.0,262.0,99.61977186311786,with_psu,Denmark Technical College
+217989,SC,2013,ftfirst_full_time_total,627.0,350.0,-277.0,-44.1786283891547,with_psu,Denmark Technical College
+217989,SC,2015,ftfirst_full_time_total,301.0,171.0,-130.0,-43.18936877076412,with_psu,Denmark Technical College
+218229,SC,2017,ftfirst_full_time_total,608.0,765.0,157.0,25.822368421052634,with_psu,Lander University
+218733,SC,2016,ftfirst_full_time_total,490.0,614.0,124.0,25.30612244897959,with_psu,South Carolina State University
+218894,SC,2016,ftfirst_full_time_total,1597.0,1187.0,-410.0,-25.67313713212273,with_psu,Trident Technical College
+219189,SD,2011,ftfirst_full_time_total,552.0,352.0,-200.0,-36.231884057971016,with_psu,Mitchell Technical Institute
+219602,TN,2016,ftfirst_full_time_total,1281.0,1649.0,368.0,28.727556596409055,with_psu,Austin Peay State University
+219824,TN,2015,ftfirst_full_time_total,1058.0,1790.0,732.0,69.18714555765595,with_psu,Chattanooga State Community College
+219888,TN,2015,ftfirst_full_time_total,731.0,1246.0,515.0,70.4514363885089,with_psu,Columbia State Community College
+219994,TN,2014,ftfirst_full_time_total,270.0,168.0,-102.0,-37.77777777777778,with_psu,Tennessee College of Applied Technology-Dickson
+219994,TN,2019,ftfirst_full_time_total,221.0,83.0,-138.0,-62.44343891402715,with_psu,Tennessee College of Applied Technology-Dickson
+220057,TN,2013,ftfirst_full_time_total,553.0,407.0,-146.0,-26.40144665461121,with_psu,Dyersburg State Community College
+220057,TN,2015,ftfirst_full_time_total,390.0,536.0,146.0,37.43589743589744,with_psu,Dyersburg State Community College
+220127,TN,2017,ftfirst_full_time_total,197.0,373.0,176.0,89.34010152284264,with_psu,Tennessee College of Applied Technology-Elizabethton
+220127,TN,2018,ftfirst_full_time_total,373.0,45.0,-328.0,-87.93565683646113,with_psu,Tennessee College of Applied Technology-Elizabethton
+220251,TN,2019,ftfirst_full_time_total,209.0,30.0,-179.0,-85.64593301435407,with_psu,Tennessee College of Applied Technology-Harriman
+220321,TN,2016,ftfirst_full_time_total,95.0,260.0,165.0,173.6842105263158,with_psu,Tennessee College of Applied Technology-Hohenwald
+220321,TN,2017,ftfirst_full_time_total,260.0,101.0,-159.0,-61.15384615384616,with_psu,Tennessee College of Applied Technology-Hohenwald
+220321,TN,2019,ftfirst_full_time_total,166.0,39.0,-127.0,-76.50602409638554,with_psu,Tennessee College of Applied Technology-Hohenwald
+220400,TN,2015,ftfirst_full_time_total,778.0,1036.0,258.0,33.16195372750643,with_psu,Jackson State Community College
+220853,TN,2015,ftfirst_full_time_total,253.0,356.0,103.0,40.71146245059288,with_psu,Tennessee College of Applied Technology-Memphis
+220853,TN,2019,ftfirst_full_time_total,207.0,90.0,-117.0,-56.52173913043478,with_psu,Tennessee College of Applied Technology-Memphis
+220862,TN,2016,ftfirst_full_time_total,2049.0,2647.0,598.0,29.184968277208394,with_psu,University of Memphis
+221050,TN,2019,ftfirst_full_time_total,312.0,126.0,-186.0,-59.61538461538461,with_psu,Tennessee College of Applied Technology-Morristown
+221096,TN,2015,ftfirst_full_time_total,870.0,1722.0,852.0,97.93103448275862,with_psu,Motlow State Community College
+221184,TN,2015,ftfirst_full_time_total,1043.0,1798.0,755.0,72.38734419942475,with_psu,Nashville State Community College
+221397,TN,2015,ftfirst_full_time_total,824.0,1105.0,281.0,34.101941747572816,with_psu,Roane State Community College
+221430,TN,2016,ftfirst_full_time_total,94.0,202.0,108.0,114.89361702127661,with_psu,Tennessee College of Applied Technology-Crump
+221430,TN,2019,ftfirst_full_time_total,170.0,27.0,-143.0,-84.11764705882354,with_psu,Tennessee College of Applied Technology-Crump
+221485,TN,2012,ftfirst_full_time_total,2047.0,1278.0,-769.0,-37.567171470444556,with_psu,Southwest Tennessee Community College
+221485,TN,2015,ftfirst_full_time_total,1362.0,2152.0,790.0,58.0029368575624,with_psu,Southwest Tennessee Community College
+221582,TN,2015,ftfirst_full_time_total,39.0,140.0,101.0,258.974358974359,with_psu,Tennessee College of Applied Technology-Oneida-Huntsville
+221582,TN,2019,ftfirst_full_time_total,138.0,26.0,-112.0,-81.15942028985508,with_psu,Tennessee College of Applied Technology-Oneida-Huntsville
+221625,TN,2014,ftfirst_full_time_total,182.0,425.0,243.0,133.5164835164835,with_psu,Tennessee College of Applied Technology-Knoxville
+221625,TN,2018,ftfirst_full_time_total,427.0,597.0,170.0,39.812646370023415,with_psu,Tennessee College of Applied Technology-Knoxville
+221625,TN,2019,ftfirst_full_time_total,597.0,71.0,-526.0,-88.107202680067,with_psu,Tennessee College of Applied Technology-Knoxville
+221643,TN,2015,ftfirst_full_time_total,1829.0,2293.0,464.0,25.36905412793876,with_psu,Pellissippi State Community College
+221838,TN,2013,ftfirst_full_time_total,1017.0,1326.0,309.0,30.383480825958703,with_psu,Tennessee State University
+221908,TN,2014,ftfirst_full_time_total,855.0,1077.0,222.0,25.964912280701753,with_psu,Northeast State Community College
+221908,TN,2015,ftfirst_full_time_total,1077.0,1440.0,363.0,33.70473537604457,with_psu,Northeast State Community College
+222053,TN,2015,ftfirst_full_time_total,1164.0,2155.0,991.0,85.13745704467354,with_psu,Volunteer State Community College
+222567,TX,2016,ftfirst_full_time_total,275.0,375.0,100.0,36.36363636363637,with_psu,Alvin Community College
+222567,TX,2017,ftfirst_full_time_total,375.0,562.0,187.0,49.86666666666667,with_psu,Alvin Community College
+222567,TX,2019,ftfirst_full_time_total,524.0,370.0,-154.0,-29.389312977099237,with_psu,Alvin Community College
+222576,TX,2018,ftfirst_full_time_total,734.0,964.0,230.0,31.33514986376022,with_psu,Amarillo College
+222576,TX,2019,ftfirst_full_time_total,964.0,1261.0,297.0,30.809128630705395,with_psu,Amarillo College
+222822,TX,2012,ftfirst_full_time_total,765.0,525.0,-240.0,-31.372549019607842,with_psu,Angelina College
+222822,TX,2013,ftfirst_full_time_total,525.0,796.0,271.0,51.61904761904762,with_psu,Angelina College
+222822,TX,2014,ftfirst_full_time_total,796.0,595.0,-201.0,-25.251256281407038,with_psu,Angelina College
+222822,TX,2018,ftfirst_full_time_total,675.0,427.0,-248.0,-36.74074074074074,with_psu,Angelina College
+222822,TX,2019,ftfirst_full_time_total,427.0,258.0,-169.0,-39.578454332552695,with_psu,Angelina College
+223320,TX,2018,ftfirst_full_time_total,306.0,482.0,176.0,57.51633986928104,with_psu,Coastal Bend College
+223320,TX,2019,ftfirst_full_time_total,482.0,336.0,-146.0,-30.29045643153527,with_psu,Coastal Bend College
+223427,TX,2011,ftfirst_full_time_total,2418.0,3135.0,717.0,29.652605459057074,with_psu,Blinn College
+223427,TX,2012,ftfirst_full_time_total,3135.0,4875.0,1740.0,55.50239234449761,with_psu,Blinn College
+223506,TX,2013,ftfirst_full_time_total,143.0,262.0,119.0,83.21678321678321,with_psu,Brazosport College
+223773,TX,2018,ftfirst_full_time_total,201.0,302.0,101.0,50.24875621890548,with_psu,Cedar Valley College
+223773,TX,2019,ftfirst_full_time_total,302.0,451.0,149.0,49.337748344370866,with_psu,Cedar Valley College
+223816,TX,2013,ftfirst_full_time_total,1024.0,588.0,-436.0,-42.578125,with_psu,Central Texas College
+223816,TX,2014,ftfirst_full_time_total,588.0,802.0,214.0,36.394557823129254,with_psu,Central Texas College
+223898,TX,2011,ftfirst_full_time_total,754.0,555.0,-199.0,-26.392572944297083,with_psu,Cisco College
+224110,TX,2013,ftfirst_full_time_total,532.0,971.0,439.0,82.5187969924812,with_psu,North Central Texas College
+224110,TX,2019,ftfirst_full_time_total,917.0,687.0,-230.0,-25.081788440567067,with_psu,North Central Texas College
+224572,TX,2016,ftfirst_full_time_total,698.0,523.0,-175.0,-25.07163323782235,with_psu,Eastfield College
+224572,TX,2019,ftfirst_full_time_total,350.0,668.0,318.0,90.85714285714286,with_psu,Eastfield College
+224615,TX,2014,ftfirst_full_time_total,419.0,308.0,-111.0,-26.49164677804296,with_psu,El Centro College
+224615,TX,2016,ftfirst_full_time_total,307.0,147.0,-160.0,-52.11726384364821,with_psu,El Centro College
+224615,TX,2019,ftfirst_full_time_total,156.0,281.0,125.0,80.12820512820514,with_psu,El Centro College
+225070,TX,2012,ftfirst_full_time_total,675.0,474.0,-201.0,-29.777777777777775,with_psu,Grayson College
+225070,TX,2013,ftfirst_full_time_total,474.0,336.0,-138.0,-29.11392405063291,with_psu,Grayson College
+225070,TX,2014,ftfirst_full_time_total,336.0,614.0,278.0,82.73809523809523,with_psu,Grayson College
+225070,TX,2018,ftfirst_full_time_total,544.0,347.0,-197.0,-36.213235294117645,with_psu,Grayson College
+225308,TX,2011,ftfirst_full_time_total,589.0,859.0,270.0,45.840407470288625,with_psu,Trinity Valley Community College
+225308,TX,2019,ftfirst_full_time_total,724.0,538.0,-186.0,-25.69060773480663,with_psu,Trinity Valley Community College
+225432,TX,2012,ftfirst_full_time_total,921.0,1157.0,236.0,25.624321389793703,with_psu,University of Houston-Downtown
+225432,TX,2019,ftfirst_full_time_total,973.0,1234.0,261.0,26.82425488180884,with_psu,University of Houston-Downtown
+225502,TX,2012,ftfirst_full_time_total,137.0,252.0,115.0,83.94160583941606,with_psu,University of Houston-Victoria
+226019,TX,2016,ftfirst_full_time_total,673.0,911.0,238.0,35.36404160475483,with_psu,Kilgore College
+226116,TX,2011,ftfirst_full_time_total,428.0,193.0,-235.0,-54.90654205607477,with_psu,Lamar State College-Port Arthur
+226134,TX,2017,ftfirst_full_time_total,687.0,890.0,203.0,29.54876273653566,with_psu,Laredo Community College
+226204,TX,2014,ftfirst_full_time_total,445.0,327.0,-118.0,-26.516853932584272,with_psu,Lee College
+226408,TX,2017,ftfirst_full_time_total,194.0,316.0,122.0,62.88659793814433,with_psu,College of the Mainland
+226408,TX,2019,ftfirst_full_time_total,356.0,252.0,-104.0,-29.213483146067414,with_psu,College of the Mainland
+226833,TX,2013,ftfirst_full_time_total,614.0,802.0,188.0,30.618892508143325,with_psu,Midwestern State University
+226930,TX,2011,ftfirst_full_time_total,651.0,820.0,169.0,25.960061443932414,with_psu,Mountain View College
+226930,TX,2016,ftfirst_full_time_total,719.0,500.0,-219.0,-30.45897079276773,with_psu,Mountain View College
+226930,TX,2017,ftfirst_full_time_total,500.0,372.0,-128.0,-25.6,with_psu,Mountain View College
+226930,TX,2019,ftfirst_full_time_total,353.0,642.0,289.0,81.86968838526913,with_psu,Mountain View College
+227182,TX,2013,ftfirst_full_time_total,4951.0,6261.0,1310.0,26.45930115128257,with_psu,Lone Star College System
+227191,TX,2016,ftfirst_full_time_total,567.0,396.0,-171.0,-30.158730158730158,with_psu,North Lake College
+227191,TX,2017,ftfirst_full_time_total,396.0,287.0,-109.0,-27.525252525252526,with_psu,North Lake College
+227191,TX,2019,ftfirst_full_time_total,230.0,422.0,192.0,83.47826086956522,with_psu,North Lake College
+227225,TX,2013,ftfirst_full_time_total,388.0,635.0,247.0,63.65979381443299,with_psu,Northeast Texas Community College
+227225,TX,2015,ftfirst_full_time_total,583.0,370.0,-213.0,-36.53516295025729,with_psu,Northeast Texas Community College
+227225,TX,2016,ftfirst_full_time_total,370.0,484.0,114.0,30.810810810810814,with_psu,Northeast Texas Community College
+227304,TX,2014,ftfirst_full_time_total,397.0,263.0,-134.0,-33.75314861460957,with_psu,Odessa College
+227304,TX,2015,ftfirst_full_time_total,263.0,485.0,222.0,84.4106463878327,with_psu,Odessa College
+227304,TX,2016,ftfirst_full_time_total,485.0,613.0,128.0,26.39175257731959,with_psu,Odessa College
+227377,TX,2015,ftfirst_full_time_total,1185.0,268.0,-917.0,-77.38396624472574,with_psu,Texas Southmost College
+227377,TX,2016,ftfirst_full_time_total,268.0,385.0,117.0,43.656716417910445,with_psu,Texas Southmost College
+227377,TX,2018,ftfirst_full_time_total,397.0,497.0,100.0,25.188916876574307,with_psu,Texas Southmost College
+227377,TX,2019,ftfirst_full_time_total,497.0,801.0,304.0,61.16700201207244,with_psu,Texas Southmost College
+227766,TX,2017,ftfirst_full_time_total,763.0,569.0,-194.0,-25.4259501965924,with_psu,Richland College
+227766,TX,2019,ftfirst_full_time_total,433.0,820.0,387.0,89.37644341801386,with_psu,Richland College
+227854,TX,2012,ftfirst_full_time_total,650.0,470.0,-180.0,-27.692307692307693,with_psu,St Philip's College
+227854,TX,2019,ftfirst_full_time_total,329.0,539.0,210.0,63.829787234042556,with_psu,St Philip's College
+227924,TX,2014,ftfirst_full_time_total,1415.0,1049.0,-366.0,-25.865724381625444,with_psu,San Antonio College
+227924,TX,2015,ftfirst_full_time_total,1049.0,621.0,-428.0,-40.80076263107721,with_psu,San Antonio College
+227924,TX,2019,ftfirst_full_time_total,976.0,1549.0,573.0,58.709016393442624,with_psu,San Antonio College
+227979,TX,2019,ftfirst_full_time_total,2431.0,3297.0,866.0,35.623200329082685,with_psu,San Jacinto Community College
+228316,TX,2014,ftfirst_full_time_total,514.0,795.0,281.0,54.6692607003891,with_psu,Southwest Texas Junior College
+228501,TX,2012,ftfirst_full_time_total,335.0,232.0,-103.0,-30.74626865671642,with_psu,Sul Ross State University
+228608,TX,2012,ftfirst_full_time_total,460.0,310.0,-150.0,-32.608695652173914,with_psu,Temple College
+228699,TX,2012,ftfirst_full_time_total,613.0,455.0,-158.0,-25.774877650897228,with_psu,Texarkana College
+228723,TX,2013,ftfirst_full_time_total,7174.0,9030.0,1856.0,25.871201561193196,with_psu,Texas A & M University-College Station
+228787,TX,2011,ftfirst_full_time_total,1346.0,1761.0,415.0,30.832095096582467,with_psu,The University of Texas at Dallas
+228787,TX,2013,ftfirst_full_time_total,1522.0,2193.0,671.0,44.086727989487514,with_psu,The University of Texas at Dallas
+228802,TX,2018,ftfirst_full_time_total,650.0,824.0,174.0,26.769230769230766,with_psu,The University of Texas at Tyler
+229027,TX,2014,ftfirst_full_time_total,3559.0,4948.0,1389.0,39.0278168024726,with_psu,The University of Texas at San Antonio
+229063,TX,2014,ftfirst_full_time_total,1057.0,1434.0,377.0,35.66698202459792,with_psu,Texas Southern University
+229063,TX,2017,ftfirst_full_time_total,1219.0,1755.0,536.0,43.970467596390485,with_psu,Texas Southern University
+229540,TX,2011,ftfirst_full_time_total,366.0,601.0,235.0,64.20765027322405,with_psu,Victoria College
+230010,UT,2017,ftfirst_full_time_total,85.0,234.0,149.0,175.2941176470588,with_psu,Bridgerland Applied Technology College
+230010,UT,2018,ftfirst_full_time_total,234.0,106.0,-128.0,-54.700854700854705,with_psu,Bridgerland Applied Technology College
+230171,UT,2016,ftfirst_full_time_total,1441.0,1903.0,462.0,32.06106870229007,with_psu,Dixie State University
+230746,UT,2011,ftfirst_full_time_total,2299.0,1561.0,-738.0,-32.100913440626364,with_psu,Salt Lake Community College
+230746,UT,2015,ftfirst_full_time_total,1206.0,1963.0,757.0,62.76948590381426,with_psu,Salt Lake Community College
+230913,VT,2018,ftfirst_full_time_total,213.0,399.0,186.0,87.32394366197182,with_psu,Johnson State College
+232788,VA,2012,ftfirst_full_time_total,504.0,373.0,-131.0,-25.992063492063494,with_psu,Mountain Empire Community College
+232867,VA,2013,ftfirst_full_time_total,370.0,477.0,107.0,28.91891891891892,with_psu,New River Community College
+232937,VA,2014,ftfirst_full_time_total,797.0,557.0,-240.0,-30.112923462986195,with_psu,Norfolk State University
+232937,VA,2016,ftfirst_full_time_total,459.0,1016.0,557.0,121.35076252723312,with_psu,Norfolk State University
+233019,VA,2013,ftfirst_full_time_total,392.0,542.0,150.0,38.265306122448976,with_psu,Patrick Henry Community College
+233019,VA,2014,ftfirst_full_time_total,542.0,366.0,-176.0,-32.47232472324723,with_psu,Patrick Henry Community College
+233338,VA,2015,ftfirst_full_time_total,427.0,534.0,107.0,25.05854800936768,with_psu,Richard Bland College of William and Mary
+233639,VA,2015,ftfirst_full_time_total,377.0,273.0,-104.0,-27.586206896551722,with_psu,Southside Virginia Community College
+233648,VA,2019,ftfirst_full_time_total,341.0,443.0,102.0,29.91202346041056,with_psu,Southwest Virginia Community College
+233949,VA,2013,ftfirst_full_time_total,844.0,1056.0,212.0,25.118483412322274,with_psu,Virginia Western Community College
+234155,VA,2016,ftfirst_full_time_total,765.0,1026.0,261.0,34.11764705882353,with_psu,Virginia State University
+234669,WA,2013,ftfirst_full_time_total,531.0,679.0,148.0,27.87193973634652,with_psu,Bellevue College
+234669,WA,2014,ftfirst_full_time_total,679.0,502.0,-177.0,-26.06774668630339,with_psu,Bellevue College
+234669,WA,2017,ftfirst_full_time_total,446.0,812.0,366.0,82.0627802690583,with_psu,Bellevue College
+234933,WA,2011,ftfirst_full_time_total,632.0,965.0,333.0,52.68987341772152,with_psu,Clark College
+234933,WA,2013,ftfirst_full_time_total,1118.0,819.0,-299.0,-26.744186046511626,with_psu,Clark College
+234933,WA,2019,ftfirst_full_time_total,973.0,1529.0,556.0,57.14285714285714,with_psu,Clark College
+235167,WA,2018,ftfirst_full_time_total,509.0,302.0,-207.0,-40.66797642436149,with_psu,The Evergreen State College
+235334,WA,2013,ftfirst_full_time_total,110.0,246.0,136.0,123.63636363636363,with_psu,Grays Harbor College
+235431,WA,2012,ftfirst_full_time_total,442.0,287.0,-155.0,-35.06787330316742,with_psu,Highline College
+236638,WA,2019,ftfirst_full_time_total,407.0,571.0,164.0,40.2948402948403,with_psu,Skagit Valley College
+236692,WA,2015,ftfirst_full_time_total,684.0,1041.0,357.0,52.19298245614035,with_psu,Spokane Community College
+236692,WA,2019,ftfirst_full_time_total,792.0,1014.0,222.0,28.030303030303028,with_psu,Spokane Community College
+236708,WA,2015,ftfirst_full_time_total,925.0,1232.0,307.0,33.189189189189186,with_psu,Spokane Falls Community College
+236753,WA,2013,ftfirst_full_time_total,385.0,529.0,144.0,37.4025974025974,with_psu,Tacoma Community College
+236753,WA,2015,ftfirst_full_time_total,503.0,1041.0,538.0,106.95825049701789,with_psu,Tacoma Community College
+236887,WA,2013,ftfirst_full_time_total,299.0,454.0,155.0,51.83946488294314,with_psu,Walla Walla Community College
+236939,WA,2011,ftfirst_full_time_total,3241.0,4401.0,1160.0,35.79142240049367,with_psu,Washington State University
+237109,WA,2018,ftfirst_full_time_total,308.0,451.0,143.0,46.42857142857143,with_psu,Yakima Valley College
+237686,WV,2014,ftfirst_full_time_total,456.0,288.0,-168.0,-36.84210526315789,with_psu,West Virginia University at Parkersburg
+237899,WV,2013,ftfirst_full_time_total,284.0,403.0,119.0,41.901408450704224,with_psu,West Virginia State University
+237950,WV,2013,ftfirst_full_time_total,190.0,298.0,108.0,56.84210526315789,with_psu,West Virginia University Institute of Technology
+238014,WV,2012,ftfirst_full_time_total,377.0,275.0,-102.0,-27.055702917771885,with_psu,West Virginia Northern Community College
+239008,WI,2014,ftfirst_full_time_total,226.0,114.0,-112.0,-49.557522123893804,with_psu,Lakeshore Technical College
+239248,WI,2014,ftfirst_full_time_total,897.0,655.0,-242.0,-26.978818283166113,with_psu,Milwaukee Area Technical College
+239248,WI,2016,ftfirst_full_time_total,568.0,1347.0,779.0,137.14788732394365,with_psu,Milwaukee Area Technical College
+239372,WI,2011,ftfirst_full_time_total,426.0,152.0,-274.0,-64.31924882629107,with_psu,Moraine Park Technical College
+240116,WI,2014,ftfirst_full_time_total,891.0,543.0,-348.0,-39.05723905723906,with_psu,Chippewa Valley Technical College
+240125,WI,2011,ftfirst_full_time_total,428.0,308.0,-120.0,-28.037383177570092,with_psu,Waukesha County Technical College
+240170,WI,2014,ftfirst_full_time_total,588.0,819.0,231.0,39.285714285714285,with_psu,Western Technical College
+240170,WI,2015,ftfirst_full_time_total,819.0,528.0,-291.0,-35.53113553113553,with_psu,Western Technical College
+240170,WI,2018,ftfirst_full_time_total,480.0,630.0,150.0,31.25,with_psu,Western Technical College
+240277,WI,2018,ftfirst_full_time_total,938.0,1207.0,269.0,28.678038379530918,with_psu,University of Wisconsin-Green Bay
+240365,WI,2018,ftfirst_full_time_total,1501.0,2308.0,807.0,53.76415722851432,with_psu,University of Wisconsin-Oshkosh
+240505,WY,2018,ftfirst_full_time_total,536.0,331.0,-205.0,-38.24626865671642,with_psu,Casper College
+240505,WY,2019,ftfirst_full_time_total,331.0,564.0,233.0,70.39274924471299,with_psu,Casper College
+240620,WY,2015,ftfirst_full_time_total,347.0,485.0,138.0,39.76945244956772,with_psu,Laramie County Community College
+240657,WY,2011,ftfirst_full_time_total,514.0,375.0,-139.0,-27.042801556420233,with_psu,Northwest College
+240657,WY,2016,ftfirst_full_time_total,304.0,410.0,106.0,34.868421052631575,with_psu,Northwest College
+240693,WY,2011,ftfirst_full_time_total,242.0,374.0,132.0,54.54545454545454,with_psu,Western Wyoming Community College
+240693,WY,2015,ftfirst_full_time_total,330.0,166.0,-164.0,-49.696969696969695,with_psu,Western Wyoming Community College
+240693,WY,2017,ftfirst_full_time_total,195.0,462.0,267.0,136.92307692307693,with_psu,Western Wyoming Community College
+244437,GA,2012,ftfirst_full_time_total,3369.0,2350.0,-1019.0,-30.246363906203623,with_psu,Georgia State University-Perimeter College
+244437,GA,2017,ftfirst_full_time_total,1726.0,2178.0,452.0,26.187717265353417,with_psu,Georgia State University-Perimeter College
+244446,GA,2011,ftfirst_full_time_total,385.0,140.0,-245.0,-63.63636363636363,with_psu,Georgia Piedmont Technical College
+244446,GA,2014,ftfirst_full_time_total,281.0,168.0,-113.0,-40.213523131672595,with_psu,Georgia Piedmont Technical College
+246354,TX,2012,ftfirst_full_time_total,482.0,339.0,-143.0,-29.66804979253112,with_psu,Palo Alto College
+246354,TX,2017,ftfirst_full_time_total,494.0,670.0,176.0,35.62753036437247,with_psu,Palo Alto College
+246354,TX,2019,ftfirst_full_time_total,713.0,948.0,235.0,32.959326788218796,with_psu,Palo Alto College
+246813,GA,2011,ftfirst_full_time_total,445.0,279.0,-166.0,-37.30337078651685,with_psu,Athens Technical College
+246813,GA,2019,ftfirst_full_time_total,288.0,148.0,-140.0,-48.61111111111111,with_psu,Athens Technical College
+248925,TN,2018,ftfirst_full_time_total,293.0,571.0,278.0,94.88054607508532,with_psu,Tennessee College of Applied Technology Nashville
+248925,TN,2019,ftfirst_full_time_total,571.0,89.0,-482.0,-84.41330998248687,with_psu,Tennessee College of Applied Technology Nashville
+363165,OK,2012,ftfirst_full_time_total,272.0,81.0,-191.0,-70.22058823529412,with_psu,Metro Technology Centers
+364016,AZ,2011,ftfirst_full_time_total,681.0,859.0,178.0,26.138032305433185,with_psu,Paradise Valley Community College
+364016,AZ,2017,ftfirst_full_time_total,753.0,518.0,-235.0,-31.208499335989377,with_psu,Paradise Valley Community College
+364025,AZ,2017,ftfirst_full_time_total,1226.0,793.0,-433.0,-35.31810766721044,with_psu,Chandler-Gilbert Community College
+366465,GA,2011,ftfirst_full_time_total,373.0,126.0,-247.0,-66.21983914209115,with_psu,Ogeechee Technical College
+366711,CA,2013,ftfirst_full_time_total,1633.0,2100.0,467.0,28.597672994488672,with_psu,California State University-San Marcos
+368911,GA,2011,ftfirst_full_time_total,196.0,90.0,-106.0,-54.08163265306123,with_psu,Southeastern Technical College
+369419,FL,2012,ftfirst_full_time_total,313.0,463.0,150.0,47.92332268370607,with_psu,Erwin Technical College
+369419,FL,2013,ftfirst_full_time_total,463.0,703.0,240.0,51.83585313174947,with_psu,Erwin Technical College
+369419,FL,2014,ftfirst_full_time_total,703.0,349.0,-354.0,-50.355618776671406,with_psu,Erwin Technical College
+369419,FL,2015,ftfirst_full_time_total,349.0,590.0,241.0,69.05444126074498,with_psu,Erwin Technical College
+369419,FL,2016,ftfirst_full_time_total,590.0,760.0,170.0,28.8135593220339,with_psu,Erwin Technical College
+377555,WA,2011,ftfirst_full_time_total,391.0,519.0,128.0,32.73657289002558,with_psu,University of Washington-Bothell Campus
+377564,WA,2012,ftfirst_full_time_total,219.0,324.0,105.0,47.94520547945205,with_psu,University of Washington-Tacoma Campus
+383084,CA,2014,ftfirst_full_time_total,942.0,1293.0,351.0,37.261146496815286,with_psu,Hacienda La Puente Adult Education
+383084,CA,2018,ftfirst_full_time_total,1645.0,544.0,-1101.0,-66.93009118541033,with_psu,Hacienda La Puente Adult Education
+384342,IL,2015,ftfirst_full_time_total,566.0,383.0,-183.0,-32.332155477031804,with_psu,Heartland Community College
+384342,IL,2016,ftfirst_full_time_total,383.0,595.0,212.0,55.35248041775457,with_psu,Heartland Community College
+403487,IL,2011,ftfirst_full_time_total,84.0,235.0,151.0,179.76190476190476,with_psu,Wabash Valley College
+404426,AZ,2011,ftfirst_full_time_total,448.0,334.0,-114.0,-25.44642857142857,with_psu,Coconino Community College
+404426,AZ,2017,ftfirst_full_time_total,352.0,239.0,-113.0,-32.10227272727273,with_psu,Coconino Community College
+407009,AZ,2017,ftfirst_full_time_total,386.0,520.0,134.0,34.715025906735754,with_psu,Arizona State University-West
+407009,AZ,2018,ftfirst_full_time_total,520.0,660.0,140.0,26.923076923076923,with_psu,Arizona State University-West
+407832,OH,2013,ftfirst_full_time_total,67.0,177.0,110.0,164.17910447761196,with_psu,Warren County Career Center
+409698,CA,2014,ftfirst_full_time_total,862.0,1295.0,433.0,50.232018561484914,with_psu,California State University-Monterey Bay
+413802,CA,2012,ftfirst_full_time_total,243.0,64.0,-179.0,-73.66255144032921,with_psu,East San Gabriel Valley Regional Occupational Program
+418250,OH,2011,ftfirst_full_time_total,377.0,188.0,-189.0,-50.132625994694955,with_psu,Washington County Career Center-Adult Technical Training
+418250,OH,2012,ftfirst_full_time_total,188.0,81.0,-107.0,-56.91489361702128,with_psu,Washington County Career Center-Adult Technical Training
+418250,OH,2014,ftfirst_full_time_total,144.0,28.0,-116.0,-80.55555555555556,with_psu,Washington County Career Center-Adult Technical Training
+418296,OK,2018,ftfirst_full_time_total,77.0,219.0,142.0,184.41558441558442,with_psu,Indian Capital Technology Center-Muskogee
+418296,OK,2019,ftfirst_full_time_total,219.0,350.0,131.0,59.817351598173516,with_psu,Indian Capital Technology Center-Muskogee
+419226,FL,2011,ftfirst_full_time_total,546.0,224.0,-322.0,-58.97435897435898,with_psu,Marion Technical College
+419226,FL,2012,ftfirst_full_time_total,224.0,115.0,-109.0,-48.660714285714285,with_psu,Marion Technical College
+419226,FL,2016,ftfirst_full_time_total,183.0,285.0,102.0,55.73770491803278,with_psu,Marion Technical College
+420398,TX,2015,ftfirst_full_time_total,1019.0,1308.0,289.0,28.361138370951917,with_psu,Northwest Vista College
+420398,TX,2019,ftfirst_full_time_total,1307.0,1897.0,590.0,45.141545524101,with_psu,Northwest Vista College
+420574,AZ,2014,ftfirst_full_time_total,395.0,526.0,131.0,33.164556962025316,with_psu,Arizona State University-Polytechnic
+434061,LA,2014,ftfirst_full_time_total,779.0,1133.0,354.0,45.442875481386395,with_psu,South Louisiana Community College
+434061,LA,2015,ftfirst_full_time_total,1133.0,1502.0,369.0,32.568402471315096,with_psu,South Louisiana Community College
+434061,LA,2016,ftfirst_full_time_total,1502.0,1023.0,-479.0,-31.89081225033289,with_psu,South Louisiana Community College
+436304,LA,2018,ftfirst_full_time_total,350.0,489.0,139.0,39.714285714285715,with_psu,River Parishes Community College
+436818,CT,2017,ftfirst_full_time_total,690.0,306.0,-384.0,-55.65217391304348,with_psu,University of Connecticut-Tri-Campus
+436836,CT,2014,ftfirst_full_time_total,222.0,331.0,109.0,49.0990990990991,with_psu,University of Connecticut-Stamford
+436836,CT,2017,ftfirst_full_time_total,358.0,549.0,191.0,53.351955307262564,with_psu,University of Connecticut-Stamford
+437103,LA,2015,ftfirst_full_time_total,1399.0,974.0,-425.0,-30.378842030021442,with_psu,Baton Rouge Community College
+441760,TX,2012,ftfirst_full_time_total,733.0,500.0,-233.0,-31.78717598908595,with_psu,Lamar Institute of Technology
+441760,TX,2016,ftfirst_full_time_total,375.0,475.0,100.0,26.666666666666668,with_psu,Lamar Institute of Technology
+441900,NV,2017,ftfirst_full_time_total,305.0,495.0,190.0,62.295081967213115,with_psu,Nevada State College
+443492,WV,2014,ftfirst_full_time_total,503.0,374.0,-129.0,-25.646123260437374,with_psu,Pierpont Community and Technical College
+447582,WV,2014,ftfirst_full_time_total,575.0,407.0,-168.0,-29.217391304347828,with_psu,New River Community and Technical College
+448840,FL,2015,ftfirst_full_time_total,438.0,585.0,147.0,33.56164383561644,with_psu,University of South Florida-St Petersburg
+448840,FL,2019,ftfirst_full_time_total,536.0,314.0,-222.0,-41.417910447761194,with_psu,University of South Florida-St Petersburg
+455114,ID,2014,ftfirst_full_time_total,829.0,585.0,-244.0,-29.43305186972256,with_psu,College of Western Idaho
+455114,ID,2019,ftfirst_full_time_total,719.0,984.0,265.0,36.8567454798331,with_psu,College of Western Idaho
+455512,CA,2019,ftfirst_full_time_total,262.0,395.0,133.0,50.76335877862596,with_psu,Woodland Community College
+459949,TX,2019,ftfirst_full_time_total,473.0,664.0,191.0,40.38054968287527,with_psu,Texas A&M University-San Antonio
+460394,CA,2013,ftfirst_full_time_total,287.0,396.0,109.0,37.97909407665505,with_psu,Moreno Valley College
+460394,CA,2017,ftfirst_full_time_total,570.0,714.0,144.0,25.263157894736842,with_psu,Moreno Valley College
+460464,CA,2011,ftfirst_full_time_total,608.0,454.0,-154.0,-25.32894736842105,with_psu,Norco College
+460464,CA,2013,ftfirst_full_time_total,476.0,631.0,155.0,32.563025210084035,with_psu,Norco College
+482158,GA,2018,ftfirst_full_time_total,1086.0,1358.0,272.0,25.04604051565378,with_psu,Middle Georgia State University
+482936,FL,2017,ftfirst_full_time_total,459.0,316.0,-143.0,-31.154684095860567,with_psu,Florida Polytechnic University
+483045,GA,2014,ftfirst_full_time_total,848.0,627.0,-221.0,-26.06132075471698,with_psu,Central Georgia Technical College
+483124,AZ,2019,ftfirst_full_time_total,1043.0,755.0,-288.0,-27.612655800575265,with_psu,Arizona State University-Skysong
+483212,LA,2015,ftfirst_full_time_total,653.0,414.0,-239.0,-36.60030627871363,with_psu,Louisiana Delta Community College
+483212,LA,2017,ftfirst_full_time_total,456.0,602.0,146.0,32.01754385964912,with_psu,Louisiana Delta Community College
+484473,FL,2015,ftfirst_full_time_total,8.0,246.0,238.0,2975.0,with_psu,University of Florida-Online
+484473,FL,2016,ftfirst_full_time_total,246.0,402.0,156.0,63.41463414634146,with_psu,University of Florida-Online
+484473,FL,2019,ftfirst_full_time_total,470.0,688.0,218.0,46.38297872340426,with_psu,University of Florida-Online
+484905,TX,2019,ftfirst_full_time_total,352.0,791.0,439.0,124.71590909090908,with_psu,University of North Texas at Dallas
+485351,FL,2016,ftfirst_full_time_total,269.0,421.0,152.0,56.50557620817844,with_psu,Fred D. Learey Technical College
+485351,FL,2017,ftfirst_full_time_total,421.0,76.0,-345.0,-81.94774346793349,with_psu,Fred D. Learey Technical College
+486840,GA,2019,ftfirst_full_time_total,4657.0,6118.0,1461.0,31.372127979385873,with_psu,Kennesaw State University
+487320,TX,2016,ftfirst_full_time_total,1044.0,1656.0,612.0,58.620689655172406,with_psu,Texas State Technical College
+487320,TX,2017,ftfirst_full_time_total,1656.0,1230.0,-426.0,-25.724637681159418,with_psu,Texas State Technical College
+488730,TX,2018,ftfirst_full_time_total,248.0,554.0,306.0,123.38709677419355,with_psu,Northeast Lakeview College
+488730,TX,2019,ftfirst_full_time_total,554.0,802.0,248.0,44.765342960288805,with_psu,Northeast Lakeview College
+488934,OK,2017,ftfirst_full_time_total,182.0,290.0,108.0,59.34065934065934,with_psu,Tulsa Technology Center
+488934,OK,2018,ftfirst_full_time_total,290.0,107.0,-183.0,-63.10344827586207,with_psu,Tulsa Technology Center

@@ -1,0 +1,1762 @@
+unitid,instnm,stabbr,year,ug_full_time_total,specification
+123493,Charles A Jones Career and Education Center,CA,2010,1164.0,with_psu
+123493,Charles A Jones Career and Education Center,CA,2011,1108.0,with_psu
+123493,Charles A Jones Career and Education Center,CA,2012,910.0,with_psu
+123493,Charles A Jones Career and Education Center,CA,2013,869.0,with_psu
+123493,Charles A Jones Career and Education Center,CA,2014,594.0,with_psu
+123493,Charles A Jones Career and Education Center,CA,2015,489.0,with_psu
+123493,Charles A Jones Career and Education Center,CA,2016,309.0,with_psu
+123493,Charles A Jones Career and Education Center,CA,2017,347.0,with_psu
+123493,Charles A Jones Career and Education Center,CA,2018,281.0,with_psu
+123493,Charles A Jones Career and Education Center,CA,2019,243.0,with_psu
+126915,Delta Montrose Technical College,CO,2010,97.0,with_psu
+126915,Delta Montrose Technical College,CO,2011,108.0,with_psu
+126915,Delta Montrose Technical College,CO,2012,99.0,with_psu
+126915,Delta Montrose Technical College,CO,2013,129.0,with_psu
+126915,Delta Montrose Technical College,CO,2014,120.0,with_psu
+126915,Delta Montrose Technical College,CO,2015,112.0,with_psu
+126915,Delta Montrose Technical College,CO,2016,125.0,with_psu
+126915,Delta Montrose Technical College,CO,2017,102.0,with_psu
+126915,Delta Montrose Technical College,CO,2018,112.0,with_psu
+126915,Delta Montrose Technical College,CO,2019,81.0,with_psu
+132374,Atlantic Technical College,FL,2010,925.0,with_psu
+132374,Atlantic Technical College,FL,2011,986.0,with_psu
+132374,Atlantic Technical College,FL,2012,875.0,with_psu
+132374,Atlantic Technical College,FL,2013,902.0,with_psu
+132374,Atlantic Technical College,FL,2014,2599.0,with_psu
+132374,Atlantic Technical College,FL,2015,3132.0,with_psu
+132374,Atlantic Technical College,FL,2016,2737.0,with_psu
+132374,Atlantic Technical College,FL,2017,3907.0,with_psu
+132374,Atlantic Technical College,FL,2018,3991.0,with_psu
+132374,Atlantic Technical College,FL,2019,3888.0,with_psu
+132675,Bradford-Union Technical Center,FL,2010,137.0,with_psu
+132675,Bradford-Union Technical Center,FL,2011,130.0,with_psu
+132675,Bradford-Union Technical Center,FL,2012,119.0,with_psu
+132675,Bradford-Union Technical Center,FL,2013,120.0,with_psu
+132675,Bradford-Union Technical Center,FL,2014,59.0,with_psu
+132675,Bradford-Union Technical Center,FL,2015,184.0,with_psu
+132675,Bradford-Union Technical Center,FL,2016,142.0,with_psu
+132675,Bradford-Union Technical Center,FL,2017,65.0,with_psu
+132675,Bradford-Union Technical Center,FL,2018,27.0,with_psu
+132675,Bradford-Union Technical Center,FL,2019,88.0,with_psu
+133155,Lorenzo Walker Technical College,FL,2010,405.0,with_psu
+133155,Lorenzo Walker Technical College,FL,2011,417.0,with_psu
+133155,Lorenzo Walker Technical College,FL,2012,324.0,with_psu
+133155,Lorenzo Walker Technical College,FL,2013,307.0,with_psu
+133155,Lorenzo Walker Technical College,FL,2014,407.0,with_psu
+133155,Lorenzo Walker Technical College,FL,2015,386.0,with_psu
+133155,Lorenzo Walker Technical College,FL,2016,323.0,with_psu
+133155,Lorenzo Walker Technical College,FL,2017,358.0,with_psu
+133155,Lorenzo Walker Technical College,FL,2018,445.0,with_psu
+133155,Lorenzo Walker Technical College,FL,2019,443.0,with_psu
+134291,George Stone Technical Center,FL,2010,612.0,with_psu
+134291,George Stone Technical Center,FL,2011,503.0,with_psu
+134291,George Stone Technical Center,FL,2012,486.0,with_psu
+134291,George Stone Technical Center,FL,2013,556.0,with_psu
+134291,George Stone Technical Center,FL,2014,362.0,with_psu
+134291,George Stone Technical Center,FL,2015,524.0,with_psu
+134291,George Stone Technical Center,FL,2016,440.0,with_psu
+134291,George Stone Technical Center,FL,2017,465.0,with_psu
+134291,George Stone Technical Center,FL,2018,489.0,with_psu
+134291,George Stone Technical Center,FL,2019,621.0,with_psu
+134307,George T Baker Aviation Technical College,FL,2012,330.0,with_psu
+134307,George T Baker Aviation Technical College,FL,2013,321.0,with_psu
+134307,George T Baker Aviation Technical College,FL,2014,280.0,with_psu
+134307,George T Baker Aviation Technical College,FL,2015,298.0,with_psu
+134307,George T Baker Aviation Technical College,FL,2016,282.0,with_psu
+134307,George T Baker Aviation Technical College,FL,2017,230.0,with_psu
+134307,George T Baker Aviation Technical College,FL,2018,243.0,with_psu
+134307,George T Baker Aviation Technical College,FL,2019,260.0,with_psu
+135267,Fort Myers Technical College,FL,2010,783.0,with_psu
+135267,Fort Myers Technical College,FL,2011,677.0,with_psu
+135267,Fort Myers Technical College,FL,2012,666.0,with_psu
+135267,Fort Myers Technical College,FL,2013,705.0,with_psu
+135267,Fort Myers Technical College,FL,2014,630.0,with_psu
+135267,Fort Myers Technical College,FL,2015,671.0,with_psu
+135267,Fort Myers Technical College,FL,2016,707.0,with_psu
+135267,Fort Myers Technical College,FL,2017,1072.0,with_psu
+135267,Fort Myers Technical College,FL,2018,1084.0,with_psu
+135267,Fort Myers Technical College,FL,2019,728.0,with_psu
+135294,Lindsey Hopkins Technical College,FL,2010,411.0,with_psu
+135294,Lindsey Hopkins Technical College,FL,2011,469.0,with_psu
+135294,Lindsey Hopkins Technical College,FL,2012,526.0,with_psu
+135294,Lindsey Hopkins Technical College,FL,2013,574.0,with_psu
+135294,Lindsey Hopkins Technical College,FL,2014,435.0,with_psu
+135294,Lindsey Hopkins Technical College,FL,2015,592.0,with_psu
+135294,Lindsey Hopkins Technical College,FL,2016,377.0,with_psu
+135294,Lindsey Hopkins Technical College,FL,2017,330.0,with_psu
+135294,Lindsey Hopkins Technical College,FL,2018,304.0,with_psu
+135294,Lindsey Hopkins Technical College,FL,2019,515.0,with_psu
+135407,Manatee Technical College,FL,2010,867.0,with_psu
+135407,Manatee Technical College,FL,2011,1149.0,with_psu
+135407,Manatee Technical College,FL,2012,1071.0,with_psu
+135407,Manatee Technical College,FL,2013,1249.0,with_psu
+135407,Manatee Technical College,FL,2014,700.0,with_psu
+135407,Manatee Technical College,FL,2015,771.0,with_psu
+135407,Manatee Technical College,FL,2016,679.0,with_psu
+135407,Manatee Technical College,FL,2017,680.0,with_psu
+135407,Manatee Technical College,FL,2018,860.0,with_psu
+135407,Manatee Technical College,FL,2019,867.0,with_psu
+135647,Miami Lakes Educational Center and Technical College,FL,2010,1112.0,with_psu
+135647,Miami Lakes Educational Center and Technical College,FL,2011,1111.0,with_psu
+135647,Miami Lakes Educational Center and Technical College,FL,2012,1051.0,with_psu
+135647,Miami Lakes Educational Center and Technical College,FL,2013,747.0,with_psu
+135647,Miami Lakes Educational Center and Technical College,FL,2014,732.0,with_psu
+135647,Miami Lakes Educational Center and Technical College,FL,2015,523.0,with_psu
+135647,Miami Lakes Educational Center and Technical College,FL,2016,348.0,with_psu
+135647,Miami Lakes Educational Center and Technical College,FL,2017,225.0,with_psu
+135647,Miami Lakes Educational Center and Technical College,FL,2018,241.0,with_psu
+135647,Miami Lakes Educational Center and Technical College,FL,2019,727.0,with_psu
+135735,Orange Technical College-Mid Florida Campus,FL,2010,1272.0,with_psu
+135735,Orange Technical College-Mid Florida Campus,FL,2011,1281.0,with_psu
+135735,Orange Technical College-Mid Florida Campus,FL,2012,1088.0,with_psu
+135735,Orange Technical College-Mid Florida Campus,FL,2013,1289.0,with_psu
+135735,Orange Technical College-Mid Florida Campus,FL,2014,1186.0,with_psu
+135735,Orange Technical College-Mid Florida Campus,FL,2015,1019.0,with_psu
+135735,Orange Technical College-Mid Florida Campus,FL,2016,1206.0,with_psu
+135735,Orange Technical College-Mid Florida Campus,FL,2017,931.0,with_psu
+135735,Orange Technical College-Mid Florida Campus,FL,2018,1006.0,with_psu
+135735,Orange Technical College-Mid Florida Campus,FL,2019,500.0,with_psu
+136303,Orange Technical College-Orlando Campus,FL,2010,529.0,with_psu
+136303,Orange Technical College-Orlando Campus,FL,2011,391.0,with_psu
+136303,Orange Technical College-Orlando Campus,FL,2012,362.0,with_psu
+136303,Orange Technical College-Orlando Campus,FL,2013,225.0,with_psu
+136303,Orange Technical College-Orlando Campus,FL,2014,238.0,with_psu
+136303,Orange Technical College-Orlando Campus,FL,2015,364.0,with_psu
+136303,Orange Technical College-Orlando Campus,FL,2016,459.0,with_psu
+136303,Orange Technical College-Orlando Campus,FL,2017,159.0,with_psu
+136303,Orange Technical College-Orlando Campus,FL,2018,227.0,with_psu
+136303,Orange Technical College-Orlando Campus,FL,2019,133.0,with_psu
+136491,Pinellas Technical College-Clearwater,FL,2010,1026.0,with_psu
+136491,Pinellas Technical College-Clearwater,FL,2011,1453.0,with_psu
+136491,Pinellas Technical College-Clearwater,FL,2012,1183.0,with_psu
+136491,Pinellas Technical College-Clearwater,FL,2013,1024.0,with_psu
+136491,Pinellas Technical College-Clearwater,FL,2014,1122.0,with_psu
+136491,Pinellas Technical College-Clearwater,FL,2015,644.0,with_psu
+136491,Pinellas Technical College-Clearwater,FL,2016,633.0,with_psu
+136491,Pinellas Technical College-Clearwater,FL,2017,372.0,with_psu
+136491,Pinellas Technical College-Clearwater,FL,2018,445.0,with_psu
+136491,Pinellas Technical College-Clearwater,FL,2019,534.0,with_psu
+136659,Radford M Locklin Technical Center,FL,2013,157.0,with_psu
+136659,Radford M Locklin Technical Center,FL,2014,201.0,with_psu
+136659,Radford M Locklin Technical Center,FL,2015,182.0,with_psu
+136659,Radford M Locklin Technical Center,FL,2016,189.0,with_psu
+136659,Radford M Locklin Technical Center,FL,2017,172.0,with_psu
+136659,Radford M Locklin Technical Center,FL,2018,170.0,with_psu
+136659,Radford M Locklin Technical Center,FL,2019,197.0,with_psu
+136826,Robert Morgan Educational Center and Technical College,FL,2010,502.0,with_psu
+136826,Robert Morgan Educational Center and Technical College,FL,2011,574.0,with_psu
+136826,Robert Morgan Educational Center and Technical College,FL,2012,261.0,with_psu
+136826,Robert Morgan Educational Center and Technical College,FL,2013,572.0,with_psu
+136826,Robert Morgan Educational Center and Technical College,FL,2014,445.0,with_psu
+136826,Robert Morgan Educational Center and Technical College,FL,2015,475.0,with_psu
+136826,Robert Morgan Educational Center and Technical College,FL,2016,449.0,with_psu
+136826,Robert Morgan Educational Center and Technical College,FL,2017,465.0,with_psu
+136826,Robert Morgan Educational Center and Technical College,FL,2018,451.0,with_psu
+136826,Robert Morgan Educational Center and Technical College,FL,2019,316.0,with_psu
+137087,Pinellas Technical College-St. Petersburg,FL,2010,2219.0,with_psu
+137087,Pinellas Technical College-St. Petersburg,FL,2011,1391.0,with_psu
+137087,Pinellas Technical College-St. Petersburg,FL,2012,988.0,with_psu
+137087,Pinellas Technical College-St. Petersburg,FL,2013,1116.0,with_psu
+137087,Pinellas Technical College-St. Petersburg,FL,2014,1134.0,with_psu
+137087,Pinellas Technical College-St. Petersburg,FL,2015,650.0,with_psu
+137087,Pinellas Technical College-St. Petersburg,FL,2016,682.0,with_psu
+137087,Pinellas Technical College-St. Petersburg,FL,2017,706.0,with_psu
+137087,Pinellas Technical College-St. Petersburg,FL,2018,398.0,with_psu
+137087,Pinellas Technical College-St. Petersburg,FL,2019,639.0,with_psu
+137245,Sheridan Technical College,FL,2010,1370.0,with_psu
+137245,Sheridan Technical College,FL,2011,1224.0,with_psu
+137245,Sheridan Technical College,FL,2012,1115.0,with_psu
+137245,Sheridan Technical College,FL,2013,1244.0,with_psu
+137245,Sheridan Technical College,FL,2014,1465.0,with_psu
+137245,Sheridan Technical College,FL,2015,1553.0,with_psu
+137245,Sheridan Technical College,FL,2016,1612.0,with_psu
+137245,Sheridan Technical College,FL,2017,1797.0,with_psu
+137245,Sheridan Technical College,FL,2018,1801.0,with_psu
+137245,Sheridan Technical College,FL,2019,1833.0,with_psu
+137713,RIVEROAK Technical College,FL,2010,94.0,with_psu
+137713,RIVEROAK Technical College,FL,2011,95.0,with_psu
+137713,RIVEROAK Technical College,FL,2012,91.0,with_psu
+137713,RIVEROAK Technical College,FL,2013,105.0,with_psu
+137713,RIVEROAK Technical College,FL,2014,107.0,with_psu
+137713,RIVEROAK Technical College,FL,2015,115.0,with_psu
+137713,RIVEROAK Technical College,FL,2016,115.0,with_psu
+137713,RIVEROAK Technical College,FL,2017,116.0,with_psu
+137713,RIVEROAK Technical College,FL,2018,117.0,with_psu
+137713,RIVEROAK Technical College,FL,2019,114.0,with_psu
+137865,Tom P Haney Technical Center,FL,2010,423.0,with_psu
+137865,Tom P Haney Technical Center,FL,2011,401.0,with_psu
+137865,Tom P Haney Technical Center,FL,2012,353.0,with_psu
+137865,Tom P Haney Technical Center,FL,2013,385.0,with_psu
+137865,Tom P Haney Technical Center,FL,2014,326.0,with_psu
+137865,Tom P Haney Technical Center,FL,2015,395.0,with_psu
+137865,Tom P Haney Technical Center,FL,2016,339.0,with_psu
+137865,Tom P Haney Technical Center,FL,2017,373.0,with_psu
+137865,Tom P Haney Technical Center,FL,2018,388.0,with_psu
+137865,Tom P Haney Technical Center,FL,2019,361.0,with_psu
+138284,Florida Panhandle Technical College,FL,2010,396.0,with_psu
+138284,Florida Panhandle Technical College,FL,2011,406.0,with_psu
+138284,Florida Panhandle Technical College,FL,2012,317.0,with_psu
+138284,Florida Panhandle Technical College,FL,2013,318.0,with_psu
+138284,Florida Panhandle Technical College,FL,2014,190.0,with_psu
+138284,Florida Panhandle Technical College,FL,2015,247.0,with_psu
+138284,Florida Panhandle Technical College,FL,2016,208.0,with_psu
+138284,Florida Panhandle Technical College,FL,2017,339.0,with_psu
+138284,Florida Panhandle Technical College,FL,2018,293.0,with_psu
+138284,Florida Panhandle Technical College,FL,2019,257.0,with_psu
+138372,Orange Technical College-Westside Campus,FL,2010,434.0,with_psu
+138372,Orange Technical College-Westside Campus,FL,2011,321.0,with_psu
+138372,Orange Technical College-Westside Campus,FL,2012,269.0,with_psu
+138372,Orange Technical College-Westside Campus,FL,2013,508.0,with_psu
+138372,Orange Technical College-Westside Campus,FL,2014,466.0,with_psu
+138372,Orange Technical College-Westside Campus,FL,2015,533.0,with_psu
+138372,Orange Technical College-Westside Campus,FL,2016,337.0,with_psu
+138372,Orange Technical College-Westside Campus,FL,2017,471.0,with_psu
+138372,Orange Technical College-Westside Campus,FL,2018,410.0,with_psu
+138372,Orange Technical College-Westside Campus,FL,2019,226.0,with_psu
+138479,William T McFatter Technical College,FL,2010,802.0,with_psu
+138479,William T McFatter Technical College,FL,2011,689.0,with_psu
+138479,William T McFatter Technical College,FL,2012,786.0,with_psu
+138479,William T McFatter Technical College,FL,2013,827.0,with_psu
+138479,William T McFatter Technical College,FL,2014,1116.0,with_psu
+138479,William T McFatter Technical College,FL,2015,994.0,with_psu
+138479,William T McFatter Technical College,FL,2016,936.0,with_psu
+138479,William T McFatter Technical College,FL,2017,1043.0,with_psu
+138479,William T McFatter Technical College,FL,2018,1104.0,with_psu
+138479,William T McFatter Technical College,FL,2019,1174.0,with_psu
+138497,Withlacoochee Technical College,FL,2010,449.0,with_psu
+138497,Withlacoochee Technical College,FL,2011,351.0,with_psu
+138497,Withlacoochee Technical College,FL,2012,336.0,with_psu
+138497,Withlacoochee Technical College,FL,2013,288.0,with_psu
+138497,Withlacoochee Technical College,FL,2014,267.0,with_psu
+138497,Withlacoochee Technical College,FL,2015,210.0,with_psu
+138497,Withlacoochee Technical College,FL,2016,288.0,with_psu
+138497,Withlacoochee Technical College,FL,2017,160.0,with_psu
+138497,Withlacoochee Technical College,FL,2018,65.0,with_psu
+138497,Withlacoochee Technical College,FL,2019,266.0,with_psu
+155618,Northwest Kansas Technical College,KS,2010,329.0,with_psu
+155618,Northwest Kansas Technical College,KS,2011,362.0,with_psu
+155618,Northwest Kansas Technical College,KS,2012,393.0,with_psu
+155618,Northwest Kansas Technical College,KS,2013,392.0,with_psu
+155618,Northwest Kansas Technical College,KS,2014,316.0,with_psu
+155618,Northwest Kansas Technical College,KS,2015,398.0,with_psu
+155618,Northwest Kansas Technical College,KS,2016,386.0,with_psu
+155618,Northwest Kansas Technical College,KS,2017,409.0,with_psu
+155618,Northwest Kansas Technical College,KS,2018,457.0,with_psu
+155618,Northwest Kansas Technical College,KS,2019,440.0,with_psu
+176798,Cape Girardeau Career and Technology Center,MO,2010,109.0,with_psu
+176798,Cape Girardeau Career and Technology Center,MO,2011,88.0,with_psu
+176798,Cape Girardeau Career and Technology Center,MO,2012,144.0,with_psu
+176798,Cape Girardeau Career and Technology Center,MO,2013,149.0,with_psu
+176798,Cape Girardeau Career and Technology Center,MO,2014,151.0,with_psu
+176798,Cape Girardeau Career and Technology Center,MO,2015,136.0,with_psu
+176798,Cape Girardeau Career and Technology Center,MO,2016,136.0,with_psu
+176798,Cape Girardeau Career and Technology Center,MO,2017,129.0,with_psu
+176798,Cape Girardeau Career and Technology Center,MO,2018,122.0,with_psu
+176798,Cape Girardeau Career and Technology Center,MO,2019,143.0,with_psu
+179052,Rolla Technical Institute/Center,MO,2011,150.0,with_psu
+179052,Rolla Technical Institute/Center,MO,2012,166.0,with_psu
+179052,Rolla Technical Institute/Center,MO,2013,167.0,with_psu
+179052,Rolla Technical Institute/Center,MO,2014,145.0,with_psu
+179052,Rolla Technical Institute/Center,MO,2015,138.0,with_psu
+179052,Rolla Technical Institute/Center,MO,2016,118.0,with_psu
+179052,Rolla Technical Institute/Center,MO,2017,113.0,with_psu
+179052,Rolla Technical Institute/Center,MO,2018,108.0,with_psu
+179052,Rolla Technical Institute/Center,MO,2019,108.0,with_psu
+202657,EHOVE Career Center,OH,2010,265.0,with_psu
+202657,EHOVE Career Center,OH,2011,292.0,with_psu
+202657,EHOVE Career Center,OH,2012,266.0,with_psu
+202657,EHOVE Career Center,OH,2013,242.0,with_psu
+202657,EHOVE Career Center,OH,2014,272.0,with_psu
+202657,EHOVE Career Center,OH,2015,307.0,with_psu
+202657,EHOVE Career Center,OH,2016,308.0,with_psu
+202657,EHOVE Career Center,OH,2017,272.0,with_psu
+202657,EHOVE Career Center,OH,2018,222.0,with_psu
+202657,EHOVE Career Center,OH,2019,184.0,with_psu
+203614,O C Collins Career Center,OH,2010,401.0,with_psu
+203614,O C Collins Career Center,OH,2011,460.0,with_psu
+203614,O C Collins Career Center,OH,2012,393.0,with_psu
+203614,O C Collins Career Center,OH,2013,374.0,with_psu
+203614,O C Collins Career Center,OH,2014,423.0,with_psu
+203614,O C Collins Career Center,OH,2015,471.0,with_psu
+203614,O C Collins Career Center,OH,2016,410.0,with_psu
+203614,O C Collins Career Center,OH,2017,331.0,with_psu
+203614,O C Collins Career Center,OH,2018,329.0,with_psu
+203614,O C Collins Career Center,OH,2019,345.0,with_psu
+204459,Toledo Public Schools Adult and Continuing Education,OH,2010,180.0,with_psu
+204459,Toledo Public Schools Adult and Continuing Education,OH,2011,128.0,with_psu
+204459,Toledo Public Schools Adult and Continuing Education,OH,2012,156.0,with_psu
+204459,Toledo Public Schools Adult and Continuing Education,OH,2013,145.0,with_psu
+204459,Toledo Public Schools Adult and Continuing Education,OH,2014,123.0,with_psu
+204459,Toledo Public Schools Adult and Continuing Education,OH,2015,93.0,with_psu
+204459,Toledo Public Schools Adult and Continuing Education,OH,2016,100.0,with_psu
+204459,Toledo Public Schools Adult and Continuing Education,OH,2017,110.0,with_psu
+204459,Toledo Public Schools Adult and Continuing Education,OH,2018,54.0,with_psu
+204459,Toledo Public Schools Adult and Continuing Education,OH,2019,51.0,with_psu
+206172,Tri-County Adult Career Center,OH,2010,158.0,with_psu
+206172,Tri-County Adult Career Center,OH,2011,130.0,with_psu
+206172,Tri-County Adult Career Center,OH,2012,138.0,with_psu
+206172,Tri-County Adult Career Center,OH,2013,129.0,with_psu
+206172,Tri-County Adult Career Center,OH,2014,105.0,with_psu
+206172,Tri-County Adult Career Center,OH,2015,68.0,with_psu
+206172,Tri-County Adult Career Center,OH,2016,53.0,with_psu
+206172,Tri-County Adult Career Center,OH,2017,67.0,with_psu
+206172,Tri-County Adult Career Center,OH,2018,51.0,with_psu
+206172,Tri-County Adult Career Center,OH,2019,28.0,with_psu
+208026,Indian Capital Technology Center-Tahlequah,OK,2010,133.0,with_psu
+208026,Indian Capital Technology Center-Tahlequah,OK,2011,114.0,with_psu
+208026,Indian Capital Technology Center-Tahlequah,OK,2012,111.0,with_psu
+208026,Indian Capital Technology Center-Tahlequah,OK,2013,104.0,with_psu
+208026,Indian Capital Technology Center-Tahlequah,OK,2014,122.0,with_psu
+208026,Indian Capital Technology Center-Tahlequah,OK,2015,148.0,with_psu
+208026,Indian Capital Technology Center-Tahlequah,OK,2016,89.0,with_psu
+208026,Indian Capital Technology Center-Tahlequah,OK,2017,100.0,with_psu
+219921,Tennessee College of Applied Technology-Covington,TN,2010,225.0,with_psu
+219921,Tennessee College of Applied Technology-Covington,TN,2011,132.0,with_psu
+219921,Tennessee College of Applied Technology-Covington,TN,2012,112.0,with_psu
+219921,Tennessee College of Applied Technology-Covington,TN,2013,114.0,with_psu
+219921,Tennessee College of Applied Technology-Covington,TN,2014,136.0,with_psu
+219921,Tennessee College of Applied Technology-Covington,TN,2015,147.0,with_psu
+219921,Tennessee College of Applied Technology-Covington,TN,2016,162.0,with_psu
+219921,Tennessee College of Applied Technology-Covington,TN,2017,174.0,with_psu
+219921,Tennessee College of Applied Technology-Covington,TN,2018,126.0,with_psu
+219921,Tennessee College of Applied Technology-Covington,TN,2019,178.0,with_psu
+219994,Tennessee College of Applied Technology-Dickson,TN,2010,645.0,with_psu
+219994,Tennessee College of Applied Technology-Dickson,TN,2011,592.0,with_psu
+219994,Tennessee College of Applied Technology-Dickson,TN,2012,536.0,with_psu
+219994,Tennessee College of Applied Technology-Dickson,TN,2013,445.0,with_psu
+219994,Tennessee College of Applied Technology-Dickson,TN,2014,416.0,with_psu
+219994,Tennessee College of Applied Technology-Dickson,TN,2015,488.0,with_psu
+219994,Tennessee College of Applied Technology-Dickson,TN,2016,532.0,with_psu
+219994,Tennessee College of Applied Technology-Dickson,TN,2017,565.0,with_psu
+219994,Tennessee College of Applied Technology-Dickson,TN,2018,583.0,with_psu
+219994,Tennessee College of Applied Technology-Dickson,TN,2019,578.0,with_psu
+220127,Tennessee College of Applied Technology-Elizabethton,TN,2010,549.0,with_psu
+220127,Tennessee College of Applied Technology-Elizabethton,TN,2011,391.0,with_psu
+220127,Tennessee College of Applied Technology-Elizabethton,TN,2012,388.0,with_psu
+220127,Tennessee College of Applied Technology-Elizabethton,TN,2013,435.0,with_psu
+220127,Tennessee College of Applied Technology-Elizabethton,TN,2014,391.0,with_psu
+220127,Tennessee College of Applied Technology-Elizabethton,TN,2015,418.0,with_psu
+220127,Tennessee College of Applied Technology-Elizabethton,TN,2016,419.0,with_psu
+220127,Tennessee College of Applied Technology-Elizabethton,TN,2017,408.0,with_psu
+220127,Tennessee College of Applied Technology-Elizabethton,TN,2018,458.0,with_psu
+220127,Tennessee College of Applied Technology-Elizabethton,TN,2019,419.0,with_psu
+220251,Tennessee College of Applied Technology-Harriman,TN,2010,247.0,with_psu
+220251,Tennessee College of Applied Technology-Harriman,TN,2011,200.0,with_psu
+220251,Tennessee College of Applied Technology-Harriman,TN,2012,258.0,with_psu
+220251,Tennessee College of Applied Technology-Harriman,TN,2013,227.0,with_psu
+220251,Tennessee College of Applied Technology-Harriman,TN,2014,205.0,with_psu
+220251,Tennessee College of Applied Technology-Harriman,TN,2015,208.0,with_psu
+220251,Tennessee College of Applied Technology-Harriman,TN,2016,240.0,with_psu
+220251,Tennessee College of Applied Technology-Harriman,TN,2017,251.0,with_psu
+220251,Tennessee College of Applied Technology-Harriman,TN,2018,235.0,with_psu
+220251,Tennessee College of Applied Technology-Harriman,TN,2019,204.0,with_psu
+220279,Tennessee College of Applied Technology-Hartsville,TN,2010,279.0,with_psu
+220279,Tennessee College of Applied Technology-Hartsville,TN,2011,219.0,with_psu
+220279,Tennessee College of Applied Technology-Hartsville,TN,2012,246.0,with_psu
+220279,Tennessee College of Applied Technology-Hartsville,TN,2013,216.0,with_psu
+220279,Tennessee College of Applied Technology-Hartsville,TN,2014,212.0,with_psu
+220279,Tennessee College of Applied Technology-Hartsville,TN,2015,237.0,with_psu
+220279,Tennessee College of Applied Technology-Hartsville,TN,2016,220.0,with_psu
+220279,Tennessee College of Applied Technology-Hartsville,TN,2017,227.0,with_psu
+220279,Tennessee College of Applied Technology-Hartsville,TN,2018,284.0,with_psu
+220279,Tennessee College of Applied Technology-Hartsville,TN,2019,194.0,with_psu
+220321,Tennessee College of Applied Technology-Hohenwald,TN,2010,368.0,with_psu
+220321,Tennessee College of Applied Technology-Hohenwald,TN,2011,346.0,with_psu
+220321,Tennessee College of Applied Technology-Hohenwald,TN,2012,291.0,with_psu
+220321,Tennessee College of Applied Technology-Hohenwald,TN,2013,309.0,with_psu
+220321,Tennessee College of Applied Technology-Hohenwald,TN,2014,265.0,with_psu
+220321,Tennessee College of Applied Technology-Hohenwald,TN,2015,318.0,with_psu
+220321,Tennessee College of Applied Technology-Hohenwald,TN,2016,312.0,with_psu
+220321,Tennessee College of Applied Technology-Hohenwald,TN,2017,292.0,with_psu
+220321,Tennessee College of Applied Technology-Hohenwald,TN,2018,395.0,with_psu
+220321,Tennessee College of Applied Technology-Hohenwald,TN,2019,281.0,with_psu
+220394,Tennessee College of Applied Technology-Jacksboro,TN,2010,296.0,with_psu
+220394,Tennessee College of Applied Technology-Jacksboro,TN,2011,219.0,with_psu
+220394,Tennessee College of Applied Technology-Jacksboro,TN,2012,204.0,with_psu
+220394,Tennessee College of Applied Technology-Jacksboro,TN,2013,223.0,with_psu
+220394,Tennessee College of Applied Technology-Jacksboro,TN,2014,205.0,with_psu
+220394,Tennessee College of Applied Technology-Jacksboro,TN,2015,190.0,with_psu
+220394,Tennessee College of Applied Technology-Jacksboro,TN,2016,231.0,with_psu
+220394,Tennessee College of Applied Technology-Jacksboro,TN,2017,226.0,with_psu
+220394,Tennessee College of Applied Technology-Jacksboro,TN,2018,215.0,with_psu
+220394,Tennessee College of Applied Technology-Jacksboro,TN,2019,219.0,with_psu
+220640,Tennessee College of Applied Technology-Livingston,TN,2010,341.0,with_psu
+220640,Tennessee College of Applied Technology-Livingston,TN,2011,326.0,with_psu
+220640,Tennessee College of Applied Technology-Livingston,TN,2012,283.0,with_psu
+220640,Tennessee College of Applied Technology-Livingston,TN,2013,247.0,with_psu
+220640,Tennessee College of Applied Technology-Livingston,TN,2014,190.0,with_psu
+220640,Tennessee College of Applied Technology-Livingston,TN,2015,296.0,with_psu
+220640,Tennessee College of Applied Technology-Livingston,TN,2016,299.0,with_psu
+220640,Tennessee College of Applied Technology-Livingston,TN,2017,293.0,with_psu
+220640,Tennessee College of Applied Technology-Livingston,TN,2018,333.0,with_psu
+220640,Tennessee College of Applied Technology-Livingston,TN,2019,299.0,with_psu
+220756,Tennessee College of Applied Technology-McKenzie,TN,2010,242.0,with_psu
+220756,Tennessee College of Applied Technology-McKenzie,TN,2011,202.0,with_psu
+220756,Tennessee College of Applied Technology-McKenzie,TN,2012,229.0,with_psu
+220756,Tennessee College of Applied Technology-McKenzie,TN,2013,166.0,with_psu
+220756,Tennessee College of Applied Technology-McKenzie,TN,2014,148.0,with_psu
+220756,Tennessee College of Applied Technology-McKenzie,TN,2015,173.0,with_psu
+220756,Tennessee College of Applied Technology-McKenzie,TN,2016,163.0,with_psu
+220756,Tennessee College of Applied Technology-McKenzie,TN,2017,168.0,with_psu
+220756,Tennessee College of Applied Technology-McKenzie,TN,2018,146.0,with_psu
+220756,Tennessee College of Applied Technology-McKenzie,TN,2019,134.0,with_psu
+220853,Tennessee College of Applied Technology-Memphis,TN,2010,771.0,with_psu
+220853,Tennessee College of Applied Technology-Memphis,TN,2011,786.0,with_psu
+220853,Tennessee College of Applied Technology-Memphis,TN,2012,711.0,with_psu
+220853,Tennessee College of Applied Technology-Memphis,TN,2013,688.0,with_psu
+220853,Tennessee College of Applied Technology-Memphis,TN,2014,940.0,with_psu
+220853,Tennessee College of Applied Technology-Memphis,TN,2015,776.0,with_psu
+220853,Tennessee College of Applied Technology-Memphis,TN,2016,891.0,with_psu
+220853,Tennessee College of Applied Technology-Memphis,TN,2017,710.0,with_psu
+220853,Tennessee College of Applied Technology-Memphis,TN,2018,789.0,with_psu
+220853,Tennessee College of Applied Technology-Memphis,TN,2019,834.0,with_psu
+221050,Tennessee College of Applied Technology-Morristown,TN,2010,557.0,with_psu
+221050,Tennessee College of Applied Technology-Morristown,TN,2011,449.0,with_psu
+221050,Tennessee College of Applied Technology-Morristown,TN,2012,467.0,with_psu
+221050,Tennessee College of Applied Technology-Morristown,TN,2013,436.0,with_psu
+221050,Tennessee College of Applied Technology-Morristown,TN,2014,471.0,with_psu
+221050,Tennessee College of Applied Technology-Morristown,TN,2015,604.0,with_psu
+221050,Tennessee College of Applied Technology-Morristown,TN,2016,539.0,with_psu
+221050,Tennessee College of Applied Technology-Morristown,TN,2017,516.0,with_psu
+221050,Tennessee College of Applied Technology-Morristown,TN,2018,629.0,with_psu
+221050,Tennessee College of Applied Technology-Morristown,TN,2019,537.0,with_psu
+221102,Tennessee College of Applied Technology-Murfreesboro,TN,2010,298.0,with_psu
+221102,Tennessee College of Applied Technology-Murfreesboro,TN,2011,255.0,with_psu
+221102,Tennessee College of Applied Technology-Murfreesboro,TN,2012,273.0,with_psu
+221102,Tennessee College of Applied Technology-Murfreesboro,TN,2013,270.0,with_psu
+221102,Tennessee College of Applied Technology-Murfreesboro,TN,2014,273.0,with_psu
+221102,Tennessee College of Applied Technology-Murfreesboro,TN,2015,323.0,with_psu
+221102,Tennessee College of Applied Technology-Murfreesboro,TN,2016,324.0,with_psu
+221102,Tennessee College of Applied Technology-Murfreesboro,TN,2017,350.0,with_psu
+221102,Tennessee College of Applied Technology-Murfreesboro,TN,2018,367.0,with_psu
+221102,Tennessee College of Applied Technology-Murfreesboro,TN,2019,353.0,with_psu
+221236,Tennessee College of Applied Technology-Newbern,TN,2010,204.0,with_psu
+221236,Tennessee College of Applied Technology-Newbern,TN,2011,249.0,with_psu
+221236,Tennessee College of Applied Technology-Newbern,TN,2012,294.0,with_psu
+221236,Tennessee College of Applied Technology-Newbern,TN,2013,202.0,with_psu
+221236,Tennessee College of Applied Technology-Newbern,TN,2014,229.0,with_psu
+221236,Tennessee College of Applied Technology-Newbern,TN,2015,284.0,with_psu
+221236,Tennessee College of Applied Technology-Newbern,TN,2016,287.0,with_psu
+221236,Tennessee College of Applied Technology-Newbern,TN,2017,260.0,with_psu
+221236,Tennessee College of Applied Technology-Newbern,TN,2018,259.0,with_psu
+221236,Tennessee College of Applied Technology-Newbern,TN,2019,278.0,with_psu
+221281,Tennessee College of Applied Technology-Paris,TN,2010,299.0,with_psu
+221281,Tennessee College of Applied Technology-Paris,TN,2011,243.0,with_psu
+221281,Tennessee College of Applied Technology-Paris,TN,2012,278.0,with_psu
+221281,Tennessee College of Applied Technology-Paris,TN,2013,246.0,with_psu
+221281,Tennessee College of Applied Technology-Paris,TN,2014,265.0,with_psu
+221281,Tennessee College of Applied Technology-Paris,TN,2015,286.0,with_psu
+221281,Tennessee College of Applied Technology-Paris,TN,2016,225.0,with_psu
+221281,Tennessee College of Applied Technology-Paris,TN,2017,197.0,with_psu
+221281,Tennessee College of Applied Technology-Paris,TN,2018,228.0,with_psu
+221281,Tennessee College of Applied Technology-Paris,TN,2019,201.0,with_psu
+221333,Tennessee College of Applied Technology-Pulaski,TN,2010,349.0,with_psu
+221333,Tennessee College of Applied Technology-Pulaski,TN,2011,168.0,with_psu
+221333,Tennessee College of Applied Technology-Pulaski,TN,2012,152.0,with_psu
+221333,Tennessee College of Applied Technology-Pulaski,TN,2013,177.0,with_psu
+221333,Tennessee College of Applied Technology-Pulaski,TN,2014,151.0,with_psu
+221333,Tennessee College of Applied Technology-Pulaski,TN,2015,214.0,with_psu
+221333,Tennessee College of Applied Technology-Pulaski,TN,2016,191.0,with_psu
+221333,Tennessee College of Applied Technology-Pulaski,TN,2017,177.0,with_psu
+221333,Tennessee College of Applied Technology-Pulaski,TN,2018,206.0,with_psu
+221333,Tennessee College of Applied Technology-Pulaski,TN,2019,218.0,with_psu
+221388,Tennessee College of Applied Technology-Ripley,TN,2010,143.0,with_psu
+221388,Tennessee College of Applied Technology-Ripley,TN,2011,128.0,with_psu
+221388,Tennessee College of Applied Technology-Ripley,TN,2012,110.0,with_psu
+221388,Tennessee College of Applied Technology-Ripley,TN,2013,115.0,with_psu
+221388,Tennessee College of Applied Technology-Ripley,TN,2014,86.0,with_psu
+221388,Tennessee College of Applied Technology-Ripley,TN,2015,108.0,with_psu
+221388,Tennessee College of Applied Technology-Ripley,TN,2016,118.0,with_psu
+221388,Tennessee College of Applied Technology-Ripley,TN,2017,122.0,with_psu
+221388,Tennessee College of Applied Technology-Ripley,TN,2018,137.0,with_psu
+221388,Tennessee College of Applied Technology-Ripley,TN,2019,148.0,with_psu
+221430,Tennessee College of Applied Technology-Crump,TN,2010,211.0,with_psu
+221430,Tennessee College of Applied Technology-Crump,TN,2011,191.0,with_psu
+221430,Tennessee College of Applied Technology-Crump,TN,2012,197.0,with_psu
+221430,Tennessee College of Applied Technology-Crump,TN,2013,205.0,with_psu
+221430,Tennessee College of Applied Technology-Crump,TN,2014,203.0,with_psu
+221430,Tennessee College of Applied Technology-Crump,TN,2015,190.0,with_psu
+221430,Tennessee College of Applied Technology-Crump,TN,2016,205.0,with_psu
+221430,Tennessee College of Applied Technology-Crump,TN,2017,142.0,with_psu
+221430,Tennessee College of Applied Technology-Crump,TN,2018,171.0,with_psu
+221430,Tennessee College of Applied Technology-Crump,TN,2019,236.0,with_psu
+221494,Tennessee College of Applied Technology-Shelbyville,TN,2010,354.0,with_psu
+221494,Tennessee College of Applied Technology-Shelbyville,TN,2011,368.0,with_psu
+221494,Tennessee College of Applied Technology-Shelbyville,TN,2012,337.0,with_psu
+221494,Tennessee College of Applied Technology-Shelbyville,TN,2013,330.0,with_psu
+221494,Tennessee College of Applied Technology-Shelbyville,TN,2014,361.0,with_psu
+221494,Tennessee College of Applied Technology-Shelbyville,TN,2015,431.0,with_psu
+221494,Tennessee College of Applied Technology-Shelbyville,TN,2016,413.0,with_psu
+221494,Tennessee College of Applied Technology-Shelbyville,TN,2017,363.0,with_psu
+221494,Tennessee College of Applied Technology-Shelbyville,TN,2018,353.0,with_psu
+221494,Tennessee College of Applied Technology-Shelbyville,TN,2019,316.0,with_psu
+221582,Tennessee College of Applied Technology-Oneida-Huntsville,TN,2010,274.0,with_psu
+221582,Tennessee College of Applied Technology-Oneida-Huntsville,TN,2011,187.0,with_psu
+221582,Tennessee College of Applied Technology-Oneida-Huntsville,TN,2012,138.0,with_psu
+221582,Tennessee College of Applied Technology-Oneida-Huntsville,TN,2013,151.0,with_psu
+221582,Tennessee College of Applied Technology-Oneida-Huntsville,TN,2014,154.0,with_psu
+221582,Tennessee College of Applied Technology-Oneida-Huntsville,TN,2015,150.0,with_psu
+221582,Tennessee College of Applied Technology-Oneida-Huntsville,TN,2016,137.0,with_psu
+221582,Tennessee College of Applied Technology-Oneida-Huntsville,TN,2017,142.0,with_psu
+221582,Tennessee College of Applied Technology-Oneida-Huntsville,TN,2018,144.0,with_psu
+221582,Tennessee College of Applied Technology-Oneida-Huntsville,TN,2019,142.0,with_psu
+221591,Tennessee College of Applied Technology-Crossville,TN,2010,224.0,with_psu
+221591,Tennessee College of Applied Technology-Crossville,TN,2011,225.0,with_psu
+221591,Tennessee College of Applied Technology-Crossville,TN,2012,230.0,with_psu
+221591,Tennessee College of Applied Technology-Crossville,TN,2013,239.0,with_psu
+221591,Tennessee College of Applied Technology-Crossville,TN,2014,281.0,with_psu
+221591,Tennessee College of Applied Technology-Crossville,TN,2015,316.0,with_psu
+221591,Tennessee College of Applied Technology-Crossville,TN,2016,304.0,with_psu
+221591,Tennessee College of Applied Technology-Crossville,TN,2017,274.0,with_psu
+221591,Tennessee College of Applied Technology-Crossville,TN,2018,314.0,with_psu
+221591,Tennessee College of Applied Technology-Crossville,TN,2019,334.0,with_psu
+221607,Tennessee College of Applied Technology-McMinnville,TN,2010,224.0,with_psu
+221607,Tennessee College of Applied Technology-McMinnville,TN,2011,189.0,with_psu
+221607,Tennessee College of Applied Technology-McMinnville,TN,2012,174.0,with_psu
+221607,Tennessee College of Applied Technology-McMinnville,TN,2013,160.0,with_psu
+221607,Tennessee College of Applied Technology-McMinnville,TN,2014,138.0,with_psu
+221607,Tennessee College of Applied Technology-McMinnville,TN,2015,148.0,with_psu
+221607,Tennessee College of Applied Technology-McMinnville,TN,2016,137.0,with_psu
+221607,Tennessee College of Applied Technology-McMinnville,TN,2017,132.0,with_psu
+221607,Tennessee College of Applied Technology-McMinnville,TN,2018,132.0,with_psu
+221607,Tennessee College of Applied Technology-McMinnville,TN,2019,143.0,with_psu
+221616,Tennessee College of Applied Technology-Jackson,TN,2010,540.0,with_psu
+221616,Tennessee College of Applied Technology-Jackson,TN,2011,404.0,with_psu
+221616,Tennessee College of Applied Technology-Jackson,TN,2012,427.0,with_psu
+221616,Tennessee College of Applied Technology-Jackson,TN,2013,425.0,with_psu
+221616,Tennessee College of Applied Technology-Jackson,TN,2014,379.0,with_psu
+221616,Tennessee College of Applied Technology-Jackson,TN,2015,402.0,with_psu
+221616,Tennessee College of Applied Technology-Jackson,TN,2016,405.0,with_psu
+221616,Tennessee College of Applied Technology-Jackson,TN,2017,386.0,with_psu
+221616,Tennessee College of Applied Technology-Jackson,TN,2018,408.0,with_psu
+221616,Tennessee College of Applied Technology-Jackson,TN,2019,373.0,with_psu
+221625,Tennessee College of Applied Technology-Knoxville,TN,2010,311.0,with_psu
+221625,Tennessee College of Applied Technology-Knoxville,TN,2011,497.0,with_psu
+221625,Tennessee College of Applied Technology-Knoxville,TN,2012,516.0,with_psu
+221625,Tennessee College of Applied Technology-Knoxville,TN,2013,536.0,with_psu
+221625,Tennessee College of Applied Technology-Knoxville,TN,2014,778.0,with_psu
+221625,Tennessee College of Applied Technology-Knoxville,TN,2015,888.0,with_psu
+221625,Tennessee College of Applied Technology-Knoxville,TN,2016,932.0,with_psu
+221625,Tennessee College of Applied Technology-Knoxville,TN,2017,991.0,with_psu
+221625,Tennessee College of Applied Technology-Knoxville,TN,2018,700.0,with_psu
+221625,Tennessee College of Applied Technology-Knoxville,TN,2019,583.0,with_psu
+221634,Tennessee College of Applied Technology-Whiteville,TN,2010,173.0,with_psu
+221634,Tennessee College of Applied Technology-Whiteville,TN,2011,139.0,with_psu
+221634,Tennessee College of Applied Technology-Whiteville,TN,2012,145.0,with_psu
+221634,Tennessee College of Applied Technology-Whiteville,TN,2013,174.0,with_psu
+221634,Tennessee College of Applied Technology-Whiteville,TN,2014,182.0,with_psu
+221634,Tennessee College of Applied Technology-Whiteville,TN,2015,176.0,with_psu
+221634,Tennessee College of Applied Technology-Whiteville,TN,2016,156.0,with_psu
+221634,Tennessee College of Applied Technology-Whiteville,TN,2017,125.0,with_psu
+221634,Tennessee College of Applied Technology-Whiteville,TN,2018,152.0,with_psu
+221634,Tennessee College of Applied Technology-Whiteville,TN,2019,126.0,with_psu
+230010,Bridgerland Applied Technology College,UT,2010,496.0,with_psu
+230010,Bridgerland Applied Technology College,UT,2011,514.0,with_psu
+230010,Bridgerland Applied Technology College,UT,2012,383.0,with_psu
+230010,Bridgerland Applied Technology College,UT,2013,295.0,with_psu
+230010,Bridgerland Applied Technology College,UT,2014,261.0,with_psu
+230010,Bridgerland Applied Technology College,UT,2015,369.0,with_psu
+230010,Bridgerland Applied Technology College,UT,2016,417.0,with_psu
+230010,Bridgerland Applied Technology College,UT,2017,505.0,with_psu
+230010,Bridgerland Applied Technology College,UT,2018,488.0,with_psu
+230010,Bridgerland Applied Technology College,UT,2019,432.0,with_psu
+230162,Davis Applied Technology College,UT,2010,586.0,with_psu
+230162,Davis Applied Technology College,UT,2011,763.0,with_psu
+230162,Davis Applied Technology College,UT,2012,822.0,with_psu
+230162,Davis Applied Technology College,UT,2013,464.0,with_psu
+230162,Davis Applied Technology College,UT,2014,542.0,with_psu
+230162,Davis Applied Technology College,UT,2015,579.0,with_psu
+230162,Davis Applied Technology College,UT,2016,575.0,with_psu
+230162,Davis Applied Technology College,UT,2017,519.0,with_psu
+230162,Davis Applied Technology College,UT,2018,514.0,with_psu
+230162,Davis Applied Technology College,UT,2019,562.0,with_psu
+237844,Fred W Eberle Technical Center,WV,2010,69.0,with_psu
+237844,Fred W Eberle Technical Center,WV,2011,82.0,with_psu
+237844,Fred W Eberle Technical Center,WV,2012,83.0,with_psu
+237844,Fred W Eberle Technical Center,WV,2013,91.0,with_psu
+237844,Fred W Eberle Technical Center,WV,2014,76.0,with_psu
+237844,Fred W Eberle Technical Center,WV,2015,135.0,with_psu
+237844,Fred W Eberle Technical Center,WV,2016,145.0,with_psu
+237844,Fred W Eberle Technical Center,WV,2017,150.0,with_psu
+237844,Fred W Eberle Technical Center,WV,2018,98.0,with_psu
+237844,Fred W Eberle Technical Center,WV,2019,91.0,with_psu
+248606,Moore Norman Technology Center,OK,2010,242.0,with_psu
+248606,Moore Norman Technology Center,OK,2011,243.0,with_psu
+248606,Moore Norman Technology Center,OK,2012,218.0,with_psu
+248606,Moore Norman Technology Center,OK,2013,238.0,with_psu
+248606,Moore Norman Technology Center,OK,2014,234.0,with_psu
+248606,Moore Norman Technology Center,OK,2015,216.0,with_psu
+248606,Moore Norman Technology Center,OK,2016,375.0,with_psu
+248606,Moore Norman Technology Center,OK,2017,168.0,with_psu
+248606,Moore Norman Technology Center,OK,2018,224.0,with_psu
+248606,Moore Norman Technology Center,OK,2019,317.0,with_psu
+248925,Tennessee College of Applied Technology Nashville,TN,2010,611.0,with_psu
+248925,Tennessee College of Applied Technology Nashville,TN,2011,566.0,with_psu
+248925,Tennessee College of Applied Technology Nashville,TN,2012,521.0,with_psu
+248925,Tennessee College of Applied Technology Nashville,TN,2013,594.0,with_psu
+248925,Tennessee College of Applied Technology Nashville,TN,2014,659.0,with_psu
+248925,Tennessee College of Applied Technology Nashville,TN,2015,708.0,with_psu
+248925,Tennessee College of Applied Technology Nashville,TN,2016,763.0,with_psu
+248925,Tennessee College of Applied Technology Nashville,TN,2017,687.0,with_psu
+248925,Tennessee College of Applied Technology Nashville,TN,2018,726.0,with_psu
+248925,Tennessee College of Applied Technology Nashville,TN,2019,610.0,with_psu
+363165,Metro Technology Centers,OK,2010,661.0,with_psu
+363165,Metro Technology Centers,OK,2011,575.0,with_psu
+363165,Metro Technology Centers,OK,2012,521.0,with_psu
+363165,Metro Technology Centers,OK,2013,503.0,with_psu
+363165,Metro Technology Centers,OK,2014,481.0,with_psu
+363165,Metro Technology Centers,OK,2015,465.0,with_psu
+363165,Metro Technology Centers,OK,2016,434.0,with_psu
+363165,Metro Technology Centers,OK,2017,363.0,with_psu
+363165,Metro Technology Centers,OK,2018,423.0,with_psu
+363165,Metro Technology Centers,OK,2019,379.0,with_psu
+364548,Great Plains Technology Center,OK,2010,263.0,with_psu
+364548,Great Plains Technology Center,OK,2011,254.0,with_psu
+364548,Great Plains Technology Center,OK,2012,248.0,with_psu
+364548,Great Plains Technology Center,OK,2013,265.0,with_psu
+364548,Great Plains Technology Center,OK,2014,184.0,with_psu
+364548,Great Plains Technology Center,OK,2015,157.0,with_psu
+364548,Great Plains Technology Center,OK,2016,152.0,with_psu
+364548,Great Plains Technology Center,OK,2017,149.0,with_psu
+364548,Great Plains Technology Center,OK,2018,116.0,with_psu
+364548,Great Plains Technology Center,OK,2019,116.0,with_psu
+365213,Autry Technology Center,OK,2010,130.0,with_psu
+365213,Autry Technology Center,OK,2011,122.0,with_psu
+365213,Autry Technology Center,OK,2012,113.0,with_psu
+365213,Autry Technology Center,OK,2013,100.0,with_psu
+365213,Autry Technology Center,OK,2014,95.0,with_psu
+365213,Autry Technology Center,OK,2015,97.0,with_psu
+365213,Autry Technology Center,OK,2016,105.0,with_psu
+365213,Autry Technology Center,OK,2017,120.0,with_psu
+365213,Autry Technology Center,OK,2018,121.0,with_psu
+365213,Autry Technology Center,OK,2019,101.0,with_psu
+365480,Meridian Technology Center,OK,2010,167.0,with_psu
+365480,Meridian Technology Center,OK,2011,156.0,with_psu
+365480,Meridian Technology Center,OK,2012,165.0,with_psu
+365480,Meridian Technology Center,OK,2013,155.0,with_psu
+365480,Meridian Technology Center,OK,2014,169.0,with_psu
+365480,Meridian Technology Center,OK,2015,75.0,with_psu
+365480,Meridian Technology Center,OK,2016,124.0,with_psu
+365480,Meridian Technology Center,OK,2017,72.0,with_psu
+365480,Meridian Technology Center,OK,2018,117.0,with_psu
+365480,Meridian Technology Center,OK,2019,109.0,with_psu
+367875,Brewster Technical College,FL,2010,456.0,with_psu
+367875,Brewster Technical College,FL,2011,308.0,with_psu
+367875,Brewster Technical College,FL,2012,254.0,with_psu
+367875,Brewster Technical College,FL,2013,202.0,with_psu
+367875,Brewster Technical College,FL,2014,195.0,with_psu
+367875,Brewster Technical College,FL,2015,176.0,with_psu
+367875,Brewster Technical College,FL,2016,257.0,with_psu
+367875,Brewster Technical College,FL,2017,254.0,with_psu
+367875,Brewster Technical College,FL,2018,205.0,with_psu
+367875,Brewster Technical College,FL,2019,223.0,with_psu
+368364,Southwest Technology Center,OK,2010,59.0,with_psu
+368364,Southwest Technology Center,OK,2011,54.0,with_psu
+368364,Southwest Technology Center,OK,2012,43.0,with_psu
+368364,Southwest Technology Center,OK,2013,74.0,with_psu
+368364,Southwest Technology Center,OK,2014,57.0,with_psu
+368364,Southwest Technology Center,OK,2015,130.0,with_psu
+368364,Southwest Technology Center,OK,2016,132.0,with_psu
+368364,Southwest Technology Center,OK,2017,117.0,with_psu
+368364,Southwest Technology Center,OK,2018,84.0,with_psu
+368364,Southwest Technology Center,OK,2019,105.0,with_psu
+369419,Erwin Technical College,FL,2016,924.0,with_psu
+369419,Erwin Technical College,FL,2017,1015.0,with_psu
+369419,Erwin Technical College,FL,2018,904.0,with_psu
+369419,Erwin Technical College,FL,2019,811.0,with_psu
+375407,Madison Adult Career Center,OH,2010,147.0,with_psu
+375407,Madison Adult Career Center,OH,2011,141.0,with_psu
+375407,Madison Adult Career Center,OH,2012,147.0,with_psu
+375407,Madison Adult Career Center,OH,2013,114.0,with_psu
+375407,Madison Adult Career Center,OH,2014,114.0,with_psu
+375407,Madison Adult Career Center,OH,2015,106.0,with_psu
+375407,Madison Adult Career Center,OH,2016,103.0,with_psu
+375407,Madison Adult Career Center,OH,2017,100.0,with_psu
+375407,Madison Adult Career Center,OH,2018,116.0,with_psu
+375407,Madison Adult Career Center,OH,2019,88.0,with_psu
+375568,U S Grant Joint Vocational School,OH,2017,16.0,with_psu
+375568,U S Grant Joint Vocational School,OH,2018,13.0,with_psu
+375568,U S Grant Joint Vocational School,OH,2019,7.0,with_psu
+375683,Gordon Cooper Technology Center,OK,2010,230.0,with_psu
+375683,Gordon Cooper Technology Center,OK,2011,247.0,with_psu
+375683,Gordon Cooper Technology Center,OK,2012,351.0,with_psu
+375683,Gordon Cooper Technology Center,OK,2013,204.0,with_psu
+375683,Gordon Cooper Technology Center,OK,2014,232.0,with_psu
+375683,Gordon Cooper Technology Center,OK,2015,256.0,with_psu
+375683,Gordon Cooper Technology Center,OK,2016,304.0,with_psu
+375683,Gordon Cooper Technology Center,OK,2017,282.0,with_psu
+375683,Gordon Cooper Technology Center,OK,2018,240.0,with_psu
+375683,Gordon Cooper Technology Center,OK,2019,171.0,with_psu
+375708,Kiamichi Technology Center-Durant,OK,2010,87.0,with_psu
+375708,Kiamichi Technology Center-Durant,OK,2011,63.0,with_psu
+375708,Kiamichi Technology Center-Durant,OK,2012,89.0,with_psu
+375708,Kiamichi Technology Center-Durant,OK,2013,73.0,with_psu
+375708,Kiamichi Technology Center-Durant,OK,2014,47.0,with_psu
+375708,Kiamichi Technology Center-Durant,OK,2015,40.0,with_psu
+375708,Kiamichi Technology Center-Durant,OK,2016,18.0,with_psu
+375708,Kiamichi Technology Center-Durant,OK,2017,16.0,with_psu
+383084,Hacienda La Puente Adult Education,CA,2010,2127.0,with_psu
+383084,Hacienda La Puente Adult Education,CA,2011,1904.0,with_psu
+383084,Hacienda La Puente Adult Education,CA,2012,1888.0,with_psu
+383084,Hacienda La Puente Adult Education,CA,2013,1684.0,with_psu
+383084,Hacienda La Puente Adult Education,CA,2014,1949.0,with_psu
+383084,Hacienda La Puente Adult Education,CA,2015,2389.0,with_psu
+383084,Hacienda La Puente Adult Education,CA,2016,2372.0,with_psu
+383084,Hacienda La Puente Adult Education,CA,2017,2471.0,with_psu
+383084,Hacienda La Puente Adult Education,CA,2018,760.0,with_psu
+383084,Hacienda La Puente Adult Education,CA,2019,674.0,with_psu
+407832,Warren County Career Center,OH,2010,170.0,with_psu
+407832,Warren County Career Center,OH,2011,146.0,with_psu
+407832,Warren County Career Center,OH,2012,120.0,with_psu
+407832,Warren County Career Center,OH,2013,287.0,with_psu
+407832,Warren County Career Center,OH,2014,203.0,with_psu
+407832,Warren County Career Center,OH,2015,186.0,with_psu
+407832,Warren County Career Center,OH,2016,175.0,with_psu
+407832,Warren County Career Center,OH,2017,181.0,with_psu
+407832,Warren County Career Center,OH,2018,139.0,with_psu
+407832,Warren County Career Center,OH,2019,58.0,with_psu
+409591,Lorain County Joint Vocational School District,OH,2010,135.0,with_psu
+409591,Lorain County Joint Vocational School District,OH,2011,115.0,with_psu
+409591,Lorain County Joint Vocational School District,OH,2012,78.0,with_psu
+409591,Lorain County Joint Vocational School District,OH,2013,68.0,with_psu
+409591,Lorain County Joint Vocational School District,OH,2014,58.0,with_psu
+409591,Lorain County Joint Vocational School District,OH,2015,83.0,with_psu
+409591,Lorain County Joint Vocational School District,OH,2016,53.0,with_psu
+409591,Lorain County Joint Vocational School District,OH,2017,50.0,with_psu
+409591,Lorain County Joint Vocational School District,OH,2018,44.0,with_psu
+409591,Lorain County Joint Vocational School District,OH,2019,26.0,with_psu
+413802,East San Gabriel Valley Regional Occupational Program,CA,2012,117.0,with_psu
+413802,East San Gabriel Valley Regional Occupational Program,CA,2013,331.0,with_psu
+413802,East San Gabriel Valley Regional Occupational Program,CA,2014,221.0,with_psu
+413802,East San Gabriel Valley Regional Occupational Program,CA,2015,207.0,with_psu
+413802,East San Gabriel Valley Regional Occupational Program,CA,2016,110.0,with_psu
+413802,East San Gabriel Valley Regional Occupational Program,CA,2017,75.0,with_psu
+413802,East San Gabriel Valley Regional Occupational Program,CA,2018,66.0,with_psu
+413802,East San Gabriel Valley Regional Occupational Program,CA,2019,55.0,with_psu
+417868,Clinton Essex Warren Washington BOCES,NY,2010,35.0,with_psu
+417868,Clinton Essex Warren Washington BOCES,NY,2011,33.0,with_psu
+417868,Clinton Essex Warren Washington BOCES,NY,2012,37.0,with_psu
+417868,Clinton Essex Warren Washington BOCES,NY,2013,22.0,with_psu
+417868,Clinton Essex Warren Washington BOCES,NY,2014,31.0,with_psu
+417868,Clinton Essex Warren Washington BOCES,NY,2015,38.0,with_psu
+417868,Clinton Essex Warren Washington BOCES,NY,2016,41.0,with_psu
+417868,Clinton Essex Warren Washington BOCES,NY,2017,47.0,with_psu
+417868,Clinton Essex Warren Washington BOCES,NY,2018,46.0,with_psu
+417868,Clinton Essex Warren Washington BOCES,NY,2019,33.0,with_psu
+418205,Career and Technology Education Centers of Licking County,OH,2010,112.0,with_psu
+418205,Career and Technology Education Centers of Licking County,OH,2011,173.0,with_psu
+418205,Career and Technology Education Centers of Licking County,OH,2012,75.0,with_psu
+418205,Career and Technology Education Centers of Licking County,OH,2013,161.0,with_psu
+418205,Career and Technology Education Centers of Licking County,OH,2014,220.0,with_psu
+418205,Career and Technology Education Centers of Licking County,OH,2015,191.0,with_psu
+418205,Career and Technology Education Centers of Licking County,OH,2016,156.0,with_psu
+418205,Career and Technology Education Centers of Licking County,OH,2017,143.0,with_psu
+418205,Career and Technology Education Centers of Licking County,OH,2018,243.0,with_psu
+418205,Career and Technology Education Centers of Licking County,OH,2019,215.0,with_psu
+418250,Washington County Career Center-Adult Technical Training,OH,2010,459.0,with_psu
+418250,Washington County Career Center-Adult Technical Training,OH,2011,266.0,with_psu
+418250,Washington County Career Center-Adult Technical Training,OH,2012,211.0,with_psu
+418250,Washington County Career Center-Adult Technical Training,OH,2013,184.0,with_psu
+418250,Washington County Career Center-Adult Technical Training,OH,2014,266.0,with_psu
+418250,Washington County Career Center-Adult Technical Training,OH,2015,184.0,with_psu
+418250,Washington County Career Center-Adult Technical Training,OH,2016,231.0,with_psu
+418250,Washington County Career Center-Adult Technical Training,OH,2017,236.0,with_psu
+418250,Washington County Career Center-Adult Technical Training,OH,2018,169.0,with_psu
+418250,Washington County Career Center-Adult Technical Training,OH,2019,144.0,with_psu
+418296,Indian Capital Technology Center-Muskogee,OK,2010,135.0,with_psu
+418296,Indian Capital Technology Center-Muskogee,OK,2011,140.0,with_psu
+418296,Indian Capital Technology Center-Muskogee,OK,2012,139.0,with_psu
+418296,Indian Capital Technology Center-Muskogee,OK,2013,172.0,with_psu
+418296,Indian Capital Technology Center-Muskogee,OK,2014,165.0,with_psu
+418296,Indian Capital Technology Center-Muskogee,OK,2015,181.0,with_psu
+418296,Indian Capital Technology Center-Muskogee,OK,2016,133.0,with_psu
+418296,Indian Capital Technology Center-Muskogee,OK,2017,157.0,with_psu
+418296,Indian Capital Technology Center-Muskogee,OK,2018,319.0,with_psu
+418296,Indian Capital Technology Center-Muskogee,OK,2019,512.0,with_psu
+419226,Marion Technical College,FL,2010,556.0,with_psu
+419226,Marion Technical College,FL,2011,355.0,with_psu
+419226,Marion Technical College,FL,2012,308.0,with_psu
+419226,Marion Technical College,FL,2013,427.0,with_psu
+419226,Marion Technical College,FL,2014,381.0,with_psu
+419226,Marion Technical College,FL,2015,350.0,with_psu
+419226,Marion Technical College,FL,2016,350.0,with_psu
+419226,Marion Technical College,FL,2017,413.0,with_psu
+419226,Marion Technical College,FL,2018,336.0,with_psu
+419226,Marion Technical College,FL,2019,339.0,with_psu
+420468,Western Suffolk BOCES,NY,2010,217.0,with_psu
+420468,Western Suffolk BOCES,NY,2011,235.0,with_psu
+420468,Western Suffolk BOCES,NY,2012,223.0,with_psu
+420468,Western Suffolk BOCES,NY,2013,236.0,with_psu
+420468,Western Suffolk BOCES,NY,2014,205.0,with_psu
+420468,Western Suffolk BOCES,NY,2015,252.0,with_psu
+420468,Western Suffolk BOCES,NY,2016,219.0,with_psu
+420468,Western Suffolk BOCES,NY,2017,184.0,with_psu
+420468,Western Suffolk BOCES,NY,2018,223.0,with_psu
+420468,Western Suffolk BOCES,NY,2019,266.0,with_psu
+430795,Carver Career Center,WV,2010,285.0,with_psu
+430795,Carver Career Center,WV,2011,247.0,with_psu
+430795,Carver Career Center,WV,2012,240.0,with_psu
+430795,Carver Career Center,WV,2013,259.0,with_psu
+430795,Carver Career Center,WV,2014,237.0,with_psu
+430795,Carver Career Center,WV,2015,201.0,with_psu
+430795,Carver Career Center,WV,2016,223.0,with_psu
+430795,Carver Career Center,WV,2017,226.0,with_psu
+430795,Carver Career Center,WV,2018,170.0,with_psu
+430795,Carver Career Center,WV,2019,177.0,with_psu
+433068,Okaloosa Technical College,FL,2010,342.0,with_psu
+433068,Okaloosa Technical College,FL,2011,189.0,with_psu
+433068,Okaloosa Technical College,FL,2012,214.0,with_psu
+433068,Okaloosa Technical College,FL,2013,282.0,with_psu
+433068,Okaloosa Technical College,FL,2014,258.0,with_psu
+433068,Okaloosa Technical College,FL,2015,297.0,with_psu
+433068,Okaloosa Technical College,FL,2016,162.0,with_psu
+433068,Okaloosa Technical College,FL,2017,266.0,with_psu
+433068,Okaloosa Technical College,FL,2018,235.0,with_psu
+433068,Okaloosa Technical College,FL,2019,378.0,with_psu
+433174,Carolinas College of Health Sciences,NC,2010,86.0,with_psu
+433174,Carolinas College of Health Sciences,NC,2011,61.0,with_psu
+433174,Carolinas College of Health Sciences,NC,2012,58.0,with_psu
+433174,Carolinas College of Health Sciences,NC,2013,81.0,with_psu
+448248,Mountainland Applied Technology College,UT,2010,221.0,with_psu
+448248,Mountainland Applied Technology College,UT,2011,197.0,with_psu
+448248,Mountainland Applied Technology College,UT,2012,228.0,with_psu
+448248,Mountainland Applied Technology College,UT,2013,253.0,with_psu
+448248,Mountainland Applied Technology College,UT,2014,205.0,with_psu
+448248,Mountainland Applied Technology College,UT,2015,222.0,with_psu
+448248,Mountainland Applied Technology College,UT,2016,358.0,with_psu
+448248,Mountainland Applied Technology College,UT,2017,314.0,with_psu
+448248,Mountainland Applied Technology College,UT,2018,329.0,with_psu
+448248,Mountainland Applied Technology College,UT,2019,439.0,with_psu
+457378,Emerald Coast Technical College,FL,2010,61.0,with_psu
+457378,Emerald Coast Technical College,FL,2011,90.0,with_psu
+457378,Emerald Coast Technical College,FL,2012,79.0,with_psu
+457378,Emerald Coast Technical College,FL,2013,120.0,with_psu
+457378,Emerald Coast Technical College,FL,2014,97.0,with_psu
+457378,Emerald Coast Technical College,FL,2015,128.0,with_psu
+457378,Emerald Coast Technical College,FL,2016,110.0,with_psu
+457378,Emerald Coast Technical College,FL,2017,125.0,with_psu
+457378,Emerald Coast Technical College,FL,2018,137.0,with_psu
+457378,Emerald Coast Technical College,FL,2019,104.0,with_psu
+457387,Immokalee Technical College,FL,2012,208.0,with_psu
+457387,Immokalee Technical College,FL,2013,187.0,with_psu
+457387,Immokalee Technical College,FL,2014,215.0,with_psu
+457387,Immokalee Technical College,FL,2015,197.0,with_psu
+457387,Immokalee Technical College,FL,2016,188.0,with_psu
+457387,Immokalee Technical College,FL,2017,205.0,with_psu
+457387,Immokalee Technical College,FL,2018,165.0,with_psu
+457387,Immokalee Technical College,FL,2019,203.0,with_psu
+459329,Marchman Technical Education Center,FL,2010,118.0,with_psu
+459329,Marchman Technical Education Center,FL,2011,131.0,with_psu
+459329,Marchman Technical Education Center,FL,2012,163.0,with_psu
+459329,Marchman Technical Education Center,FL,2013,157.0,with_psu
+459329,Marchman Technical Education Center,FL,2014,167.0,with_psu
+459329,Marchman Technical Education Center,FL,2015,202.0,with_psu
+459329,Marchman Technical Education Center,FL,2016,197.0,with_psu
+459329,Marchman Technical Education Center,FL,2017,223.0,with_psu
+459329,Marchman Technical Education Center,FL,2018,205.0,with_psu
+459329,Marchman Technical Education Center,FL,2019,265.0,with_psu
+460604,Stratford School of Aviation Maintenance Technicians,CT,2010,36.0,with_psu
+460604,Stratford School of Aviation Maintenance Technicians,CT,2011,34.0,with_psu
+460604,Stratford School of Aviation Maintenance Technicians,CT,2012,38.0,with_psu
+460604,Stratford School of Aviation Maintenance Technicians,CT,2013,41.0,with_psu
+460604,Stratford School of Aviation Maintenance Technicians,CT,2014,44.0,with_psu
+460604,Stratford School of Aviation Maintenance Technicians,CT,2015,46.0,with_psu
+460604,Stratford School of Aviation Maintenance Technicians,CT,2016,36.0,with_psu
+460604,Stratford School of Aviation Maintenance Technicians,CT,2017,44.0,with_psu
+461306,D A Dorsey Technical College,FL,2012,49.0,with_psu
+461306,D A Dorsey Technical College,FL,2013,67.0,with_psu
+461306,D A Dorsey Technical College,FL,2014,123.0,with_psu
+461306,D A Dorsey Technical College,FL,2015,70.0,with_psu
+461306,D A Dorsey Technical College,FL,2016,37.0,with_psu
+461306,D A Dorsey Technical College,FL,2017,82.0,with_psu
+461306,D A Dorsey Technical College,FL,2018,38.0,with_psu
+461306,D A Dorsey Technical College,FL,2019,16.0,with_psu
+485351,Fred D. Learey Technical College,FL,2015,499.0,with_psu
+485351,Fred D. Learey Technical College,FL,2016,613.0,with_psu
+485351,Fred D. Learey Technical College,FL,2017,122.0,with_psu
+488934,Tulsa Technology Center,OK,2016,620.0,with_psu
+488934,Tulsa Technology Center,OK,2017,677.0,with_psu
+488934,Tulsa Technology Center,OK,2018,573.0,with_psu
+488934,Tulsa Technology Center,OK,2019,683.0,with_psu
+214777,Pennsylvania State University - Harmonized,PA,2019,66409.0,with_psu
+123493,Charles A Jones Career and Education Center,CA,2010,1164.0,without_psu
+123493,Charles A Jones Career and Education Center,CA,2011,1108.0,without_psu
+123493,Charles A Jones Career and Education Center,CA,2012,910.0,without_psu
+123493,Charles A Jones Career and Education Center,CA,2013,869.0,without_psu
+123493,Charles A Jones Career and Education Center,CA,2014,594.0,without_psu
+123493,Charles A Jones Career and Education Center,CA,2015,489.0,without_psu
+123493,Charles A Jones Career and Education Center,CA,2016,309.0,without_psu
+123493,Charles A Jones Career and Education Center,CA,2017,347.0,without_psu
+123493,Charles A Jones Career and Education Center,CA,2018,281.0,without_psu
+123493,Charles A Jones Career and Education Center,CA,2019,243.0,without_psu
+126915,Delta Montrose Technical College,CO,2010,97.0,without_psu
+126915,Delta Montrose Technical College,CO,2011,108.0,without_psu
+126915,Delta Montrose Technical College,CO,2012,99.0,without_psu
+126915,Delta Montrose Technical College,CO,2013,129.0,without_psu
+126915,Delta Montrose Technical College,CO,2014,120.0,without_psu
+126915,Delta Montrose Technical College,CO,2015,112.0,without_psu
+126915,Delta Montrose Technical College,CO,2016,125.0,without_psu
+126915,Delta Montrose Technical College,CO,2017,102.0,without_psu
+126915,Delta Montrose Technical College,CO,2018,112.0,without_psu
+126915,Delta Montrose Technical College,CO,2019,81.0,without_psu
+132374,Atlantic Technical College,FL,2010,925.0,without_psu
+132374,Atlantic Technical College,FL,2011,986.0,without_psu
+132374,Atlantic Technical College,FL,2012,875.0,without_psu
+132374,Atlantic Technical College,FL,2013,902.0,without_psu
+132374,Atlantic Technical College,FL,2014,2599.0,without_psu
+132374,Atlantic Technical College,FL,2015,3132.0,without_psu
+132374,Atlantic Technical College,FL,2016,2737.0,without_psu
+132374,Atlantic Technical College,FL,2017,3907.0,without_psu
+132374,Atlantic Technical College,FL,2018,3991.0,without_psu
+132374,Atlantic Technical College,FL,2019,3888.0,without_psu
+132675,Bradford-Union Technical Center,FL,2010,137.0,without_psu
+132675,Bradford-Union Technical Center,FL,2011,130.0,without_psu
+132675,Bradford-Union Technical Center,FL,2012,119.0,without_psu
+132675,Bradford-Union Technical Center,FL,2013,120.0,without_psu
+132675,Bradford-Union Technical Center,FL,2014,59.0,without_psu
+132675,Bradford-Union Technical Center,FL,2015,184.0,without_psu
+132675,Bradford-Union Technical Center,FL,2016,142.0,without_psu
+132675,Bradford-Union Technical Center,FL,2017,65.0,without_psu
+132675,Bradford-Union Technical Center,FL,2018,27.0,without_psu
+132675,Bradford-Union Technical Center,FL,2019,88.0,without_psu
+133155,Lorenzo Walker Technical College,FL,2010,405.0,without_psu
+133155,Lorenzo Walker Technical College,FL,2011,417.0,without_psu
+133155,Lorenzo Walker Technical College,FL,2012,324.0,without_psu
+133155,Lorenzo Walker Technical College,FL,2013,307.0,without_psu
+133155,Lorenzo Walker Technical College,FL,2014,407.0,without_psu
+133155,Lorenzo Walker Technical College,FL,2015,386.0,without_psu
+133155,Lorenzo Walker Technical College,FL,2016,323.0,without_psu
+133155,Lorenzo Walker Technical College,FL,2017,358.0,without_psu
+133155,Lorenzo Walker Technical College,FL,2018,445.0,without_psu
+133155,Lorenzo Walker Technical College,FL,2019,443.0,without_psu
+134291,George Stone Technical Center,FL,2010,612.0,without_psu
+134291,George Stone Technical Center,FL,2011,503.0,without_psu
+134291,George Stone Technical Center,FL,2012,486.0,without_psu
+134291,George Stone Technical Center,FL,2013,556.0,without_psu
+134291,George Stone Technical Center,FL,2014,362.0,without_psu
+134291,George Stone Technical Center,FL,2015,524.0,without_psu
+134291,George Stone Technical Center,FL,2016,440.0,without_psu
+134291,George Stone Technical Center,FL,2017,465.0,without_psu
+134291,George Stone Technical Center,FL,2018,489.0,without_psu
+134291,George Stone Technical Center,FL,2019,621.0,without_psu
+134307,George T Baker Aviation Technical College,FL,2012,330.0,without_psu
+134307,George T Baker Aviation Technical College,FL,2013,321.0,without_psu
+134307,George T Baker Aviation Technical College,FL,2014,280.0,without_psu
+134307,George T Baker Aviation Technical College,FL,2015,298.0,without_psu
+134307,George T Baker Aviation Technical College,FL,2016,282.0,without_psu
+134307,George T Baker Aviation Technical College,FL,2017,230.0,without_psu
+134307,George T Baker Aviation Technical College,FL,2018,243.0,without_psu
+134307,George T Baker Aviation Technical College,FL,2019,260.0,without_psu
+135267,Fort Myers Technical College,FL,2010,783.0,without_psu
+135267,Fort Myers Technical College,FL,2011,677.0,without_psu
+135267,Fort Myers Technical College,FL,2012,666.0,without_psu
+135267,Fort Myers Technical College,FL,2013,705.0,without_psu
+135267,Fort Myers Technical College,FL,2014,630.0,without_psu
+135267,Fort Myers Technical College,FL,2015,671.0,without_psu
+135267,Fort Myers Technical College,FL,2016,707.0,without_psu
+135267,Fort Myers Technical College,FL,2017,1072.0,without_psu
+135267,Fort Myers Technical College,FL,2018,1084.0,without_psu
+135267,Fort Myers Technical College,FL,2019,728.0,without_psu
+135294,Lindsey Hopkins Technical College,FL,2010,411.0,without_psu
+135294,Lindsey Hopkins Technical College,FL,2011,469.0,without_psu
+135294,Lindsey Hopkins Technical College,FL,2012,526.0,without_psu
+135294,Lindsey Hopkins Technical College,FL,2013,574.0,without_psu
+135294,Lindsey Hopkins Technical College,FL,2014,435.0,without_psu
+135294,Lindsey Hopkins Technical College,FL,2015,592.0,without_psu
+135294,Lindsey Hopkins Technical College,FL,2016,377.0,without_psu
+135294,Lindsey Hopkins Technical College,FL,2017,330.0,without_psu
+135294,Lindsey Hopkins Technical College,FL,2018,304.0,without_psu
+135294,Lindsey Hopkins Technical College,FL,2019,515.0,without_psu
+135407,Manatee Technical College,FL,2010,867.0,without_psu
+135407,Manatee Technical College,FL,2011,1149.0,without_psu
+135407,Manatee Technical College,FL,2012,1071.0,without_psu
+135407,Manatee Technical College,FL,2013,1249.0,without_psu
+135407,Manatee Technical College,FL,2014,700.0,without_psu
+135407,Manatee Technical College,FL,2015,771.0,without_psu
+135407,Manatee Technical College,FL,2016,679.0,without_psu
+135407,Manatee Technical College,FL,2017,680.0,without_psu
+135407,Manatee Technical College,FL,2018,860.0,without_psu
+135407,Manatee Technical College,FL,2019,867.0,without_psu
+135647,Miami Lakes Educational Center and Technical College,FL,2010,1112.0,without_psu
+135647,Miami Lakes Educational Center and Technical College,FL,2011,1111.0,without_psu
+135647,Miami Lakes Educational Center and Technical College,FL,2012,1051.0,without_psu
+135647,Miami Lakes Educational Center and Technical College,FL,2013,747.0,without_psu
+135647,Miami Lakes Educational Center and Technical College,FL,2014,732.0,without_psu
+135647,Miami Lakes Educational Center and Technical College,FL,2015,523.0,without_psu
+135647,Miami Lakes Educational Center and Technical College,FL,2016,348.0,without_psu
+135647,Miami Lakes Educational Center and Technical College,FL,2017,225.0,without_psu
+135647,Miami Lakes Educational Center and Technical College,FL,2018,241.0,without_psu
+135647,Miami Lakes Educational Center and Technical College,FL,2019,727.0,without_psu
+135735,Orange Technical College-Mid Florida Campus,FL,2010,1272.0,without_psu
+135735,Orange Technical College-Mid Florida Campus,FL,2011,1281.0,without_psu
+135735,Orange Technical College-Mid Florida Campus,FL,2012,1088.0,without_psu
+135735,Orange Technical College-Mid Florida Campus,FL,2013,1289.0,without_psu
+135735,Orange Technical College-Mid Florida Campus,FL,2014,1186.0,without_psu
+135735,Orange Technical College-Mid Florida Campus,FL,2015,1019.0,without_psu
+135735,Orange Technical College-Mid Florida Campus,FL,2016,1206.0,without_psu
+135735,Orange Technical College-Mid Florida Campus,FL,2017,931.0,without_psu
+135735,Orange Technical College-Mid Florida Campus,FL,2018,1006.0,without_psu
+135735,Orange Technical College-Mid Florida Campus,FL,2019,500.0,without_psu
+136303,Orange Technical College-Orlando Campus,FL,2010,529.0,without_psu
+136303,Orange Technical College-Orlando Campus,FL,2011,391.0,without_psu
+136303,Orange Technical College-Orlando Campus,FL,2012,362.0,without_psu
+136303,Orange Technical College-Orlando Campus,FL,2013,225.0,without_psu
+136303,Orange Technical College-Orlando Campus,FL,2014,238.0,without_psu
+136303,Orange Technical College-Orlando Campus,FL,2015,364.0,without_psu
+136303,Orange Technical College-Orlando Campus,FL,2016,459.0,without_psu
+136303,Orange Technical College-Orlando Campus,FL,2017,159.0,without_psu
+136303,Orange Technical College-Orlando Campus,FL,2018,227.0,without_psu
+136303,Orange Technical College-Orlando Campus,FL,2019,133.0,without_psu
+136491,Pinellas Technical College-Clearwater,FL,2010,1026.0,without_psu
+136491,Pinellas Technical College-Clearwater,FL,2011,1453.0,without_psu
+136491,Pinellas Technical College-Clearwater,FL,2012,1183.0,without_psu
+136491,Pinellas Technical College-Clearwater,FL,2013,1024.0,without_psu
+136491,Pinellas Technical College-Clearwater,FL,2014,1122.0,without_psu
+136491,Pinellas Technical College-Clearwater,FL,2015,644.0,without_psu
+136491,Pinellas Technical College-Clearwater,FL,2016,633.0,without_psu
+136491,Pinellas Technical College-Clearwater,FL,2017,372.0,without_psu
+136491,Pinellas Technical College-Clearwater,FL,2018,445.0,without_psu
+136491,Pinellas Technical College-Clearwater,FL,2019,534.0,without_psu
+136659,Radford M Locklin Technical Center,FL,2013,157.0,without_psu
+136659,Radford M Locklin Technical Center,FL,2014,201.0,without_psu
+136659,Radford M Locklin Technical Center,FL,2015,182.0,without_psu
+136659,Radford M Locklin Technical Center,FL,2016,189.0,without_psu
+136659,Radford M Locklin Technical Center,FL,2017,172.0,without_psu
+136659,Radford M Locklin Technical Center,FL,2018,170.0,without_psu
+136659,Radford M Locklin Technical Center,FL,2019,197.0,without_psu
+136826,Robert Morgan Educational Center and Technical College,FL,2010,502.0,without_psu
+136826,Robert Morgan Educational Center and Technical College,FL,2011,574.0,without_psu
+136826,Robert Morgan Educational Center and Technical College,FL,2012,261.0,without_psu
+136826,Robert Morgan Educational Center and Technical College,FL,2013,572.0,without_psu
+136826,Robert Morgan Educational Center and Technical College,FL,2014,445.0,without_psu
+136826,Robert Morgan Educational Center and Technical College,FL,2015,475.0,without_psu
+136826,Robert Morgan Educational Center and Technical College,FL,2016,449.0,without_psu
+136826,Robert Morgan Educational Center and Technical College,FL,2017,465.0,without_psu
+136826,Robert Morgan Educational Center and Technical College,FL,2018,451.0,without_psu
+136826,Robert Morgan Educational Center and Technical College,FL,2019,316.0,without_psu
+137087,Pinellas Technical College-St. Petersburg,FL,2010,2219.0,without_psu
+137087,Pinellas Technical College-St. Petersburg,FL,2011,1391.0,without_psu
+137087,Pinellas Technical College-St. Petersburg,FL,2012,988.0,without_psu
+137087,Pinellas Technical College-St. Petersburg,FL,2013,1116.0,without_psu
+137087,Pinellas Technical College-St. Petersburg,FL,2014,1134.0,without_psu
+137087,Pinellas Technical College-St. Petersburg,FL,2015,650.0,without_psu
+137087,Pinellas Technical College-St. Petersburg,FL,2016,682.0,without_psu
+137087,Pinellas Technical College-St. Petersburg,FL,2017,706.0,without_psu
+137087,Pinellas Technical College-St. Petersburg,FL,2018,398.0,without_psu
+137087,Pinellas Technical College-St. Petersburg,FL,2019,639.0,without_psu
+137245,Sheridan Technical College,FL,2010,1370.0,without_psu
+137245,Sheridan Technical College,FL,2011,1224.0,without_psu
+137245,Sheridan Technical College,FL,2012,1115.0,without_psu
+137245,Sheridan Technical College,FL,2013,1244.0,without_psu
+137245,Sheridan Technical College,FL,2014,1465.0,without_psu
+137245,Sheridan Technical College,FL,2015,1553.0,without_psu
+137245,Sheridan Technical College,FL,2016,1612.0,without_psu
+137245,Sheridan Technical College,FL,2017,1797.0,without_psu
+137245,Sheridan Technical College,FL,2018,1801.0,without_psu
+137245,Sheridan Technical College,FL,2019,1833.0,without_psu
+137713,RIVEROAK Technical College,FL,2010,94.0,without_psu
+137713,RIVEROAK Technical College,FL,2011,95.0,without_psu
+137713,RIVEROAK Technical College,FL,2012,91.0,without_psu
+137713,RIVEROAK Technical College,FL,2013,105.0,without_psu
+137713,RIVEROAK Technical College,FL,2014,107.0,without_psu
+137713,RIVEROAK Technical College,FL,2015,115.0,without_psu
+137713,RIVEROAK Technical College,FL,2016,115.0,without_psu
+137713,RIVEROAK Technical College,FL,2017,116.0,without_psu
+137713,RIVEROAK Technical College,FL,2018,117.0,without_psu
+137713,RIVEROAK Technical College,FL,2019,114.0,without_psu
+137865,Tom P Haney Technical Center,FL,2010,423.0,without_psu
+137865,Tom P Haney Technical Center,FL,2011,401.0,without_psu
+137865,Tom P Haney Technical Center,FL,2012,353.0,without_psu
+137865,Tom P Haney Technical Center,FL,2013,385.0,without_psu
+137865,Tom P Haney Technical Center,FL,2014,326.0,without_psu
+137865,Tom P Haney Technical Center,FL,2015,395.0,without_psu
+137865,Tom P Haney Technical Center,FL,2016,339.0,without_psu
+137865,Tom P Haney Technical Center,FL,2017,373.0,without_psu
+137865,Tom P Haney Technical Center,FL,2018,388.0,without_psu
+137865,Tom P Haney Technical Center,FL,2019,361.0,without_psu
+138284,Florida Panhandle Technical College,FL,2010,396.0,without_psu
+138284,Florida Panhandle Technical College,FL,2011,406.0,without_psu
+138284,Florida Panhandle Technical College,FL,2012,317.0,without_psu
+138284,Florida Panhandle Technical College,FL,2013,318.0,without_psu
+138284,Florida Panhandle Technical College,FL,2014,190.0,without_psu
+138284,Florida Panhandle Technical College,FL,2015,247.0,without_psu
+138284,Florida Panhandle Technical College,FL,2016,208.0,without_psu
+138284,Florida Panhandle Technical College,FL,2017,339.0,without_psu
+138284,Florida Panhandle Technical College,FL,2018,293.0,without_psu
+138284,Florida Panhandle Technical College,FL,2019,257.0,without_psu
+138372,Orange Technical College-Westside Campus,FL,2010,434.0,without_psu
+138372,Orange Technical College-Westside Campus,FL,2011,321.0,without_psu
+138372,Orange Technical College-Westside Campus,FL,2012,269.0,without_psu
+138372,Orange Technical College-Westside Campus,FL,2013,508.0,without_psu
+138372,Orange Technical College-Westside Campus,FL,2014,466.0,without_psu
+138372,Orange Technical College-Westside Campus,FL,2015,533.0,without_psu
+138372,Orange Technical College-Westside Campus,FL,2016,337.0,without_psu
+138372,Orange Technical College-Westside Campus,FL,2017,471.0,without_psu
+138372,Orange Technical College-Westside Campus,FL,2018,410.0,without_psu
+138372,Orange Technical College-Westside Campus,FL,2019,226.0,without_psu
+138479,William T McFatter Technical College,FL,2010,802.0,without_psu
+138479,William T McFatter Technical College,FL,2011,689.0,without_psu
+138479,William T McFatter Technical College,FL,2012,786.0,without_psu
+138479,William T McFatter Technical College,FL,2013,827.0,without_psu
+138479,William T McFatter Technical College,FL,2014,1116.0,without_psu
+138479,William T McFatter Technical College,FL,2015,994.0,without_psu
+138479,William T McFatter Technical College,FL,2016,936.0,without_psu
+138479,William T McFatter Technical College,FL,2017,1043.0,without_psu
+138479,William T McFatter Technical College,FL,2018,1104.0,without_psu
+138479,William T McFatter Technical College,FL,2019,1174.0,without_psu
+138497,Withlacoochee Technical College,FL,2010,449.0,without_psu
+138497,Withlacoochee Technical College,FL,2011,351.0,without_psu
+138497,Withlacoochee Technical College,FL,2012,336.0,without_psu
+138497,Withlacoochee Technical College,FL,2013,288.0,without_psu
+138497,Withlacoochee Technical College,FL,2014,267.0,without_psu
+138497,Withlacoochee Technical College,FL,2015,210.0,without_psu
+138497,Withlacoochee Technical College,FL,2016,288.0,without_psu
+138497,Withlacoochee Technical College,FL,2017,160.0,without_psu
+138497,Withlacoochee Technical College,FL,2018,65.0,without_psu
+138497,Withlacoochee Technical College,FL,2019,266.0,without_psu
+155618,Northwest Kansas Technical College,KS,2010,329.0,without_psu
+155618,Northwest Kansas Technical College,KS,2011,362.0,without_psu
+155618,Northwest Kansas Technical College,KS,2012,393.0,without_psu
+155618,Northwest Kansas Technical College,KS,2013,392.0,without_psu
+155618,Northwest Kansas Technical College,KS,2014,316.0,without_psu
+155618,Northwest Kansas Technical College,KS,2015,398.0,without_psu
+155618,Northwest Kansas Technical College,KS,2016,386.0,without_psu
+155618,Northwest Kansas Technical College,KS,2017,409.0,without_psu
+155618,Northwest Kansas Technical College,KS,2018,457.0,without_psu
+155618,Northwest Kansas Technical College,KS,2019,440.0,without_psu
+176798,Cape Girardeau Career and Technology Center,MO,2010,109.0,without_psu
+176798,Cape Girardeau Career and Technology Center,MO,2011,88.0,without_psu
+176798,Cape Girardeau Career and Technology Center,MO,2012,144.0,without_psu
+176798,Cape Girardeau Career and Technology Center,MO,2013,149.0,without_psu
+176798,Cape Girardeau Career and Technology Center,MO,2014,151.0,without_psu
+176798,Cape Girardeau Career and Technology Center,MO,2015,136.0,without_psu
+176798,Cape Girardeau Career and Technology Center,MO,2016,136.0,without_psu
+176798,Cape Girardeau Career and Technology Center,MO,2017,129.0,without_psu
+176798,Cape Girardeau Career and Technology Center,MO,2018,122.0,without_psu
+176798,Cape Girardeau Career and Technology Center,MO,2019,143.0,without_psu
+179052,Rolla Technical Institute/Center,MO,2011,150.0,without_psu
+179052,Rolla Technical Institute/Center,MO,2012,166.0,without_psu
+179052,Rolla Technical Institute/Center,MO,2013,167.0,without_psu
+179052,Rolla Technical Institute/Center,MO,2014,145.0,without_psu
+179052,Rolla Technical Institute/Center,MO,2015,138.0,without_psu
+179052,Rolla Technical Institute/Center,MO,2016,118.0,without_psu
+179052,Rolla Technical Institute/Center,MO,2017,113.0,without_psu
+179052,Rolla Technical Institute/Center,MO,2018,108.0,without_psu
+179052,Rolla Technical Institute/Center,MO,2019,108.0,without_psu
+202657,EHOVE Career Center,OH,2010,265.0,without_psu
+202657,EHOVE Career Center,OH,2011,292.0,without_psu
+202657,EHOVE Career Center,OH,2012,266.0,without_psu
+202657,EHOVE Career Center,OH,2013,242.0,without_psu
+202657,EHOVE Career Center,OH,2014,272.0,without_psu
+202657,EHOVE Career Center,OH,2015,307.0,without_psu
+202657,EHOVE Career Center,OH,2016,308.0,without_psu
+202657,EHOVE Career Center,OH,2017,272.0,without_psu
+202657,EHOVE Career Center,OH,2018,222.0,without_psu
+202657,EHOVE Career Center,OH,2019,184.0,without_psu
+203614,O C Collins Career Center,OH,2010,401.0,without_psu
+203614,O C Collins Career Center,OH,2011,460.0,without_psu
+203614,O C Collins Career Center,OH,2012,393.0,without_psu
+203614,O C Collins Career Center,OH,2013,374.0,without_psu
+203614,O C Collins Career Center,OH,2014,423.0,without_psu
+203614,O C Collins Career Center,OH,2015,471.0,without_psu
+203614,O C Collins Career Center,OH,2016,410.0,without_psu
+203614,O C Collins Career Center,OH,2017,331.0,without_psu
+203614,O C Collins Career Center,OH,2018,329.0,without_psu
+203614,O C Collins Career Center,OH,2019,345.0,without_psu
+204459,Toledo Public Schools Adult and Continuing Education,OH,2010,180.0,without_psu
+204459,Toledo Public Schools Adult and Continuing Education,OH,2011,128.0,without_psu
+204459,Toledo Public Schools Adult and Continuing Education,OH,2012,156.0,without_psu
+204459,Toledo Public Schools Adult and Continuing Education,OH,2013,145.0,without_psu
+204459,Toledo Public Schools Adult and Continuing Education,OH,2014,123.0,without_psu
+204459,Toledo Public Schools Adult and Continuing Education,OH,2015,93.0,without_psu
+204459,Toledo Public Schools Adult and Continuing Education,OH,2016,100.0,without_psu
+204459,Toledo Public Schools Adult and Continuing Education,OH,2017,110.0,without_psu
+204459,Toledo Public Schools Adult and Continuing Education,OH,2018,54.0,without_psu
+204459,Toledo Public Schools Adult and Continuing Education,OH,2019,51.0,without_psu
+206172,Tri-County Adult Career Center,OH,2010,158.0,without_psu
+206172,Tri-County Adult Career Center,OH,2011,130.0,without_psu
+206172,Tri-County Adult Career Center,OH,2012,138.0,without_psu
+206172,Tri-County Adult Career Center,OH,2013,129.0,without_psu
+206172,Tri-County Adult Career Center,OH,2014,105.0,without_psu
+206172,Tri-County Adult Career Center,OH,2015,68.0,without_psu
+206172,Tri-County Adult Career Center,OH,2016,53.0,without_psu
+206172,Tri-County Adult Career Center,OH,2017,67.0,without_psu
+206172,Tri-County Adult Career Center,OH,2018,51.0,without_psu
+206172,Tri-County Adult Career Center,OH,2019,28.0,without_psu
+208026,Indian Capital Technology Center-Tahlequah,OK,2010,133.0,without_psu
+208026,Indian Capital Technology Center-Tahlequah,OK,2011,114.0,without_psu
+208026,Indian Capital Technology Center-Tahlequah,OK,2012,111.0,without_psu
+208026,Indian Capital Technology Center-Tahlequah,OK,2013,104.0,without_psu
+208026,Indian Capital Technology Center-Tahlequah,OK,2014,122.0,without_psu
+208026,Indian Capital Technology Center-Tahlequah,OK,2015,148.0,without_psu
+208026,Indian Capital Technology Center-Tahlequah,OK,2016,89.0,without_psu
+208026,Indian Capital Technology Center-Tahlequah,OK,2017,100.0,without_psu
+219921,Tennessee College of Applied Technology-Covington,TN,2010,225.0,without_psu
+219921,Tennessee College of Applied Technology-Covington,TN,2011,132.0,without_psu
+219921,Tennessee College of Applied Technology-Covington,TN,2012,112.0,without_psu
+219921,Tennessee College of Applied Technology-Covington,TN,2013,114.0,without_psu
+219921,Tennessee College of Applied Technology-Covington,TN,2014,136.0,without_psu
+219921,Tennessee College of Applied Technology-Covington,TN,2015,147.0,without_psu
+219921,Tennessee College of Applied Technology-Covington,TN,2016,162.0,without_psu
+219921,Tennessee College of Applied Technology-Covington,TN,2017,174.0,without_psu
+219921,Tennessee College of Applied Technology-Covington,TN,2018,126.0,without_psu
+219921,Tennessee College of Applied Technology-Covington,TN,2019,178.0,without_psu
+219994,Tennessee College of Applied Technology-Dickson,TN,2010,645.0,without_psu
+219994,Tennessee College of Applied Technology-Dickson,TN,2011,592.0,without_psu
+219994,Tennessee College of Applied Technology-Dickson,TN,2012,536.0,without_psu
+219994,Tennessee College of Applied Technology-Dickson,TN,2013,445.0,without_psu
+219994,Tennessee College of Applied Technology-Dickson,TN,2014,416.0,without_psu
+219994,Tennessee College of Applied Technology-Dickson,TN,2015,488.0,without_psu
+219994,Tennessee College of Applied Technology-Dickson,TN,2016,532.0,without_psu
+219994,Tennessee College of Applied Technology-Dickson,TN,2017,565.0,without_psu
+219994,Tennessee College of Applied Technology-Dickson,TN,2018,583.0,without_psu
+219994,Tennessee College of Applied Technology-Dickson,TN,2019,578.0,without_psu
+220127,Tennessee College of Applied Technology-Elizabethton,TN,2010,549.0,without_psu
+220127,Tennessee College of Applied Technology-Elizabethton,TN,2011,391.0,without_psu
+220127,Tennessee College of Applied Technology-Elizabethton,TN,2012,388.0,without_psu
+220127,Tennessee College of Applied Technology-Elizabethton,TN,2013,435.0,without_psu
+220127,Tennessee College of Applied Technology-Elizabethton,TN,2014,391.0,without_psu
+220127,Tennessee College of Applied Technology-Elizabethton,TN,2015,418.0,without_psu
+220127,Tennessee College of Applied Technology-Elizabethton,TN,2016,419.0,without_psu
+220127,Tennessee College of Applied Technology-Elizabethton,TN,2017,408.0,without_psu
+220127,Tennessee College of Applied Technology-Elizabethton,TN,2018,458.0,without_psu
+220127,Tennessee College of Applied Technology-Elizabethton,TN,2019,419.0,without_psu
+220251,Tennessee College of Applied Technology-Harriman,TN,2010,247.0,without_psu
+220251,Tennessee College of Applied Technology-Harriman,TN,2011,200.0,without_psu
+220251,Tennessee College of Applied Technology-Harriman,TN,2012,258.0,without_psu
+220251,Tennessee College of Applied Technology-Harriman,TN,2013,227.0,without_psu
+220251,Tennessee College of Applied Technology-Harriman,TN,2014,205.0,without_psu
+220251,Tennessee College of Applied Technology-Harriman,TN,2015,208.0,without_psu
+220251,Tennessee College of Applied Technology-Harriman,TN,2016,240.0,without_psu
+220251,Tennessee College of Applied Technology-Harriman,TN,2017,251.0,without_psu
+220251,Tennessee College of Applied Technology-Harriman,TN,2018,235.0,without_psu
+220251,Tennessee College of Applied Technology-Harriman,TN,2019,204.0,without_psu
+220279,Tennessee College of Applied Technology-Hartsville,TN,2010,279.0,without_psu
+220279,Tennessee College of Applied Technology-Hartsville,TN,2011,219.0,without_psu
+220279,Tennessee College of Applied Technology-Hartsville,TN,2012,246.0,without_psu
+220279,Tennessee College of Applied Technology-Hartsville,TN,2013,216.0,without_psu
+220279,Tennessee College of Applied Technology-Hartsville,TN,2014,212.0,without_psu
+220279,Tennessee College of Applied Technology-Hartsville,TN,2015,237.0,without_psu
+220279,Tennessee College of Applied Technology-Hartsville,TN,2016,220.0,without_psu
+220279,Tennessee College of Applied Technology-Hartsville,TN,2017,227.0,without_psu
+220279,Tennessee College of Applied Technology-Hartsville,TN,2018,284.0,without_psu
+220279,Tennessee College of Applied Technology-Hartsville,TN,2019,194.0,without_psu
+220321,Tennessee College of Applied Technology-Hohenwald,TN,2010,368.0,without_psu
+220321,Tennessee College of Applied Technology-Hohenwald,TN,2011,346.0,without_psu
+220321,Tennessee College of Applied Technology-Hohenwald,TN,2012,291.0,without_psu
+220321,Tennessee College of Applied Technology-Hohenwald,TN,2013,309.0,without_psu
+220321,Tennessee College of Applied Technology-Hohenwald,TN,2014,265.0,without_psu
+220321,Tennessee College of Applied Technology-Hohenwald,TN,2015,318.0,without_psu
+220321,Tennessee College of Applied Technology-Hohenwald,TN,2016,312.0,without_psu
+220321,Tennessee College of Applied Technology-Hohenwald,TN,2017,292.0,without_psu
+220321,Tennessee College of Applied Technology-Hohenwald,TN,2018,395.0,without_psu
+220321,Tennessee College of Applied Technology-Hohenwald,TN,2019,281.0,without_psu
+220394,Tennessee College of Applied Technology-Jacksboro,TN,2010,296.0,without_psu
+220394,Tennessee College of Applied Technology-Jacksboro,TN,2011,219.0,without_psu
+220394,Tennessee College of Applied Technology-Jacksboro,TN,2012,204.0,without_psu
+220394,Tennessee College of Applied Technology-Jacksboro,TN,2013,223.0,without_psu
+220394,Tennessee College of Applied Technology-Jacksboro,TN,2014,205.0,without_psu
+220394,Tennessee College of Applied Technology-Jacksboro,TN,2015,190.0,without_psu
+220394,Tennessee College of Applied Technology-Jacksboro,TN,2016,231.0,without_psu
+220394,Tennessee College of Applied Technology-Jacksboro,TN,2017,226.0,without_psu
+220394,Tennessee College of Applied Technology-Jacksboro,TN,2018,215.0,without_psu
+220394,Tennessee College of Applied Technology-Jacksboro,TN,2019,219.0,without_psu
+220640,Tennessee College of Applied Technology-Livingston,TN,2010,341.0,without_psu
+220640,Tennessee College of Applied Technology-Livingston,TN,2011,326.0,without_psu
+220640,Tennessee College of Applied Technology-Livingston,TN,2012,283.0,without_psu
+220640,Tennessee College of Applied Technology-Livingston,TN,2013,247.0,without_psu
+220640,Tennessee College of Applied Technology-Livingston,TN,2014,190.0,without_psu
+220640,Tennessee College of Applied Technology-Livingston,TN,2015,296.0,without_psu
+220640,Tennessee College of Applied Technology-Livingston,TN,2016,299.0,without_psu
+220640,Tennessee College of Applied Technology-Livingston,TN,2017,293.0,without_psu
+220640,Tennessee College of Applied Technology-Livingston,TN,2018,333.0,without_psu
+220640,Tennessee College of Applied Technology-Livingston,TN,2019,299.0,without_psu
+220756,Tennessee College of Applied Technology-McKenzie,TN,2010,242.0,without_psu
+220756,Tennessee College of Applied Technology-McKenzie,TN,2011,202.0,without_psu
+220756,Tennessee College of Applied Technology-McKenzie,TN,2012,229.0,without_psu
+220756,Tennessee College of Applied Technology-McKenzie,TN,2013,166.0,without_psu
+220756,Tennessee College of Applied Technology-McKenzie,TN,2014,148.0,without_psu
+220756,Tennessee College of Applied Technology-McKenzie,TN,2015,173.0,without_psu
+220756,Tennessee College of Applied Technology-McKenzie,TN,2016,163.0,without_psu
+220756,Tennessee College of Applied Technology-McKenzie,TN,2017,168.0,without_psu
+220756,Tennessee College of Applied Technology-McKenzie,TN,2018,146.0,without_psu
+220756,Tennessee College of Applied Technology-McKenzie,TN,2019,134.0,without_psu
+220853,Tennessee College of Applied Technology-Memphis,TN,2010,771.0,without_psu
+220853,Tennessee College of Applied Technology-Memphis,TN,2011,786.0,without_psu
+220853,Tennessee College of Applied Technology-Memphis,TN,2012,711.0,without_psu
+220853,Tennessee College of Applied Technology-Memphis,TN,2013,688.0,without_psu
+220853,Tennessee College of Applied Technology-Memphis,TN,2014,940.0,without_psu
+220853,Tennessee College of Applied Technology-Memphis,TN,2015,776.0,without_psu
+220853,Tennessee College of Applied Technology-Memphis,TN,2016,891.0,without_psu
+220853,Tennessee College of Applied Technology-Memphis,TN,2017,710.0,without_psu
+220853,Tennessee College of Applied Technology-Memphis,TN,2018,789.0,without_psu
+220853,Tennessee College of Applied Technology-Memphis,TN,2019,834.0,without_psu
+221050,Tennessee College of Applied Technology-Morristown,TN,2010,557.0,without_psu
+221050,Tennessee College of Applied Technology-Morristown,TN,2011,449.0,without_psu
+221050,Tennessee College of Applied Technology-Morristown,TN,2012,467.0,without_psu
+221050,Tennessee College of Applied Technology-Morristown,TN,2013,436.0,without_psu
+221050,Tennessee College of Applied Technology-Morristown,TN,2014,471.0,without_psu
+221050,Tennessee College of Applied Technology-Morristown,TN,2015,604.0,without_psu
+221050,Tennessee College of Applied Technology-Morristown,TN,2016,539.0,without_psu
+221050,Tennessee College of Applied Technology-Morristown,TN,2017,516.0,without_psu
+221050,Tennessee College of Applied Technology-Morristown,TN,2018,629.0,without_psu
+221050,Tennessee College of Applied Technology-Morristown,TN,2019,537.0,without_psu
+221102,Tennessee College of Applied Technology-Murfreesboro,TN,2010,298.0,without_psu
+221102,Tennessee College of Applied Technology-Murfreesboro,TN,2011,255.0,without_psu
+221102,Tennessee College of Applied Technology-Murfreesboro,TN,2012,273.0,without_psu
+221102,Tennessee College of Applied Technology-Murfreesboro,TN,2013,270.0,without_psu
+221102,Tennessee College of Applied Technology-Murfreesboro,TN,2014,273.0,without_psu
+221102,Tennessee College of Applied Technology-Murfreesboro,TN,2015,323.0,without_psu
+221102,Tennessee College of Applied Technology-Murfreesboro,TN,2016,324.0,without_psu
+221102,Tennessee College of Applied Technology-Murfreesboro,TN,2017,350.0,without_psu
+221102,Tennessee College of Applied Technology-Murfreesboro,TN,2018,367.0,without_psu
+221102,Tennessee College of Applied Technology-Murfreesboro,TN,2019,353.0,without_psu
+221236,Tennessee College of Applied Technology-Newbern,TN,2010,204.0,without_psu
+221236,Tennessee College of Applied Technology-Newbern,TN,2011,249.0,without_psu
+221236,Tennessee College of Applied Technology-Newbern,TN,2012,294.0,without_psu
+221236,Tennessee College of Applied Technology-Newbern,TN,2013,202.0,without_psu
+221236,Tennessee College of Applied Technology-Newbern,TN,2014,229.0,without_psu
+221236,Tennessee College of Applied Technology-Newbern,TN,2015,284.0,without_psu
+221236,Tennessee College of Applied Technology-Newbern,TN,2016,287.0,without_psu
+221236,Tennessee College of Applied Technology-Newbern,TN,2017,260.0,without_psu
+221236,Tennessee College of Applied Technology-Newbern,TN,2018,259.0,without_psu
+221236,Tennessee College of Applied Technology-Newbern,TN,2019,278.0,without_psu
+221281,Tennessee College of Applied Technology-Paris,TN,2010,299.0,without_psu
+221281,Tennessee College of Applied Technology-Paris,TN,2011,243.0,without_psu
+221281,Tennessee College of Applied Technology-Paris,TN,2012,278.0,without_psu
+221281,Tennessee College of Applied Technology-Paris,TN,2013,246.0,without_psu
+221281,Tennessee College of Applied Technology-Paris,TN,2014,265.0,without_psu
+221281,Tennessee College of Applied Technology-Paris,TN,2015,286.0,without_psu
+221281,Tennessee College of Applied Technology-Paris,TN,2016,225.0,without_psu
+221281,Tennessee College of Applied Technology-Paris,TN,2017,197.0,without_psu
+221281,Tennessee College of Applied Technology-Paris,TN,2018,228.0,without_psu
+221281,Tennessee College of Applied Technology-Paris,TN,2019,201.0,without_psu
+221333,Tennessee College of Applied Technology-Pulaski,TN,2010,349.0,without_psu
+221333,Tennessee College of Applied Technology-Pulaski,TN,2011,168.0,without_psu
+221333,Tennessee College of Applied Technology-Pulaski,TN,2012,152.0,without_psu
+221333,Tennessee College of Applied Technology-Pulaski,TN,2013,177.0,without_psu
+221333,Tennessee College of Applied Technology-Pulaski,TN,2014,151.0,without_psu
+221333,Tennessee College of Applied Technology-Pulaski,TN,2015,214.0,without_psu
+221333,Tennessee College of Applied Technology-Pulaski,TN,2016,191.0,without_psu
+221333,Tennessee College of Applied Technology-Pulaski,TN,2017,177.0,without_psu
+221333,Tennessee College of Applied Technology-Pulaski,TN,2018,206.0,without_psu
+221333,Tennessee College of Applied Technology-Pulaski,TN,2019,218.0,without_psu
+221388,Tennessee College of Applied Technology-Ripley,TN,2010,143.0,without_psu
+221388,Tennessee College of Applied Technology-Ripley,TN,2011,128.0,without_psu
+221388,Tennessee College of Applied Technology-Ripley,TN,2012,110.0,without_psu
+221388,Tennessee College of Applied Technology-Ripley,TN,2013,115.0,without_psu
+221388,Tennessee College of Applied Technology-Ripley,TN,2014,86.0,without_psu
+221388,Tennessee College of Applied Technology-Ripley,TN,2015,108.0,without_psu
+221388,Tennessee College of Applied Technology-Ripley,TN,2016,118.0,without_psu
+221388,Tennessee College of Applied Technology-Ripley,TN,2017,122.0,without_psu
+221388,Tennessee College of Applied Technology-Ripley,TN,2018,137.0,without_psu
+221388,Tennessee College of Applied Technology-Ripley,TN,2019,148.0,without_psu
+221430,Tennessee College of Applied Technology-Crump,TN,2010,211.0,without_psu
+221430,Tennessee College of Applied Technology-Crump,TN,2011,191.0,without_psu
+221430,Tennessee College of Applied Technology-Crump,TN,2012,197.0,without_psu
+221430,Tennessee College of Applied Technology-Crump,TN,2013,205.0,without_psu
+221430,Tennessee College of Applied Technology-Crump,TN,2014,203.0,without_psu
+221430,Tennessee College of Applied Technology-Crump,TN,2015,190.0,without_psu
+221430,Tennessee College of Applied Technology-Crump,TN,2016,205.0,without_psu
+221430,Tennessee College of Applied Technology-Crump,TN,2017,142.0,without_psu
+221430,Tennessee College of Applied Technology-Crump,TN,2018,171.0,without_psu
+221430,Tennessee College of Applied Technology-Crump,TN,2019,236.0,without_psu
+221494,Tennessee College of Applied Technology-Shelbyville,TN,2010,354.0,without_psu
+221494,Tennessee College of Applied Technology-Shelbyville,TN,2011,368.0,without_psu
+221494,Tennessee College of Applied Technology-Shelbyville,TN,2012,337.0,without_psu
+221494,Tennessee College of Applied Technology-Shelbyville,TN,2013,330.0,without_psu
+221494,Tennessee College of Applied Technology-Shelbyville,TN,2014,361.0,without_psu
+221494,Tennessee College of Applied Technology-Shelbyville,TN,2015,431.0,without_psu
+221494,Tennessee College of Applied Technology-Shelbyville,TN,2016,413.0,without_psu
+221494,Tennessee College of Applied Technology-Shelbyville,TN,2017,363.0,without_psu
+221494,Tennessee College of Applied Technology-Shelbyville,TN,2018,353.0,without_psu
+221494,Tennessee College of Applied Technology-Shelbyville,TN,2019,316.0,without_psu
+221582,Tennessee College of Applied Technology-Oneida-Huntsville,TN,2010,274.0,without_psu
+221582,Tennessee College of Applied Technology-Oneida-Huntsville,TN,2011,187.0,without_psu
+221582,Tennessee College of Applied Technology-Oneida-Huntsville,TN,2012,138.0,without_psu
+221582,Tennessee College of Applied Technology-Oneida-Huntsville,TN,2013,151.0,without_psu
+221582,Tennessee College of Applied Technology-Oneida-Huntsville,TN,2014,154.0,without_psu
+221582,Tennessee College of Applied Technology-Oneida-Huntsville,TN,2015,150.0,without_psu
+221582,Tennessee College of Applied Technology-Oneida-Huntsville,TN,2016,137.0,without_psu
+221582,Tennessee College of Applied Technology-Oneida-Huntsville,TN,2017,142.0,without_psu
+221582,Tennessee College of Applied Technology-Oneida-Huntsville,TN,2018,144.0,without_psu
+221582,Tennessee College of Applied Technology-Oneida-Huntsville,TN,2019,142.0,without_psu
+221591,Tennessee College of Applied Technology-Crossville,TN,2010,224.0,without_psu
+221591,Tennessee College of Applied Technology-Crossville,TN,2011,225.0,without_psu
+221591,Tennessee College of Applied Technology-Crossville,TN,2012,230.0,without_psu
+221591,Tennessee College of Applied Technology-Crossville,TN,2013,239.0,without_psu
+221591,Tennessee College of Applied Technology-Crossville,TN,2014,281.0,without_psu
+221591,Tennessee College of Applied Technology-Crossville,TN,2015,316.0,without_psu
+221591,Tennessee College of Applied Technology-Crossville,TN,2016,304.0,without_psu
+221591,Tennessee College of Applied Technology-Crossville,TN,2017,274.0,without_psu
+221591,Tennessee College of Applied Technology-Crossville,TN,2018,314.0,without_psu
+221591,Tennessee College of Applied Technology-Crossville,TN,2019,334.0,without_psu
+221607,Tennessee College of Applied Technology-McMinnville,TN,2010,224.0,without_psu
+221607,Tennessee College of Applied Technology-McMinnville,TN,2011,189.0,without_psu
+221607,Tennessee College of Applied Technology-McMinnville,TN,2012,174.0,without_psu
+221607,Tennessee College of Applied Technology-McMinnville,TN,2013,160.0,without_psu
+221607,Tennessee College of Applied Technology-McMinnville,TN,2014,138.0,without_psu
+221607,Tennessee College of Applied Technology-McMinnville,TN,2015,148.0,without_psu
+221607,Tennessee College of Applied Technology-McMinnville,TN,2016,137.0,without_psu
+221607,Tennessee College of Applied Technology-McMinnville,TN,2017,132.0,without_psu
+221607,Tennessee College of Applied Technology-McMinnville,TN,2018,132.0,without_psu
+221607,Tennessee College of Applied Technology-McMinnville,TN,2019,143.0,without_psu
+221616,Tennessee College of Applied Technology-Jackson,TN,2010,540.0,without_psu
+221616,Tennessee College of Applied Technology-Jackson,TN,2011,404.0,without_psu
+221616,Tennessee College of Applied Technology-Jackson,TN,2012,427.0,without_psu
+221616,Tennessee College of Applied Technology-Jackson,TN,2013,425.0,without_psu
+221616,Tennessee College of Applied Technology-Jackson,TN,2014,379.0,without_psu
+221616,Tennessee College of Applied Technology-Jackson,TN,2015,402.0,without_psu
+221616,Tennessee College of Applied Technology-Jackson,TN,2016,405.0,without_psu
+221616,Tennessee College of Applied Technology-Jackson,TN,2017,386.0,without_psu
+221616,Tennessee College of Applied Technology-Jackson,TN,2018,408.0,without_psu
+221616,Tennessee College of Applied Technology-Jackson,TN,2019,373.0,without_psu
+221625,Tennessee College of Applied Technology-Knoxville,TN,2010,311.0,without_psu
+221625,Tennessee College of Applied Technology-Knoxville,TN,2011,497.0,without_psu
+221625,Tennessee College of Applied Technology-Knoxville,TN,2012,516.0,without_psu
+221625,Tennessee College of Applied Technology-Knoxville,TN,2013,536.0,without_psu
+221625,Tennessee College of Applied Technology-Knoxville,TN,2014,778.0,without_psu
+221625,Tennessee College of Applied Technology-Knoxville,TN,2015,888.0,without_psu
+221625,Tennessee College of Applied Technology-Knoxville,TN,2016,932.0,without_psu
+221625,Tennessee College of Applied Technology-Knoxville,TN,2017,991.0,without_psu
+221625,Tennessee College of Applied Technology-Knoxville,TN,2018,700.0,without_psu
+221625,Tennessee College of Applied Technology-Knoxville,TN,2019,583.0,without_psu
+221634,Tennessee College of Applied Technology-Whiteville,TN,2010,173.0,without_psu
+221634,Tennessee College of Applied Technology-Whiteville,TN,2011,139.0,without_psu
+221634,Tennessee College of Applied Technology-Whiteville,TN,2012,145.0,without_psu
+221634,Tennessee College of Applied Technology-Whiteville,TN,2013,174.0,without_psu
+221634,Tennessee College of Applied Technology-Whiteville,TN,2014,182.0,without_psu
+221634,Tennessee College of Applied Technology-Whiteville,TN,2015,176.0,without_psu
+221634,Tennessee College of Applied Technology-Whiteville,TN,2016,156.0,without_psu
+221634,Tennessee College of Applied Technology-Whiteville,TN,2017,125.0,without_psu
+221634,Tennessee College of Applied Technology-Whiteville,TN,2018,152.0,without_psu
+221634,Tennessee College of Applied Technology-Whiteville,TN,2019,126.0,without_psu
+230010,Bridgerland Applied Technology College,UT,2010,496.0,without_psu
+230010,Bridgerland Applied Technology College,UT,2011,514.0,without_psu
+230010,Bridgerland Applied Technology College,UT,2012,383.0,without_psu
+230010,Bridgerland Applied Technology College,UT,2013,295.0,without_psu
+230010,Bridgerland Applied Technology College,UT,2014,261.0,without_psu
+230010,Bridgerland Applied Technology College,UT,2015,369.0,without_psu
+230010,Bridgerland Applied Technology College,UT,2016,417.0,without_psu
+230010,Bridgerland Applied Technology College,UT,2017,505.0,without_psu
+230010,Bridgerland Applied Technology College,UT,2018,488.0,without_psu
+230010,Bridgerland Applied Technology College,UT,2019,432.0,without_psu
+230162,Davis Applied Technology College,UT,2010,586.0,without_psu
+230162,Davis Applied Technology College,UT,2011,763.0,without_psu
+230162,Davis Applied Technology College,UT,2012,822.0,without_psu
+230162,Davis Applied Technology College,UT,2013,464.0,without_psu
+230162,Davis Applied Technology College,UT,2014,542.0,without_psu
+230162,Davis Applied Technology College,UT,2015,579.0,without_psu
+230162,Davis Applied Technology College,UT,2016,575.0,without_psu
+230162,Davis Applied Technology College,UT,2017,519.0,without_psu
+230162,Davis Applied Technology College,UT,2018,514.0,without_psu
+230162,Davis Applied Technology College,UT,2019,562.0,without_psu
+237844,Fred W Eberle Technical Center,WV,2010,69.0,without_psu
+237844,Fred W Eberle Technical Center,WV,2011,82.0,without_psu
+237844,Fred W Eberle Technical Center,WV,2012,83.0,without_psu
+237844,Fred W Eberle Technical Center,WV,2013,91.0,without_psu
+237844,Fred W Eberle Technical Center,WV,2014,76.0,without_psu
+237844,Fred W Eberle Technical Center,WV,2015,135.0,without_psu
+237844,Fred W Eberle Technical Center,WV,2016,145.0,without_psu
+237844,Fred W Eberle Technical Center,WV,2017,150.0,without_psu
+237844,Fred W Eberle Technical Center,WV,2018,98.0,without_psu
+237844,Fred W Eberle Technical Center,WV,2019,91.0,without_psu
+248606,Moore Norman Technology Center,OK,2010,242.0,without_psu
+248606,Moore Norman Technology Center,OK,2011,243.0,without_psu
+248606,Moore Norman Technology Center,OK,2012,218.0,without_psu
+248606,Moore Norman Technology Center,OK,2013,238.0,without_psu
+248606,Moore Norman Technology Center,OK,2014,234.0,without_psu
+248606,Moore Norman Technology Center,OK,2015,216.0,without_psu
+248606,Moore Norman Technology Center,OK,2016,375.0,without_psu
+248606,Moore Norman Technology Center,OK,2017,168.0,without_psu
+248606,Moore Norman Technology Center,OK,2018,224.0,without_psu
+248606,Moore Norman Technology Center,OK,2019,317.0,without_psu
+248925,Tennessee College of Applied Technology Nashville,TN,2010,611.0,without_psu
+248925,Tennessee College of Applied Technology Nashville,TN,2011,566.0,without_psu
+248925,Tennessee College of Applied Technology Nashville,TN,2012,521.0,without_psu
+248925,Tennessee College of Applied Technology Nashville,TN,2013,594.0,without_psu
+248925,Tennessee College of Applied Technology Nashville,TN,2014,659.0,without_psu
+248925,Tennessee College of Applied Technology Nashville,TN,2015,708.0,without_psu
+248925,Tennessee College of Applied Technology Nashville,TN,2016,763.0,without_psu
+248925,Tennessee College of Applied Technology Nashville,TN,2017,687.0,without_psu
+248925,Tennessee College of Applied Technology Nashville,TN,2018,726.0,without_psu
+248925,Tennessee College of Applied Technology Nashville,TN,2019,610.0,without_psu
+363165,Metro Technology Centers,OK,2010,661.0,without_psu
+363165,Metro Technology Centers,OK,2011,575.0,without_psu
+363165,Metro Technology Centers,OK,2012,521.0,without_psu
+363165,Metro Technology Centers,OK,2013,503.0,without_psu
+363165,Metro Technology Centers,OK,2014,481.0,without_psu
+363165,Metro Technology Centers,OK,2015,465.0,without_psu
+363165,Metro Technology Centers,OK,2016,434.0,without_psu
+363165,Metro Technology Centers,OK,2017,363.0,without_psu
+363165,Metro Technology Centers,OK,2018,423.0,without_psu
+363165,Metro Technology Centers,OK,2019,379.0,without_psu
+364548,Great Plains Technology Center,OK,2010,263.0,without_psu
+364548,Great Plains Technology Center,OK,2011,254.0,without_psu
+364548,Great Plains Technology Center,OK,2012,248.0,without_psu
+364548,Great Plains Technology Center,OK,2013,265.0,without_psu
+364548,Great Plains Technology Center,OK,2014,184.0,without_psu
+364548,Great Plains Technology Center,OK,2015,157.0,without_psu
+364548,Great Plains Technology Center,OK,2016,152.0,without_psu
+364548,Great Plains Technology Center,OK,2017,149.0,without_psu
+364548,Great Plains Technology Center,OK,2018,116.0,without_psu
+364548,Great Plains Technology Center,OK,2019,116.0,without_psu
+365213,Autry Technology Center,OK,2010,130.0,without_psu
+365213,Autry Technology Center,OK,2011,122.0,without_psu
+365213,Autry Technology Center,OK,2012,113.0,without_psu
+365213,Autry Technology Center,OK,2013,100.0,without_psu
+365213,Autry Technology Center,OK,2014,95.0,without_psu
+365213,Autry Technology Center,OK,2015,97.0,without_psu
+365213,Autry Technology Center,OK,2016,105.0,without_psu
+365213,Autry Technology Center,OK,2017,120.0,without_psu
+365213,Autry Technology Center,OK,2018,121.0,without_psu
+365213,Autry Technology Center,OK,2019,101.0,without_psu
+365480,Meridian Technology Center,OK,2010,167.0,without_psu
+365480,Meridian Technology Center,OK,2011,156.0,without_psu
+365480,Meridian Technology Center,OK,2012,165.0,without_psu
+365480,Meridian Technology Center,OK,2013,155.0,without_psu
+365480,Meridian Technology Center,OK,2014,169.0,without_psu
+365480,Meridian Technology Center,OK,2015,75.0,without_psu
+365480,Meridian Technology Center,OK,2016,124.0,without_psu
+365480,Meridian Technology Center,OK,2017,72.0,without_psu
+365480,Meridian Technology Center,OK,2018,117.0,without_psu
+365480,Meridian Technology Center,OK,2019,109.0,without_psu
+367875,Brewster Technical College,FL,2010,456.0,without_psu
+367875,Brewster Technical College,FL,2011,308.0,without_psu
+367875,Brewster Technical College,FL,2012,254.0,without_psu
+367875,Brewster Technical College,FL,2013,202.0,without_psu
+367875,Brewster Technical College,FL,2014,195.0,without_psu
+367875,Brewster Technical College,FL,2015,176.0,without_psu
+367875,Brewster Technical College,FL,2016,257.0,without_psu
+367875,Brewster Technical College,FL,2017,254.0,without_psu
+367875,Brewster Technical College,FL,2018,205.0,without_psu
+367875,Brewster Technical College,FL,2019,223.0,without_psu
+368364,Southwest Technology Center,OK,2010,59.0,without_psu
+368364,Southwest Technology Center,OK,2011,54.0,without_psu
+368364,Southwest Technology Center,OK,2012,43.0,without_psu
+368364,Southwest Technology Center,OK,2013,74.0,without_psu
+368364,Southwest Technology Center,OK,2014,57.0,without_psu
+368364,Southwest Technology Center,OK,2015,130.0,without_psu
+368364,Southwest Technology Center,OK,2016,132.0,without_psu
+368364,Southwest Technology Center,OK,2017,117.0,without_psu
+368364,Southwest Technology Center,OK,2018,84.0,without_psu
+368364,Southwest Technology Center,OK,2019,105.0,without_psu
+369419,Erwin Technical College,FL,2016,924.0,without_psu
+369419,Erwin Technical College,FL,2017,1015.0,without_psu
+369419,Erwin Technical College,FL,2018,904.0,without_psu
+369419,Erwin Technical College,FL,2019,811.0,without_psu
+375407,Madison Adult Career Center,OH,2010,147.0,without_psu
+375407,Madison Adult Career Center,OH,2011,141.0,without_psu
+375407,Madison Adult Career Center,OH,2012,147.0,without_psu
+375407,Madison Adult Career Center,OH,2013,114.0,without_psu
+375407,Madison Adult Career Center,OH,2014,114.0,without_psu
+375407,Madison Adult Career Center,OH,2015,106.0,without_psu
+375407,Madison Adult Career Center,OH,2016,103.0,without_psu
+375407,Madison Adult Career Center,OH,2017,100.0,without_psu
+375407,Madison Adult Career Center,OH,2018,116.0,without_psu
+375407,Madison Adult Career Center,OH,2019,88.0,without_psu
+375568,U S Grant Joint Vocational School,OH,2017,16.0,without_psu
+375568,U S Grant Joint Vocational School,OH,2018,13.0,without_psu
+375568,U S Grant Joint Vocational School,OH,2019,7.0,without_psu
+375683,Gordon Cooper Technology Center,OK,2010,230.0,without_psu
+375683,Gordon Cooper Technology Center,OK,2011,247.0,without_psu
+375683,Gordon Cooper Technology Center,OK,2012,351.0,without_psu
+375683,Gordon Cooper Technology Center,OK,2013,204.0,without_psu
+375683,Gordon Cooper Technology Center,OK,2014,232.0,without_psu
+375683,Gordon Cooper Technology Center,OK,2015,256.0,without_psu
+375683,Gordon Cooper Technology Center,OK,2016,304.0,without_psu
+375683,Gordon Cooper Technology Center,OK,2017,282.0,without_psu
+375683,Gordon Cooper Technology Center,OK,2018,240.0,without_psu
+375683,Gordon Cooper Technology Center,OK,2019,171.0,without_psu
+375708,Kiamichi Technology Center-Durant,OK,2010,87.0,without_psu
+375708,Kiamichi Technology Center-Durant,OK,2011,63.0,without_psu
+375708,Kiamichi Technology Center-Durant,OK,2012,89.0,without_psu
+375708,Kiamichi Technology Center-Durant,OK,2013,73.0,without_psu
+375708,Kiamichi Technology Center-Durant,OK,2014,47.0,without_psu
+375708,Kiamichi Technology Center-Durant,OK,2015,40.0,without_psu
+375708,Kiamichi Technology Center-Durant,OK,2016,18.0,without_psu
+375708,Kiamichi Technology Center-Durant,OK,2017,16.0,without_psu
+383084,Hacienda La Puente Adult Education,CA,2010,2127.0,without_psu
+383084,Hacienda La Puente Adult Education,CA,2011,1904.0,without_psu
+383084,Hacienda La Puente Adult Education,CA,2012,1888.0,without_psu
+383084,Hacienda La Puente Adult Education,CA,2013,1684.0,without_psu
+383084,Hacienda La Puente Adult Education,CA,2014,1949.0,without_psu
+383084,Hacienda La Puente Adult Education,CA,2015,2389.0,without_psu
+383084,Hacienda La Puente Adult Education,CA,2016,2372.0,without_psu
+383084,Hacienda La Puente Adult Education,CA,2017,2471.0,without_psu
+383084,Hacienda La Puente Adult Education,CA,2018,760.0,without_psu
+383084,Hacienda La Puente Adult Education,CA,2019,674.0,without_psu
+407832,Warren County Career Center,OH,2010,170.0,without_psu
+407832,Warren County Career Center,OH,2011,146.0,without_psu
+407832,Warren County Career Center,OH,2012,120.0,without_psu
+407832,Warren County Career Center,OH,2013,287.0,without_psu
+407832,Warren County Career Center,OH,2014,203.0,without_psu
+407832,Warren County Career Center,OH,2015,186.0,without_psu
+407832,Warren County Career Center,OH,2016,175.0,without_psu
+407832,Warren County Career Center,OH,2017,181.0,without_psu
+407832,Warren County Career Center,OH,2018,139.0,without_psu
+407832,Warren County Career Center,OH,2019,58.0,without_psu
+409591,Lorain County Joint Vocational School District,OH,2010,135.0,without_psu
+409591,Lorain County Joint Vocational School District,OH,2011,115.0,without_psu
+409591,Lorain County Joint Vocational School District,OH,2012,78.0,without_psu
+409591,Lorain County Joint Vocational School District,OH,2013,68.0,without_psu
+409591,Lorain County Joint Vocational School District,OH,2014,58.0,without_psu
+409591,Lorain County Joint Vocational School District,OH,2015,83.0,without_psu
+409591,Lorain County Joint Vocational School District,OH,2016,53.0,without_psu
+409591,Lorain County Joint Vocational School District,OH,2017,50.0,without_psu
+409591,Lorain County Joint Vocational School District,OH,2018,44.0,without_psu
+409591,Lorain County Joint Vocational School District,OH,2019,26.0,without_psu
+413802,East San Gabriel Valley Regional Occupational Program,CA,2012,117.0,without_psu
+413802,East San Gabriel Valley Regional Occupational Program,CA,2013,331.0,without_psu
+413802,East San Gabriel Valley Regional Occupational Program,CA,2014,221.0,without_psu
+413802,East San Gabriel Valley Regional Occupational Program,CA,2015,207.0,without_psu
+413802,East San Gabriel Valley Regional Occupational Program,CA,2016,110.0,without_psu
+413802,East San Gabriel Valley Regional Occupational Program,CA,2017,75.0,without_psu
+413802,East San Gabriel Valley Regional Occupational Program,CA,2018,66.0,without_psu
+413802,East San Gabriel Valley Regional Occupational Program,CA,2019,55.0,without_psu
+417868,Clinton Essex Warren Washington BOCES,NY,2010,35.0,without_psu
+417868,Clinton Essex Warren Washington BOCES,NY,2011,33.0,without_psu
+417868,Clinton Essex Warren Washington BOCES,NY,2012,37.0,without_psu
+417868,Clinton Essex Warren Washington BOCES,NY,2013,22.0,without_psu
+417868,Clinton Essex Warren Washington BOCES,NY,2014,31.0,without_psu
+417868,Clinton Essex Warren Washington BOCES,NY,2015,38.0,without_psu
+417868,Clinton Essex Warren Washington BOCES,NY,2016,41.0,without_psu
+417868,Clinton Essex Warren Washington BOCES,NY,2017,47.0,without_psu
+417868,Clinton Essex Warren Washington BOCES,NY,2018,46.0,without_psu
+417868,Clinton Essex Warren Washington BOCES,NY,2019,33.0,without_psu
+418205,Career and Technology Education Centers of Licking County,OH,2010,112.0,without_psu
+418205,Career and Technology Education Centers of Licking County,OH,2011,173.0,without_psu
+418205,Career and Technology Education Centers of Licking County,OH,2012,75.0,without_psu
+418205,Career and Technology Education Centers of Licking County,OH,2013,161.0,without_psu
+418205,Career and Technology Education Centers of Licking County,OH,2014,220.0,without_psu
+418205,Career and Technology Education Centers of Licking County,OH,2015,191.0,without_psu
+418205,Career and Technology Education Centers of Licking County,OH,2016,156.0,without_psu
+418205,Career and Technology Education Centers of Licking County,OH,2017,143.0,without_psu
+418205,Career and Technology Education Centers of Licking County,OH,2018,243.0,without_psu
+418205,Career and Technology Education Centers of Licking County,OH,2019,215.0,without_psu
+418250,Washington County Career Center-Adult Technical Training,OH,2010,459.0,without_psu
+418250,Washington County Career Center-Adult Technical Training,OH,2011,266.0,without_psu
+418250,Washington County Career Center-Adult Technical Training,OH,2012,211.0,without_psu
+418250,Washington County Career Center-Adult Technical Training,OH,2013,184.0,without_psu
+418250,Washington County Career Center-Adult Technical Training,OH,2014,266.0,without_psu
+418250,Washington County Career Center-Adult Technical Training,OH,2015,184.0,without_psu
+418250,Washington County Career Center-Adult Technical Training,OH,2016,231.0,without_psu
+418250,Washington County Career Center-Adult Technical Training,OH,2017,236.0,without_psu
+418250,Washington County Career Center-Adult Technical Training,OH,2018,169.0,without_psu
+418250,Washington County Career Center-Adult Technical Training,OH,2019,144.0,without_psu
+418296,Indian Capital Technology Center-Muskogee,OK,2010,135.0,without_psu
+418296,Indian Capital Technology Center-Muskogee,OK,2011,140.0,without_psu
+418296,Indian Capital Technology Center-Muskogee,OK,2012,139.0,without_psu
+418296,Indian Capital Technology Center-Muskogee,OK,2013,172.0,without_psu
+418296,Indian Capital Technology Center-Muskogee,OK,2014,165.0,without_psu
+418296,Indian Capital Technology Center-Muskogee,OK,2015,181.0,without_psu
+418296,Indian Capital Technology Center-Muskogee,OK,2016,133.0,without_psu
+418296,Indian Capital Technology Center-Muskogee,OK,2017,157.0,without_psu
+418296,Indian Capital Technology Center-Muskogee,OK,2018,319.0,without_psu
+418296,Indian Capital Technology Center-Muskogee,OK,2019,512.0,without_psu
+419226,Marion Technical College,FL,2010,556.0,without_psu
+419226,Marion Technical College,FL,2011,355.0,without_psu
+419226,Marion Technical College,FL,2012,308.0,without_psu
+419226,Marion Technical College,FL,2013,427.0,without_psu
+419226,Marion Technical College,FL,2014,381.0,without_psu
+419226,Marion Technical College,FL,2015,350.0,without_psu
+419226,Marion Technical College,FL,2016,350.0,without_psu
+419226,Marion Technical College,FL,2017,413.0,without_psu
+419226,Marion Technical College,FL,2018,336.0,without_psu
+419226,Marion Technical College,FL,2019,339.0,without_psu
+420468,Western Suffolk BOCES,NY,2010,217.0,without_psu
+420468,Western Suffolk BOCES,NY,2011,235.0,without_psu
+420468,Western Suffolk BOCES,NY,2012,223.0,without_psu
+420468,Western Suffolk BOCES,NY,2013,236.0,without_psu
+420468,Western Suffolk BOCES,NY,2014,205.0,without_psu
+420468,Western Suffolk BOCES,NY,2015,252.0,without_psu
+420468,Western Suffolk BOCES,NY,2016,219.0,without_psu
+420468,Western Suffolk BOCES,NY,2017,184.0,without_psu
+420468,Western Suffolk BOCES,NY,2018,223.0,without_psu
+420468,Western Suffolk BOCES,NY,2019,266.0,without_psu
+430795,Carver Career Center,WV,2010,285.0,without_psu
+430795,Carver Career Center,WV,2011,247.0,without_psu
+430795,Carver Career Center,WV,2012,240.0,without_psu
+430795,Carver Career Center,WV,2013,259.0,without_psu
+430795,Carver Career Center,WV,2014,237.0,without_psu
+430795,Carver Career Center,WV,2015,201.0,without_psu
+430795,Carver Career Center,WV,2016,223.0,without_psu
+430795,Carver Career Center,WV,2017,226.0,without_psu
+430795,Carver Career Center,WV,2018,170.0,without_psu
+430795,Carver Career Center,WV,2019,177.0,without_psu
+433068,Okaloosa Technical College,FL,2010,342.0,without_psu
+433068,Okaloosa Technical College,FL,2011,189.0,without_psu
+433068,Okaloosa Technical College,FL,2012,214.0,without_psu
+433068,Okaloosa Technical College,FL,2013,282.0,without_psu
+433068,Okaloosa Technical College,FL,2014,258.0,without_psu
+433068,Okaloosa Technical College,FL,2015,297.0,without_psu
+433068,Okaloosa Technical College,FL,2016,162.0,without_psu
+433068,Okaloosa Technical College,FL,2017,266.0,without_psu
+433068,Okaloosa Technical College,FL,2018,235.0,without_psu
+433068,Okaloosa Technical College,FL,2019,378.0,without_psu
+433174,Carolinas College of Health Sciences,NC,2010,86.0,without_psu
+433174,Carolinas College of Health Sciences,NC,2011,61.0,without_psu
+433174,Carolinas College of Health Sciences,NC,2012,58.0,without_psu
+433174,Carolinas College of Health Sciences,NC,2013,81.0,without_psu
+448248,Mountainland Applied Technology College,UT,2010,221.0,without_psu
+448248,Mountainland Applied Technology College,UT,2011,197.0,without_psu
+448248,Mountainland Applied Technology College,UT,2012,228.0,without_psu
+448248,Mountainland Applied Technology College,UT,2013,253.0,without_psu
+448248,Mountainland Applied Technology College,UT,2014,205.0,without_psu
+448248,Mountainland Applied Technology College,UT,2015,222.0,without_psu
+448248,Mountainland Applied Technology College,UT,2016,358.0,without_psu
+448248,Mountainland Applied Technology College,UT,2017,314.0,without_psu
+448248,Mountainland Applied Technology College,UT,2018,329.0,without_psu
+448248,Mountainland Applied Technology College,UT,2019,439.0,without_psu
+457378,Emerald Coast Technical College,FL,2010,61.0,without_psu
+457378,Emerald Coast Technical College,FL,2011,90.0,without_psu
+457378,Emerald Coast Technical College,FL,2012,79.0,without_psu
+457378,Emerald Coast Technical College,FL,2013,120.0,without_psu
+457378,Emerald Coast Technical College,FL,2014,97.0,without_psu
+457378,Emerald Coast Technical College,FL,2015,128.0,without_psu
+457378,Emerald Coast Technical College,FL,2016,110.0,without_psu
+457378,Emerald Coast Technical College,FL,2017,125.0,without_psu
+457378,Emerald Coast Technical College,FL,2018,137.0,without_psu
+457378,Emerald Coast Technical College,FL,2019,104.0,without_psu
+457387,Immokalee Technical College,FL,2012,208.0,without_psu
+457387,Immokalee Technical College,FL,2013,187.0,without_psu
+457387,Immokalee Technical College,FL,2014,215.0,without_psu
+457387,Immokalee Technical College,FL,2015,197.0,without_psu
+457387,Immokalee Technical College,FL,2016,188.0,without_psu
+457387,Immokalee Technical College,FL,2017,205.0,without_psu
+457387,Immokalee Technical College,FL,2018,165.0,without_psu
+457387,Immokalee Technical College,FL,2019,203.0,without_psu
+459329,Marchman Technical Education Center,FL,2010,118.0,without_psu
+459329,Marchman Technical Education Center,FL,2011,131.0,without_psu
+459329,Marchman Technical Education Center,FL,2012,163.0,without_psu
+459329,Marchman Technical Education Center,FL,2013,157.0,without_psu
+459329,Marchman Technical Education Center,FL,2014,167.0,without_psu
+459329,Marchman Technical Education Center,FL,2015,202.0,without_psu
+459329,Marchman Technical Education Center,FL,2016,197.0,without_psu
+459329,Marchman Technical Education Center,FL,2017,223.0,without_psu
+459329,Marchman Technical Education Center,FL,2018,205.0,without_psu
+459329,Marchman Technical Education Center,FL,2019,265.0,without_psu
+460604,Stratford School of Aviation Maintenance Technicians,CT,2010,36.0,without_psu
+460604,Stratford School of Aviation Maintenance Technicians,CT,2011,34.0,without_psu
+460604,Stratford School of Aviation Maintenance Technicians,CT,2012,38.0,without_psu
+460604,Stratford School of Aviation Maintenance Technicians,CT,2013,41.0,without_psu
+460604,Stratford School of Aviation Maintenance Technicians,CT,2014,44.0,without_psu
+460604,Stratford School of Aviation Maintenance Technicians,CT,2015,46.0,without_psu
+460604,Stratford School of Aviation Maintenance Technicians,CT,2016,36.0,without_psu
+460604,Stratford School of Aviation Maintenance Technicians,CT,2017,44.0,without_psu
+461306,D A Dorsey Technical College,FL,2012,49.0,without_psu
+461306,D A Dorsey Technical College,FL,2013,67.0,without_psu
+461306,D A Dorsey Technical College,FL,2014,123.0,without_psu
+461306,D A Dorsey Technical College,FL,2015,70.0,without_psu
+461306,D A Dorsey Technical College,FL,2016,37.0,without_psu
+461306,D A Dorsey Technical College,FL,2017,82.0,without_psu
+461306,D A Dorsey Technical College,FL,2018,38.0,without_psu
+461306,D A Dorsey Technical College,FL,2019,16.0,without_psu
+485351,Fred D. Learey Technical College,FL,2015,499.0,without_psu
+485351,Fred D. Learey Technical College,FL,2016,613.0,without_psu
+485351,Fred D. Learey Technical College,FL,2017,122.0,without_psu
+488934,Tulsa Technology Center,OK,2016,620.0,without_psu
+488934,Tulsa Technology Center,OK,2017,677.0,without_psu
+488934,Tulsa Technology Center,OK,2018,573.0,without_psu
+488934,Tulsa Technology Center,OK,2019,683.0,without_psu

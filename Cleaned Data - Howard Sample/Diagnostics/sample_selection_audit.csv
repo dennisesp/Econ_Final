@@ -1,6 +1,6 @@
 unitid,instnm,stabbr,iclevel,instcat,ftft_observed_years,ftft_positive_years,ftft_max,tuition_observed_years,tuition_zero_years,tuition_free,exclusion_reason
 130882,Delaware Technical Community College-Central Office,DE,1,-2,0,0,,0,0,False,No observed pre-treatment FTFT
-130907,Delaware Technical Community College-Terry,DE,1,3,7,7,2094.0,7,0,False,Retained
+130907,Delaware Technical Community College-Terry,DE,1,3,7,7,2427.0,7,0,False,Retained
 130934,Delaware State University,DE,1,2,7,7,1062.0,7,0,False,Retained
 130943,University of Delaware,DE,1,2,7,7,4510.0,7,0,False,Retained
 131399,University of the District of Columbia,DC,1,2,7,7,470.0,7,0,False,Retained
@@ -212,5 +212,5 @@ unitid,instnm,stabbr,iclevel,instcat,ftft_observed_years,ftft_positive_years,ftf
 418533,Lancaster County Career and Technology Center,PA,2,4,7,7,171.0,0,0,False,Howard Appendix A / named exclusion
 420468,Western Suffolk BOCES,NY,2,6,7,7,212.0,0,0,False,Retained
 434672,The Community College of Baltimore County,MD,2,4,7,7,2540.0,7,0,False,Retained
-475565,Stella and Charles Guttman Community College,NY,2,4,5,5,443.0,5,0,False,Retained
+475565,Stella and Charles Guttman Community College,NY,2,4,5,5,443.0,5,0,False,Began enrolling students in 2012
 479956,Pennsylvania State University-World Campus,PA,1,2,5,5,132.0,5,0,False,Penn State: harmonized separately

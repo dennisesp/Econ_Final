@@ -386,9 +386,13 @@ fit_grid <- function(specs, outcomes, max_donors = NULL) {
       w     <- w[w > 0]
       items <- paste(names(w), sprintf("%.2f", w))
       rows  <- split(items, ceiling(seq_along(items) / 3))
+      # tau: NY's average gap (actual - synthetic) over the post years 2017-2019,
+      # printed in the bottom-right corner of the NY vs. synthetic NY panels
       weights_all[[key]] <- data.frame(
         label = paste0("Pre-RMSPE: ", sprintf("%.2f", fit$pre_rmspe_all[["NY"]]), "\n",
                        paste(sapply(rows, paste, collapse = ", "), collapse = ",\n")),
+        tau   = mean(fit$post$gap),
+        tau_label = sprintf("\u03c4 = %.2f", mean(fit$post$gap)),
         outcome = o, matching = m)
       # Figure 2 label. Few states: every state's pre-period RMSPE, e.g.
       # "NY 0.90, DE 1.23, ...", over two lines, good fits in bold (plotmath,
@@ -474,6 +478,12 @@ corner_label <- function(data, label, vjust, parse = FALSE)
              inherit.aes = FALSE, parse = parse, hjust = 0, vjust = vjust,
              size = 2, lineheight = 0.85, fill = "white", border.colour = "white",
              label.padding = unit(0.1, "lines"))
+# Bottom-right label (tau), same style as the corner labels
+tau_label <- function(data)
+  geom_label(data = data, aes(x = Inf, y = -Inf, label = tau_label),
+             inherit.aes = FALSE, hjust = 1.05, vjust = -0.25,
+             size = 2.2, fill = "white", border.colour = "white",
+             label.padding = unit(0.1, "lines"))
 treat_line <- geom_vline(xintercept = 2016.5, linetype = "dotted",  # treatment
                          colour = "grey30")                           # starts 2017
 
@@ -510,16 +520,18 @@ draw_grid <- function(g, suffix = "",
   # Figure 1: NY vs. synthetic NY. NY is a solid black line, synthetic NY a
   # dashed grey line (readable in black and white). Each panel's top-left
   # corner gives NY's pre-period RMSPE (how closely synthetic NY tracks NY in
-  # 2010-2016) and the donor weights.
+  # 2010-2016) and the donor weights; the bottom-right corner gives tau, NY's
+  # average gap over 2017-2019.
   fig1 <- ggplot(g$lines, aes(year, value, linetype = series, colour = series)) +
     treat_line +
     geom_line(linewidth = 0.6) +
     corner_label(g$weights, "label", vjust = 1.15) +
+    tau_label(g$weights) +
     scale_colour_manual(values = c("NY" = "black", "Synthetic NY" = "grey45"),
                         labels = c("New York", "Synthetic New York")) +
     scale_linetype_manual(values = c("NY" = "solid", "Synthetic NY" = "dashed"),
                           labels = c("New York", "Synthetic New York")) +
-    scale_y_continuous(expand = expansion(mult = c(0.05, 0.75))) +  # room for label
+    scale_y_continuous(expand = expansion(mult = c(0.25, 0.75))) +  # room for labels
     year_axis +
     facet_grid(outcome ~ matching, scales = "free_y") +
     labs(x = NULL, y = ylab1) +
@@ -600,15 +612,16 @@ draw_combined <- function(g, file, width = 6.5, height = 5) {
   no_strip  <- theme(strip.text.y = element_blank(), strip.background.y = element_blank())
   title_fmt <- theme(plot.title = element_text(size = 8, hjust = 0.5))
 
-  # (a) NY vs. synthetic NY, with pre-period RMSPE and donor weights
+  # (a) NY vs. synthetic NY, with pre-period RMSPE, donor weights and tau
   lines <- g$lines
   lines$key <- ifelse(lines$series == "NY", keys[1], keys[2])
   pa <- ggplot(lines, aes(year, value, colour = key, linetype = key)) +
     treat_line +
     geom_line(linewidth = 0.6) +
     corner_label(g$weights, "label", vjust = 1.15) +
+    tau_label(g$weights) +
     line_scales + guides(colour = "none", linetype = "none") +     # legend is in (b)
-    scale_y_continuous(expand = expansion(mult = c(0.05, 0.75))) +  # room for label
+    scale_y_continuous(expand = expansion(mult = c(0.25, 0.75))) +  # room for labels
     year_axis + rows +
     labs(title = "(a) New York and synthetic New York", x = NULL,
          y = "Percent of all undergraduates") +

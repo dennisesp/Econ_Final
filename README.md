@@ -25,7 +25,7 @@ The regional notebook can be run independently. Run the national cleaning notebo
 
 The original national panels and institutional-level data are retained in `Cleaned Data - National Sample/Analysis/`. Supplementary datasets and data quality checks are available in the corresponding `Supplementary/` and `Diagnostics/` directories. Final donor selection requires policy and reporting review.
 
-To reproduce the synthetic control modeling and figures from the paper, run `synthetic_control.R` Results are available in the `figures/` directory.
+To reproduce the synthetic control modeling and figures from the paper, run `synthetic_control.R`. The resulting figures are available in the `figures/` directory.
 
 ## Data Sources
 
